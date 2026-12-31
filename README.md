@@ -19,7 +19,7 @@ Claude downloads the project, installs what it needs (about 2 minutes) and opens
 python run.py
 ```
 
-Other AI agents can follow [AGENTS.md](AGENTS.md).
+**If you are the AI agent:** read [CLAUDE.md](CLAUDE.md) first, then follow its sections 1 to 3. In short: run `python setup.py`, then start the dashboard with `python run.py` as a background task that stays running. Both work from any folder if you give the full path. Finish by giving the person the dashboard's address.
 
 ## Then just talk to it
 
