@@ -83,6 +83,8 @@ class JobTest(unittest.TestCase):
 
     def test_claude_cannot_approve_and_uses_the_plan(self):
         self.assertFalse([t for t in jobs.ALLOWED if t in ("Bash", "Edit", "Write") or "tracker" in t])
+        self.assertEqual([t for t in jobs.ALLOWED if "chat" in t], ["Bash(python scripts/chat.py schedule *)"])
+        self.assertFalse([t for t in jobs.ALLOWED if "publish" in t])
         os.environ["ANTHROPIC_API_KEY"] = "x"
         self.addCleanup(os.environ.pop, "ANTHROPIC_API_KEY")
         self.assertNotIn("ANTHROPIC_API_KEY", jobs.claude_env())

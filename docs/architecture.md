@@ -8,7 +8,7 @@ This diagram is also a page of its own, `architecture.html`. Open `workflow.html
 
 ### Safeguards
 - **Nothing unapproved can go out.** Approval is tied to the exact text. Any edit cancels it, and the publisher checks again just before sending.
-- **Claude never decides for you.** In the chat it records an approval only when you give one. Runs started from the dashboard can't approve at all, and can't read your keys.
+- **Claude never decides for you.** In the chat it records an approval only when you give one. Runs started from the dashboard can draw the carousel and reserve dates, but can't approve or publish, and can't read your keys.
 - **No invented facts.** A claim is rejected if its excerpt or numbers aren't in the saved source.
 - **No accidental duplicates.** Clear temporary errors get three tries. If a post *might* have gone out, it is marked "Verify manually" and never retried.
 - **Live sending is off** until `.env` says `PUBLISH_LIVE=yes`. Newsletters are refused for lists above 10 contacts unless you raise the limit.

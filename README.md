@@ -57,7 +57,6 @@ Times are in India. Every claim is in the [fact bank](campaigns/C003-c0bdc8/fact
 
 - **Free to run.** It uses your existing Claude plan and no other paid tools. A full run uses a good part of a Pro plan's limit.
 - **Nothing is sent by accident.** You post by hand from the ready files, and the finished newsletter is in the dashboard. Automatic sending through [LinkedIn or Brevo](docs/connect-accounts.md) is optional.
-- **Carousel and dates come from the chat.** Posts made with the dashboard's button come without them for now; ask Claude in the chat to add them.
 - **Real sending is untested.** The connections were tested against a stand-in server, not with live accounts.
 
 ## For evaluators

@@ -27,12 +27,15 @@ JOBS = DB_PATH.parent / "jobs"
 REVIEWS = Path(os.environ.get("CONTENT_REVIEWS_DIR", ROOT / "reviews"))
 TIME_LIMIT = 90 * 60
 SILENT_AFTER = timedelta(seconds=45)
-SCRIPTS = ("intake.py", "fetch_sources.py", "verify_claims.py", "check_drafts.py", "finalise.py")
+SCRIPTS = ("intake.py", "fetch_sources.py", "verify_claims.py", "check_drafts.py", "finalise.py",
+           "cards.py")
 # Reading is limited to this project by default, and never includes the keys in .env: agents also read
 # web pages, which could try to trick them.
 DENIED = ["Read(./.env)", "Read(./data/**)"]
 ALLOWED = ["Agent", "WebSearch", "WebFetch", "Edit(./campaigns/**)",
            "Edit(./reviews/**)", "Bash(python scripts/performance.py save *)",
+           # Only "schedule": the other chat.py commands approve, reject and record publishing.
+           "Bash(python scripts/chat.py schedule *)",
            *(f"Bash(python scripts/{name} *)" for name in SCRIPTS)]
 STAGES = (("Input saved", "input.json"), ("Research", "research/evidence.json"),
           ("Facts checked", "fact_bank.json"), ("Strategy", "strategy.json"),
