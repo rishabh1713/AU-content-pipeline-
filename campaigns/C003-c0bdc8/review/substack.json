@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "The earlier gap is closed: the essay now credits the RBI guidance on portable records and exit, keeps 'where appropriate', and says exactly where its own position goes further. It is still the strongest voice of the four, with an objection put at full strength and honest conditions for changing its mind.",
+  "scores": {"claim_support": 5, "usefulness": 4, "originality": 5, "voice": 5, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "## The case against us",
+      "problem": "There is no blank line between this heading and the paragraph above it, so some Markdown renderers may run the two together.",
+      "fix": "Add one blank line before the heading."
+    },
+    {
+      "severity": "optional",
+      "quote": "Once AI takes an action, the work crosses systems and someone may have to explain it later, we would share the controls.",
+      "problem": "Medium uses almost the same three-part test, followed by the same advice to start with one workflow.",
+      "fix": "Reword one of the two. Here, the point could be made through the disputed case already mentioned earlier in the essay. No change is needed if Medium is reworded."
+    }
+  ]
+}

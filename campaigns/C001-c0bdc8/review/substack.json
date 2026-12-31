@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "summary": "The new paragraph on record portability is accurate and says plainly where RBI's guidance stops and the essay's own position begins; the protocol names are explained and the paragraph break is fixed. It remains the most distinctive of the four, with a strong scene and an objection that changes the recommendation.",
+  "scores": {"claim_support": 5, "usefulness": 5, "originality": 5, "voice": 5, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "There is a second reason, which is that supervision itself is unsettled.",
+      "problem": "The first reason, that models will be replaced, now sits before the new RBI paragraph, so 'second' has lost its partner.",
+      "fix": "Write 'There is another reason to own the rules: supervision itself is unsettled.'"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" role="img" aria-label="How it works: Claude researches and writes, you approve, then each post goes out on its date. Lessons you approve return to the shared brain.">
+<rect x="0" y="0" width="1200" height="520" rx="28" fill="#F7F3EA" />
+<rect x="40" y="40" width="262" height="286" rx="24" fill="#E4DAC8" />
+<circle cx="86" cy="86" r="22" fill="#BDB8D2"/>
+<text x="86" y="94" font-size="22" fill="#26130B" font-weight="600" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">1</text>
+<text x="122" y="95" font-size="28" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Research</text>
+<text x="64" y="146" font-size="19" fill="#57507F" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Claude</text>
+<text x="64" y="188" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Four agents search</text>
+<text x="64" y="219" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">the open web.</text>
+<text x="64" y="250" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Every quote is checked</text>
+<text x="64" y="281" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">against its source.</text>
+<path d="M304 183 h18 m-8 -8 l8 8 l-8 8" fill="none" stroke="#26130B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="326" y="40" width="262" height="286" rx="24" fill="#E4DAC8" />
+<circle cx="372" cy="86" r="22" fill="#BDB8D2"/>
+<text x="372" y="94" font-size="22" fill="#26130B" font-weight="600" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">2</text>
+<text x="408" y="95" font-size="28" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Write</text>
+<text x="350" y="146" font-size="19" fill="#57507F" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Claude</text>
+<text x="350" y="188" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Four agents write,</text>
+<text x="350" y="219" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">one per channel.</text>
+<text x="350" y="250" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">A reviewer sends weak</text>
+<text x="350" y="281" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">drafts back.</text>
+<path d="M590 183 h18 m-8 -8 l8 8 l-8 8" fill="none" stroke="#26130B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="612" y="40" width="262" height="286" rx="24" fill="#26130B" />
+<circle cx="658" cy="86" r="22" fill="#BDB8D2"/>
+<text x="658" y="94" font-size="22" fill="#26130B" font-weight="600" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">3</text>
+<text x="694" y="95" font-size="28" fill="#F7F3EA" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Approve</text>
+<text x="636" y="146" font-size="19" fill="#BDB8D2" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">You</text>
+<text x="636" y="188" font-size="21" fill="#F7F3EA" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Read, change, approve</text>
+<text x="636" y="219" font-size="21" fill="#F7F3EA" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">or reject in the chat.</text>
+<text x="636" y="250" font-size="21" fill="#F7F3EA" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Any later edit needs</text>
+<text x="636" y="281" font-size="21" fill="#F7F3EA" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">your approval again.</text>
+<path d="M876 183 h18 m-8 -8 l8 8 l-8 8" fill="none" stroke="#26130B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="898" y="40" width="262" height="286" rx="24" fill="#E4DAC8" />
+<circle cx="944" cy="86" r="22" fill="#BDB8D2"/>
+<text x="944" y="94" font-size="22" fill="#26130B" font-weight="600" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">4</text>
+<text x="980" y="95" font-size="28" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Post</text>
+<text x="922" y="146" font-size="19" fill="#57507F" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">You or the engine</text>
+<text x="922" y="188" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Each post has a date</text>
+<text x="922" y="219" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">and its files ready.</text>
+<text x="922" y="250" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">The link is recorded</text>
+<text x="922" y="281" font-size="21" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">in the tracker.</text>
+<rect x="40" y="388" width="1120" height="92" rx="24" fill="#BDB8D2" />
+<text x="70" y="428" font-size="25" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Shared brain</text>
+<text x="70" y="459" font-size="20" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">The brand, voice, audience and lessons that every agent reads first.</text>
+<path d="M171 388 v-50 m-8 8 l8 -8 l8 8" fill="none" stroke="#57507F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M457 388 v-50 m-8 8 l8 -8 l8 8" fill="none" stroke="#57507F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1029 328 v50 m-8 -8 l8 8 l8 -8" fill="none" stroke="#57507F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1010" y="362" font-size="18" fill="#57507F" font-weight="400" text-anchor="end" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Lessons you approve</text>
+</svg>

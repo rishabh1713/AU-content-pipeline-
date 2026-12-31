@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "Both earlier should-fix issues are resolved: item 1 now reports the RBI's steps as well as its questions, and the claims agents are limited to micro insurance and PMJJBY products. The three items lead to one action that an executive can delegate today, and the text separates our list from the RBI's inventory.",
+  "scores": {"claim_support": 5, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "Adopting an agent platform may mean extending one you own.",
+      "problem": "The insurer uses Salesforce's platform; it does not own it. The word also sits awkwardly beside the Substack essay, which turns on the difference between renting a platform and owning its rules.",
+      "fix": "Change 'one you own' to 'one you already use'."
+    },
+    {
+      "severity": "optional",
+      "quote": "Large organisations are scaling agents",
+      "problem": "The heading reads as if this is true of large organisations in general, but the figure below it is 40% of respondents at such organisations.",
+      "fix": "Use 'More large organisations are scaling agents', which matches the rise from 27% to 40%."
+    }
+  ]
+}

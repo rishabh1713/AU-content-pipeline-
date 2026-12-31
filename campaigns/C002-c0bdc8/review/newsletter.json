@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "Both requested changes are in and the rest of the wording matches the previous final version. The insurer sentence is sound: paragraph 4 of the RBI guidance lists the entities it applies to and insurers are not among them, while 'can use it as a reference' reads as our suggestion and not as an RBI statement.",
+  "scores": {"claim_support": 5, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "should fix",
+      "quote": "Here are three recent signals behind that advice.",
+      "problem": "Carried over from the previous review and not caused by this revision. The strategy notes separate RBI AI guidance dated 10 December 2026, newer than the 3 December guidance used here, which was seen only in research and never captured as a source. Subscribers who saw it may think the brief missed it.",
+      "fix": "No change to this draft under the current feedback. The person approving it should either accept the omission knowingly or have the 10 December guidance captured as a source and verified in the fact bank first. Do not add it from research notes alone."
+    },
+    {
+      "severity": "optional",
+      "quote": "other RBI-regulated entities it names",
+      "problem": "The draft is now right, but the ambiguous wording began upstream: F26's scope in fact_bank.json still says 'other listed regulated entities', so it could return in a later draft.",
+      "fix": "Leave the draft as it is. Change F26's scope to 'other RBI-regulated entities it names' and add that insurers are not among the entities listed in paragraph 4."
+    }
+  ]
+}

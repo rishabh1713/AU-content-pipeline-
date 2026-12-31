@@ -1,0 +1,84 @@
+{"insights": [
+  {
+    "insight": "'Agent OS' is becoming a crowded label, used for bank agent platforms and process orchestration layers, while the coverage read rarely gives a test that separates an operating system from a bundle of agents. A writer could own a plain, buyer-side definition.",
+    "use": "Open with the label fatigue, then offer checks a CIO can run: does it finish a whole job, apply business rules, stop for approval, record every action and work with existing core systems. Avoid claiming the OS metaphor is technically exact.",
+    "signal": "Repetition across sites: vendor announcements and commentary use the term; one sceptical post calls the metaphor overstated and proposes its own tests. Fiserv page refused the fetch, so it is known only from search results and third-party commentary. No view or reaction data.",
+    "urls": [
+      "https://camunda.com/press-releases/camunda-announces-processos-an-agentic-operating-system-for-ai-first-enterprise-transformation/",
+      "https://investors.fiserv.com/news-releases/news-release-details/fiserv-launches-agentos-operating-system-agentic-ai-banking",
+      "https://aifounders.cz/en/two-fintech-giants-called-their-agentic-layer-agent-os-three-weeks-apart-regulated-bankings-build-phase-is-over",
+      "https://www.knowlee.ai/blog/is-the-os-metaphor-right-for-ai-agents"
+    ]
+  },
+  {
+    "insight": "Audit trails, approval points and human oversight appear mostly as feature checklist items; the pages read seldom say which decisions need sign-off, who gives it, what gets recorded or what happens when an agent acts wrongly.",
+    "use": "Walk through one insurance or banking job end to end (for example a claim or KYC exception): which steps the agent completes, where it must stop, who approves, what the record shows and how a wrong action is caught and reversed. Show human sign-off as part of the architecture.",
+    "signal": "Repetition across vendor buyer guides, platform listicles and a release read here. A specialist newsletter covers bounded and stoppable actions but leaves open how to keep oversight meaningful; its visible engagement is small (one comment).",
+    "urls": [
+      "https://talisma.ai/blog/best-agentic-ai-platforms-for-bfsi-in-india-buyers-guide/",
+      "https://simplai.ai/blogs/best-agentic-ai-banking-platforms-2026/",
+      "https://camunda.com/press-releases/camunda-announces-processos-an-agentic-operating-system-for-ai-first-enterprise-transformation/",
+      "https://simplyfi001.substack.com/p/from-ai-agent-pilots-to-production",
+      "https://analyticsindiamag.com/ai-features/rbi-wants-banks-to-scale-ai-but-does-it-have-a-risk-blind-spot"
+    ]
+  },
+  {
+    "insight": "The move from pilot to production is widely discussed as integration, orchestration and governance, but ownership after launch (who maintains business rules, who answers for outcomes, what it costs to leave) gets little treatment, and insurance gets less depth than banking.",
+    "use": "Speak to 'the pilot worked, so why is it stuck?': pair each standalone tool's handoff with a named owner, a rule book, an approval route and an exit question. Use insurance examples that are not motor renewals or 61st-month persistency, which were already covered.",
+    "signal": "Judgement, based on omissions in the pages and search summaries read; not a full market review. The McKinsey pages timed out, so that view rests on search summaries only.",
+    "urls": [
+      "https://www.mckinsey.com/industries/financial-services/our-insights/closing-bankings-ai-value-gap-a-ceo-guide",
+      "https://securitybrief.in/story/indian-banks-push-ai-in-production-but-security-bites",
+      "https://talisma.ai/blog/best-agentic-ai-platforms-for-bfsi-in-india-buyers-guide/",
+      "https://aifounders.cz/en/two-fintech-giants-called-their-agentic-layer-agent-os-three-weeks-apart-regulated-bankings-build-phase-is-over"
+    ]
+  },
+  {
+    "insight": "SimplAI (BFSI agentic vendor) argues agentic systems go beyond chatbots and RPA and that platform choice matters because switching is costly. The part read leaves out exit terms and data portability, how business rules are maintained, approval thresholds and failure handling.",
+    "use": "Take switching cost as the starting point and give readers the exit, rule-maintenance and approval questions to ask before choosing any platform.",
+    "signal": "Judgement from one vendor-written ranking that places itself first; only the first 100,000 of about 164,000 characters were read. No reaction data.",
+    "urls": ["https://simplai.ai/blogs/best-agentic-ai-banking-platforms-2026/"]
+  },
+  {
+    "insight": "Talisma (BFSI vendor) argues agentic AI acts rather than only responds, and that adoption depends on use cases, integration, security and governance. It leaves out accountability for agent errors, lock-in, who signs off which decision and outcome evidence.",
+    "use": "Turn a familiar buyer checklist into named responsibilities: for each criterion, say who owns it after launch and what proof a buyer should ask for.",
+    "signal": "Judgement from one vendor-written buyer guide that names itself top choice. No reaction data.",
+    "urls": ["https://talisma.ai/blog/best-agentic-ai-platforms-for-bfsi-in-india-buyers-guide/"]
+  },
+  {
+    "insight": "Camunda (global orchestration platform) argues AI has stalled at task assistance and that firms should redesign work around outcomes on a layer above existing systems. Its release leaves out banking and insurance rules, who holds approval authority and measured results.",
+    "use": "Start from the finished outcome, then show what a regulated BFSI workflow adds: who may approve, what the record holds and which rule applies.",
+    "signal": "Judgement from one press release. No reaction data.",
+    "urls": ["https://camunda.com/press-releases/camunda-announces-processos-an-agentic-operating-system-for-ai-first-enterprise-transformation/"]
+  },
+  {
+    "insight": "Salesforce (global platform) pitches financial services agents with ready-made templates that run on the same data and policies as its CRM. What was seen does not address work that crosses into systems outside that stack in any depth, ownership after launch or exit.",
+    "use": "Ask readers to trace one job across every system it touches, not only the customer record, and to check where rules and the action record live.",
+    "signal": "Judgement from search-result summaries only; no Salesforce page was opened, so the omissions are provisional.",
+    "urls": ["https://www.salesforce.com/blog/agentforce-financial-services-templates/", "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/crm-20260131.htm"]
+  },
+  {
+    "insight": "McKinsey (consultancy) argues banks capture value by redesigning the operating model around agents, with a shared orchestration layer and mapped workflows. The summaries seen are bank-focused and give little on insurance or on how a mid-sized institution would run it day to day.",
+    "use": "Bring the operating-model idea down to one team: who works with the agent, who reviews exceptions and who updates the rules, with an insurance example.",
+    "signal": "Judgement from search-result summaries only; both McKinsey page fetches timed out, so the omissions are provisional.",
+    "urls": ["https://www.mckinsey.com/industries/financial-services/our-insights/closing-bankings-ai-value-gap-a-ceo-guide", "https://www.mckinsey.com/industries/financial-services/our-insights/global-banking-annual-review"]
+  },
+  {
+    "insight": "EY India (consultancy) frames India's agentic AI readiness, names BFSI as an early adopter and, per secondary summaries, finds integration a leading barrier when scaling. Whether it covers post-launch ownership or insurance workflows could not be checked.",
+    "use": "Treat integration as the moment a standalone tool stalls, and show what connecting one end-to-end job involves. Do not quote survey figures from this research.",
+    "signal": "Judgement from a search summary of secondary sources; the report PDF was fetched but its text could not be read, so no omission is claimed as confirmed.",
+    "urls": ["https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/ai/documents/is-india-ready-for-agentic-ai-the-aidea-of-india-outlook-2026.pdf"]
+  },
+  {
+    "insight": "SimplyFI (specialist newsletter) argues a bank agent is ready only when its actions are authorised, bounded, traceable, recoverable and stoppable, with hard limits in systems rather than prompts. It leaves out deployment results, cost, lock-in and how to keep oversight meaningful.",
+    "use": "Build on the idea of limits enforced outside the prompt, then address the approval burden: which cases clear automatically and which go to a named person.",
+    "signal": "One visible comment; unlabelled counts of 3 and 1 beside the share button. Otherwise judgement.",
+    "urls": ["https://simplyfi001.substack.com/p/from-ai-agent-pilots-to-production"]
+  },
+  {
+    "insight": "Knowlee (specialist writing, from a company with its own products) argues the operating system metaphor helps but is overstated: weak isolation, no enforced system boundary and immature scheduling. It leaves out empirical support, security threats such as prompt injection, and cost.",
+    "use": "Define 'agentic operating system' by what the buyer can verify (rules, approvals, action records) instead of leaning on the computing analogy.",
+    "signal": "Judgement from one sceptical post. No reaction data.",
+    "urls": ["https://www.knowlee.ai/blog/is-the-os-metaphor-right-for-ai-agents"]
+  }
+]}

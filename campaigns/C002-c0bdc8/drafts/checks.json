@@ -1,0 +1,66 @@
+{
+  "linkedin": {
+    "errors": [],
+    "warnings": [],
+    "words": 333,
+    "sentence_length": 13.9,
+    "grade": 7.1,
+    "facts": [
+      "F03",
+      "F04",
+      "F10",
+      "F12"
+    ]
+  },
+  "medium": {
+    "errors": [],
+    "warnings": [],
+    "words": 1489,
+    "sentence_length": 14.2,
+    "grade": 8.6,
+    "facts": [
+      "F06",
+      "F10",
+      "F12",
+      "F14",
+      "F16",
+      "F17",
+      "F18",
+      "F19",
+      "F23",
+      "F26",
+      "F27",
+      "F28"
+    ]
+  },
+  "substack": {
+    "errors": [],
+    "warnings": [],
+    "words": 1165,
+    "sentence_length": 14.8,
+    "grade": 8.4,
+    "facts": [
+      "F12",
+      "F13",
+      "F21",
+      "F22",
+      "F24",
+      "F25",
+      "F31"
+    ]
+  },
+  "newsletter": {
+    "errors": [],
+    "warnings": [],
+    "words": 473,
+    "sentence_length": 14.3,
+    "grade": 8.2,
+    "facts": [
+      "F01",
+      "F15",
+      "F26",
+      "F27",
+      "F29"
+    ]
+  }
+}

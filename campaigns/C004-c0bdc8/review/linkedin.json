@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "All three round 1 issues are fixed: the function-level gains are stated, McKinsey is credited with the workflow advice, and the opening and ending no longer copy C003. The claims are supported, but the statistics in the middle now take the reader away from the post's one sharp point.",
+  "scores": {"claim_support": 5, "usefulness": 4, "originality": 4, "voice": 4, "channel_fit": 3},
+  "issues": [
+    {
+      "severity": "should fix",
+      "quote": "The wider picture is mixed.",
+      "problem": "From here the post spends three paragraphs on the 37% figure, its caveat and a statement that none of it tests the point about waiting. The channel's job is one sharp point, and the 37% also appeared in C003's post from the same profile. The strategy asked for this to be brief; the rewrite made it longer. The opening sentence is also generic.",
+      "fix": "Delete 'The wider picture is mixed.' and 'That doesn't mean AI has achieved nothing.' Fold the three paragraphs into one of two or three short sentences that keeps the 37% (F05), the function-level gains including service operations (F36), and a brief note that the figures cover all AI use and do not test the waiting point. Keep the total above 250 words."
+    },
+    {
+      "severity": "optional",
+      "quote": "Across the survey, service operations is among the functions where cost reductions are reported most often.",
+      "problem": "F36's scope says this ranking comes from respondents whose organisations regularly use AI in the function concerned, not from everyone surveyed.",
+      "fix": "Replace 'Across the survey' with 'Among organisations using AI in a given function'."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "All round 1 issues are fixed: 'all' is back in the lead figure, the first item now carries real news, and the IRDAI item gives insurers something specific to do. One ambiguous word about who the RBI guidance covers should be changed before this goes out.",
+  "scores": {"claim_support": 4, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "should fix",
+      "quote": "for banks, non-banking financial companies and other listed regulated entities",
+      "problem": "An Indian finance reader will probably take 'listed' to mean listed on a stock exchange, which would wrongly narrow the scope. The source means entities named in the guidance's applicability section. The wording began in the strategy and in F28's and F29's scope notes.",
+      "fix": "Write 'for banks, non-banking financial companies and other RBI-regulated entities it names'. Correct the same phrase in the strategy so it is not reused; the claims themselves are sound."
+    },
+    {
+      "severity": "optional",
+      "quote": "Where AI can carry out actions, its scope of use should be defined and [controls such as least-privilege access](F28) applied, so it can reach nothing beyond its job.",
+      "problem": "The sentence does not say who is speaking, so RBI's 'should' could be read as our advice. It is also the source of the shared-wording warning with Medium. That overlap is close to RBI's own language and is harmless.",
+      "fix": "Begin with 'For AI that can carry out actions, it adds that...' and rephrase the rest, for example 'institutions should set out what the AI may be used for and limit its access to what the job needs'."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+[server]
+address = "localhost"
+maxUploadSize = 25
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#26130B"
+backgroundColor = "#EFE9DD"
+secondaryBackgroundColor = "#FFFDF8"
+textColor = "#26130B"
+borderColor = "#D3C7B1"
+linkColor = "#57507F"
+baseRadius = "14px"
+buttonRadius = "full"
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Inter, sans-serif"
+headingFontWeights = [600, 600, 600]
+headingFontSizes = ["2.1rem", "1.5rem", "1.2rem"]
+greenBackgroundColor = "#DCE3CF"
+greenTextColor = "#3F5227"
+orangeBackgroundColor = "#EBDCC0"
+orangeTextColor = "#6E4712"
+violetBackgroundColor = "#DAD7E6"
+violetTextColor = "#4A4470"
+blueBackgroundColor = "#DAD7E6"
+blueTextColor = "#4A4470"
+redBackgroundColor = "#EFD3CA"
+redTextColor = "#84301B"
+grayBackgroundColor = "#E4DAC8"
+grayTextColor = "#5C5140"
+
+[theme.sidebar]
+backgroundColor = "#EFE9DD"
+
+[client]
+toolbarMode = "minimal"

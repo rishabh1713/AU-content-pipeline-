@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "The earlier must-fix is resolved here and upstream: approvals are now credited to the RBI guidance, only business rules are labelled as our judgement, and the guidance's scope is stated plainly. The proof column, the KYC failure and the reconstruction test remain useful, but the survey figures need dates.",
+  "scores": {"claim_support": 4, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "should fix",
+      "quote": "In Deloitte's global survey, close to three-quarters of companies plan to deploy agentic AI within two years",
+      "problem": "No date is given for either survey behind the problem section. Deloitte's fieldwork was August-September 2025 (F20) and Salesforce's was October-November 2025 (F17-F19), so both are over a year old, yet they are written in the present tense. brain/voice.md asks for who, where and when with every number, and the age matters for a reference piece on a fast-moving subject.",
+      "fix": "Add 'late 2025' to the Salesforce survey in the opening paragraph and '2025' to the Deloitte survey, and put the Deloitte findings in the past tense ('planned', 'reported'). The dates are in the scopes of F17 and F20; cut a few words elsewhere to stay under 1,500."
+    },
+    {
+      "severity": "optional",
+      "quote": "The case for sharing them begins when AI acts, the work crosses systems and someone will have to explain it later. Even then, we would start with one workflow.",
+      "problem": "Substack makes the same point in almost the same words: 'Once AI takes an action, the work crosses systems and someone may have to explain it later, we would share the controls. Start with one workflow like that.' A reader of both will notice.",
+      "fix": "Tie the sentence to this article's own case, for example by saying that the KYC update needs shared controls because it changes a core record and may be questioned later. Changing one of the two pieces is enough."
+    }
+  ]
+}

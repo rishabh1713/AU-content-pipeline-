@@ -1,0 +1,79 @@
+{
+  "insights": [
+    {
+      "insight": "The live Indian BFSI conversation is what an agent may do on its own. The RBI's voluntary AI guidance (December 2026) asks for limits on autonomy, defined human approval points, traceable actions and a way to stop an agent independently of it, and the RBI's 29 December trend report raises who is responsible when an agent errs. 'Kill switch' headlines are already crowded.",
+      "use": "Frame the operating system as where permissions, approvals, the action record and the stop control live across agents, not inside each tool. Hook on 'Who wrote down what this agent is allowed to do?' rather than on the kill switch. Explain RBI once and call the guidance voluntary.",
+      "signal": "Repetition across news, newsletters and blogs in December 2026",
+      "urls": [
+        "https://tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking",
+        "https://www.thetechbag.com/blog/rbi-ai-models-banks-kill-switch-chatbots-human",
+        "https://bajajbrokingmarkets.substack.com/p/the-rbi-wants-banks-to-put-a-kill"
+      ]
+    },
+    {
+      "insight": "After Microsoft Ignite in November, the argument is shifting from whether to have an agent control layer to who owns the rules it enforces. Greyhound Research argues vendors ship the tools but buyers must write the authority, and that evidence, approvals and recovery should sit outside any one suite.",
+      "use": "Speak to the CIO doubt 'Is this another platform to maintain?': ask which of rules, approvals and audit records the institution keeps if it changes model or suite. This is the sharpest disagreement to take a side on.",
+      "signal": "Repetition: lock-in and control layer debate across analyst, blog and Substack pieces",
+      "urls": [
+        "https://greyhoundresearch.com/microsoft-ignite-2026-when-agents-join-the-workforce-written-authority-becomes-the-control/",
+        "https://cloudedjudgement.substack.com/p/systems-of-record-won-the-saas-era",
+        "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/"
+      ]
+    },
+    {
+      "insight": "'Agentic OS' is being attached to very different products (finance, bank, lender, telecom and consulting platforms), and some explainers say many are a chatbot or a platform with a thicker dashboard.",
+      "use": "Do not open by announcing a new category. Offer a plain test a reader can apply, for example: does it finish the task, stop for sign-off, and leave a record across more than one system?",
+      "signal": "Repetition across vendor launches and explainers; skeptical pieces are partly vendor-written",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/nilus-launches-agentic-operating-system-140000813.html",
+        "https://pancake.ai/blog/what-is-agentic-operating-system",
+        "https://www.knowlee.ai/blog/agentic-os-vs-agent-platform-2026"
+      ]
+    },
+    {
+      "insight": "Year-end pieces repeat that the era of AI pilots is over, with a bank platform vendor blaming stalls on each pilot being built from scratch and compliance checked at the end. 'Pilot to production' and assorted failure-rate statistics are overused.",
+      "use": "Skip the failure percentage and the 'era of experiments is over' line. Show one workflow where a standalone tool hands work back to a person, which answers 'The pilot worked, so why is it stuck?'",
+      "signal": "Repetition across vendor reports and blogs",
+      "urls": [
+        "https://www.backbase.com/blog/ai-pilots-to-production-banking-2027",
+        "https://www.synechron.com/en-ae/insight/the-production-gap-in-agentic-ai"
+      ]
+    },
+    {
+      "insight": "The Ken reported in November that AI agents at some Indian lenders misfired, including a near-sent offer for a non-existent product at HDFC Bank; HDFC publicly disputes the account. It drew attention to agents acting on customers faster than checks do.",
+      "use": "Use only the unnamed scenario (an agent drafts a customer offer: what stops it going out?) as a hook. Do not name the banks or treat the episode as fact.",
+      "signal": "judgement",
+      "urls": [
+        "https://the-ken.com/story/hdfc-kotak-banks-find-out-what-happens-when-ai-goes-rogue/"
+      ]
+    },
+    {
+      "insight": "Insurance now has a fresh reality check: a Geneva Association survey (December) says many insurers run or scale agentic AI, none calls it embedded in the operating model, and workflow redesign and talent are bigger barriers than technology.",
+      "use": "Angle for insurance readers: deploying agents is not the same as running on them. 'Operating model before operating system' is a less used way into the topic. Any figure needs checking in the evidence stage.",
+      "signal": "judgement",
+      "urls": [
+        "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+      ]
+    },
+    {
+      "insight": "Late December newsletters are asking who can give an agent new access, prompted by OpenAI's internal EIM-1 incident: the point is that one person could widen access without a second approval.",
+      "use": "A practitioner hook about failure modes: approval is needed to expand what an agent can reach, not only to approve its outputs. Avoid rogue-AI framing and verify the incident from a primary source before mentioning it.",
+      "signal": "Repetition across several December newsletters; visible reactions are minimal",
+      "urls": [
+        "https://nseshadri.substack.com/p/who-gets-to-say-yes-to-an-ai-agent",
+        "https://labs.cloudsecurityalliance.org/research/frontier-ready-digest-20261217/",
+        "https://rakeshgohel.substack.com/p/agents-get-identities-inboxes-and"
+      ]
+    },
+    {
+      "insight": "2027 BFSI event agendas repeat the same questions: copilots to autonomous workflows, where agents act alone versus with humans, and whether AI pays for itself in cost-to-serve and revenue. Formats in use are question headlines, 'what is happening / why it matters' blocks and 2027 prediction lists, the last now crowded.",
+      "use": "Answer one agenda question directly, for example which steps in a claim or renewal an agent may finish alone. Prefer a question hook and a short decision table over another 2027 prediction list. Overused overall: agent washing, agent sprawl, kill switch, pilots to production.",
+      "signal": "Repetition across event pages and newsletters; no meaningful public reaction counts were visible",
+      "urls": [
+        "https://bfsileaders.eletsonline.com/",
+        "https://bfsitechsummit.in/",
+        "https://ismg.events/summit/cio-inc-inside-track-bfsi-2027/"
+      ]
+    }
+  ]
+}

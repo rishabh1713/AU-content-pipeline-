@@ -1,0 +1,78 @@
+{
+  "insights": [
+    {
+      "insight": "'Agentic OS' is contested and crowded: several vendors sell something under that name or close to it, while skeptics say the label signals a maturity that is often not built and is not an operating system in the technical sense.",
+      "use": "Open by testing the label instead of celebrating it: ask what must exist before anything deserves to be called an operating system (shared rules, approvals, a record of every action, a way to stop it). Avoid an unqualified 'the rise of the agentic OS' hook.",
+      "signal": "Repetition across vendor pages and several skeptical posts; no visible reaction counts. Some of these pages may be older than 90 days.",
+      "urls": [
+        "https://www.lyzr.ai/agentic-os/",
+        "https://www.kapture.cx/agent-os/",
+        "https://shelf.io/agentic-os/",
+        "https://www.knowlee.ai/blog/is-the-os-metaphor-right-for-ai-agents",
+        "https://ai.plainenglish.io/the-agentic-os-isnt-an-operating-system-db95be362893"
+      ]
+    },
+    {
+      "insight": "A November 2026 BCG benchmark of 26 systemically important banks drew a sharp contrast: agents are permitted in production at most of them, but very few have a comprehensive framework to monitor and control them.",
+      "use": "Frame the shift as 'agents have arrived, the layer around them has not', which is a sharper hook than 'pilots are stuck'. Any figure must be verified and cited by the evidence step, and the sample is large global banks, not Indian BFSI.",
+      "signal": "BCG publication plus press release pickup; judgement that the contrast makes a strong hook.",
+      "urls": [
+        "https://www.bcg.com/publications/2026/ai-governance-banking-benchmark",
+        "https://pr.midvalejournal.com/article/Operationalizing-AI-Governance-Gives-Banks-an-Advantage-in-Scaling-AI/6af69a2945631dcbed09cd5d"
+      ]
+    },
+    {
+      "insight": "RBI's Responsible AI guidance of 10 December 2026 pushed kill switches, limits on agent autonomy, traceability and third-party accountability into the Indian conversation. Coverage leads heavily with 'kill switch' and describes the guidance as voluntary for now.",
+      "use": "Do not lead with the kill switch or retell the guidance. Ask the architecture question it raises: can you stop or reconstruct an action that crosses several separate tools? The company already ran a governance series in December, so keep this to one supporting beat.",
+      "signal": "Repeated across many Indian news, law and developer sites.",
+      "urls": [
+        "https://www.business-standard.com/finance/news/rbi-seeks-board-approved-ai-policies-kill-switches-for-autonomous-agents-126121001227_1.html",
+        "https://theprint.in/tech/a-human-firmly-in-the-loop-rbi-proposes-kill-switch-for-ai-used-by-banks-nbfcs/2970201/",
+        "https://www.kotakneo.com/news/regulations/rbi-seeks-human-control-over-autonomous-ai-actions-in-banking-through-voluntary-guidance-with-kill-switch-safeguards-for-banks-nbfcs-and-fintechs/",
+        "https://dev.to/shamuddin/rbi-raai-guidance-banks-must-keep-an-ai-kill-switch-ready-551b"
+      ]
+    },
+    {
+      "insight": "Large platform vendors now compete to be the control plane for agents. Microsoft Ignite (November) pushed a cross-vendor agent registry and shadow-agent discovery, and AWS re:Invent (early December) pushed agent identity, runtime policy and cost tracking.",
+      "use": "Answer the CIO's 'another platform to maintain?' doubt: a registry or runtime control tells you an agent exists and what it may access, not whether a claim or renewal was completed under the right business rule. Separate IT control planes from a business operating layer.",
+      "signal": "Repetition across many event recaps and analyst-style posts.",
+      "urls": [
+        "https://techcommunity.microsoft.com/blog/agent-365-blog/microsoft-ignite-2026-your-guide-to-agent-365/4571750",
+        "https://techwatch.news/news/2026-11-28-microsoft-ignite-2026-agent-governance-foundry",
+        "https://techstrong.ai/features/best-of-2026-reinvent-2026-welcome-to-the-agent-trust-show/"
+      ]
+    },
+    {
+      "insight": "The talk is moving from what agents can do to what they cost and whether they are worth running. Forrester's re:Invent note argues that knowing an agent's cost does not show its value.",
+      "use": "Hook on cost per completed case rather than cost per conversation or token: separate tools make end-to-end cost and outcome hard to see. This fits 'completed work matters' and is less worn than sprawl.",
+      "signal": "Judgement, supported by event coverage from several outlets.",
+      "urls": [
+        "https://www.forrester.com/blogs/aws-reinvent-2026-taming-the-cost-of-agentic-ai/",
+        "https://techstrong.ai/features/best-of-2026-reinvent-2026-welcome-to-the-agent-trust-show/",
+        "https://timelinedigi.com/news/microsoft-agent-365-ignite-2026-shadow-agents-spend-controls-what-it-means"
+      ]
+    },
+    {
+      "insight": "A recurring question is who owns an agent after launch: its outcomes, residual risk, running cost and the decision to keep it live. Commentators agree accountability stays with the licensed institution but differ on who owns the cost.",
+      "use": "Write to the transformation leader: with many standalone tools, ownership splits by tool; a shared operating layer lets one business owner answer for a whole process. Present this as an argument, not a proven effect.",
+      "signal": "Repeated question across consultancy, vendor and Substack pieces, mostly opinion; no visible reaction counts.",
+      "urls": [
+        "https://dwaynegefferie.substack.com/p/ai-accountability",
+        "https://efiglobal.substack.com/p/when-the-agent-gets-it-wrong-who",
+        "https://www.brillio.com/insights/perspectives/thought-leadership/who-owns-the-economics-of-bank-ai-intelligence/",
+        "https://www.backbase.com/blog/how-banks-prove-accountability-for-an-ai-agents-decision"
+      ]
+    },
+    {
+      "insight": "Overused angles and phrases: Gartner's June 2025 forecast that over 40% of agentic AI projects will be cancelled, 'pilot purgatory' or 'pilot to production', 'agent sprawl', 'agent washing', 'from chatbots to agents' and the Windows-style OS metaphor.",
+      "use": "Avoid these as hooks or headlines. Start instead from one concrete handoff in BFSI work (for example a claim that passes through several tools and still waits for a person to stitch it together), labelled as illustrative.",
+      "signal": "Repetition across sites; the forecast is recycled by many 2026 posts and is not new.",
+      "urls": [
+        "https://www.digitalapplied.com/blog/agentic-ai-project-cancellations-gartner-40-percent-2026",
+        "https://www.unblu.com/en/blog/ai-agents-for-banking-are-stuck-in-pilot-purgatory",
+        "https://www.lyzr.ai/blog/ai-agent-inventory-bank/",
+        "https://toptoolstack.com/ai-buzzwords-2026/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "title": "Faster summary, same wait for the customer",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Faster summary, *same wait* for the customer",
+      "subtitle": "A tool speeds up a step. A customer waits for the whole case."
+    },
+    {
+      "type": "steps",
+      "title": "The summary is done. The claim *still waits*",
+      "steps": [
+        {"text": "AI summarises the surveyor's report on a shop fire", "by": "tool"},
+        {"text": "Wait until someone raises a coverage question", "by": "person"},
+        {"text": "Wait until the answer comes back", "by": "person"},
+        {"text": "Wait until the payment is approved", "by": "person"}
+      ],
+      "note": "A hypothetical example."
+    },
+    {
+      "type": "dots",
+      "title": "Reported profit impact is *essentially unchanged*",
+      "marked": 37,
+      "marked_label": "say AI has contributed to operating profit (EBIT)",
+      "rest_label": "all other respondents",
+      "source": "McKinsey Global Survey, 1,719 participants in 97 nations, May-June 2026. Compared with a year earlier."
+    },
+    {
+      "type": "statement",
+      "title": "AI is still helping *in specific functions*",
+      "text": "Respondents without enterprise-level impact still report financial gains in specific functions. These figures cover all kinds of AI use, and they don't test my point about waiting.",
+      "source": "McKinsey Global Survey, 1,719 participants in 97 nations, May-June 2026"
+    },
+    {
+      "type": "statement",
+      "title": "High performers more often *redesign the workflow*",
+      "text": "Nearly three-quarters of \"AI high performers\" say they fundamentally redesigned workflows because of AI, against one-quarter of other respondents. That is an association, not proof of cause.",
+      "source": "McKinsey Global Survey, 2026: 92 high performers, 1,429 other respondents"
+    },
+    {
+      "type": "statement",
+      "title": "I would look first *between the steps*",
+      "text": "If nobody owns the coverage question today, an \"agentic operating system\" laid over that handoff will inherit the gap."
+    },
+    {
+      "type": "list",
+      "title": "Before you approve *the next tool*",
+      "items": [
+        "Draw a closed case as a timeline",
+        "Mark where it sat waiting",
+        "Ask the sponsor which wait the tool will shorten",
+        "Ask who owns that wait today"
+      ]
+    },
+    {
+      "type": "close",
+      "title": "Which wait will it shorten, and *who owns it*?",
+      "text": "If the sponsor can't say, settle that before you buy."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "verdict": "pass",
+  "summary": "The requested wording change is accurate: the RBI guidance sets out by name the types of regulated entity it covers, insurers are not among them, and the stock-exchange ambiguity is gone. The draft remains a usable, well-sourced buyer's reference, with one small loss of scope in the RBI paragraph and a few points of wording.",
+  "scores": {"claim_support": 4, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "should fix",
+      "quote": "says AI that can use tools or execute actions should have a defined scope of use and controls",
+      "problem": "The guidance limits this passage to models capable of invoking tools or initiating actions 'on its own'. Dropping those words widens the scope to any AI that uses tools, although the article's design argument depends on that distinction. F26 and the newsletter both keep the qualifier, so the fault is in this draft only.",
+      "fix": "Write 'says AI that can use tools or execute actions on its own should have a defined scope of use and controls'. Leave the rest of the sentence as it is."
+    },
+    {
+      "severity": "optional",
+      "quote": "It covers banks, non-banking financial companies and other RBI-regulated entities it names",
+      "problem": "This sentence is now correct and needs no change. However, F26's scope in the fact bank still says 'other listed regulated entities', which is where the ambiguity began and could bring it back in a later draft.",
+      "fix": "Do not change the draft. In fact_bank.json, change F26's scope to 'banks, NBFCs and other RBI-regulated entities it names'."
+    },
+    {
+      "severity": "optional",
+      "quote": "integrating systems was a reported struggle for 78% of respondents, and 64.5% called data governance and security \"very severe\" challenges. Those figures span industries instead of isolating banking or insurance",
+      "problem": "The opening reads stiffly. 'A reported struggle for' and 'instead of isolating' are not how a person would say this.",
+      "fix": "Write '78% of respondents said they struggle with system integration, and 64.5% called data governance and security \"very severe\" challenges. The figures cover many industries, not banking or insurance alone'."
+    },
+    {
+      "severity": "optional",
+      "quote": "Our inference is that end-to-end traceability becomes harder when every tool keeps its own record. In [RBI's 2025 survey](F23), 18% of the 127 entities",
+      "problem": "Placed directly after the inference, the survey figure can look like evidence for it. The survey measured whether audit logs were kept, not whether separate tools make tracing harder.",
+      "fix": "Start a new paragraph at the survey and introduce it separately, for example: 'Many institutions have a more basic gap to close.'"
+    }
+  ]
+}

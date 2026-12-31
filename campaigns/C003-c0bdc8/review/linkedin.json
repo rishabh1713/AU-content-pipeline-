@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "summary": "All four earlier issues are resolved: the argument now rests on the 96% of systems that only advise, the unsupported business-case line is gone, and the concentration caveat is stated. Every figure matches its fact and source, and the post leaves a leader with one arguable idea and a test to run this week.",
+  "scores": {"claim_support": 5, "usefulness": 4, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "#AgenticAI #Banking #Insurance #BFSI #Operations",
+      "problem": "The survey covers only banks and NBFCs, the RBI guidance does not mention insurers, and the example is a loan. An insurance reader who follows the tag finds nothing about insurance.",
+      "fix": "Replace #Insurance with a tag that matches the example, such as #Collections. Do not add an insurance claim just to justify the tag."
+    }
+  ]
+}

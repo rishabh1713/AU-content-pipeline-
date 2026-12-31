@@ -1,0 +1,39 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@1,500&display=swap");
+
+.block-container { box-sizing: border-box; width: calc(100% - 2.5rem); max-width: 1180px; margin: 1.25rem auto; padding: 2.25rem 2.5rem 2.75rem;
+  background: #E4DAC8; border-radius: 28px; }
+[data-testid="stHeader"] { background: transparent; }
+[data-testid="stSidebar"], [data-testid="stSidebar"] > div { border-right: none; }
+h1 em, h2 em, h3 em { font-family: Lora, Georgia, serif; font-weight: 500; }
+
+/* Side navigation as pills */
+[data-testid="stSidebar"] :is(.st-key-page, .stRadio, [role="radiogroup"], [role="radiogroup"] > div) { width: 100%; }
+[data-testid="stSidebar"] [data-testid="stRadioOption"] { width: 100%; padding: .65rem 1rem; margin: 0;
+  border-radius: 14px; cursor: pointer; }
+[data-testid="stSidebar"] [data-testid="stRadioOption"] > div > div:not([data-testid]) { display: none; }
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover { background: #E4DAC8; }
+[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"] { background: #BDB8D2; }
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:has(input:focus-visible) { outline: 2px solid #26130B; }
+
+/* Cards */
+[class*="st-key-card"] { background: #F7F3EA; border: none; border-radius: 20px; padding: 1.35rem; }
+/* Tall enough for the longest titles, so the cards line up */
+[class*="st-key-card-post"] { min-height: 300px; justify-content: space-between; }
+[class*="st-key-card-dark"] { background: #26130B; }
+[class*="st-key-card-dark"] :is(p, span, strong, div) { color: #F7F3EA; }
+[class*="st-key-card-dark"] button { background: transparent; border-color: #8F8670; }
+[class*="st-key-card-dark"] button:hover { border-color: #F7F3EA; }
+
+/* Steps on the Process page */
+[class*="st-key-steps"] [data-testid="stExpander"] details { background: #F7F3EA; border: none; border-radius: 18px; }
+[class*="st-key-steps"] [data-testid="stExpander"] summary { padding: .9rem 1.2rem; }
+
+@media (max-width: 640px) { .block-container { width: 100%; padding: 3.5rem 1.1rem 2rem; margin: 0; border-radius: 0; }
+  [class*="st-key-card-post"] { min-height: 0; } }
+
+/* Post cards: two by two when four across would squeeze the text */
+@media (min-width: 641px) and (max-width: 1280px) {
+  [data-testid="stHorizontalBlock"]:has([class*="st-key-card-post"]) { flex-wrap: wrap; }
+  [data-testid="stHorizontalBlock"]:has([class*="st-key-card-post"]) > [data-testid="stColumn"] { flex: 1 1 calc(50% - 1rem); min-width: calc(50% - 1rem); }
+  [class*="st-key-card-post"] { min-height: 230px; }
+}

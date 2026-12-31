@@ -1,0 +1,175 @@
+{
+ "sources": [
+  {
+   "url": "https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "publisher": "Reserve Bank of India",
+   "published": "2026-12-10",
+   "type": "primary",
+   "stance": "supports",
+   "why": "Voluntary guidance: paragraphs 137-145 cover agent scope, least permissions, human approval boundaries, traceability and intervention independent of the agent."
+  },
+  {
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64113",
+   "title": "RBI issues 'Guidance on Regulatory Principles for Model Risk Management, 2026'",
+   "publisher": "Reserve Bank of India",
+   "published": "2026-12-03",
+   "type": "primary",
+   "stance": "supports",
+   "why": "Proves the model risk guidance covering third-party and AI models was issued; only title and date were read here, so take agent safeguards (limits on actions, kill switches, accountability) from the MediaNama spare: https://www.medianama.com/2026/12/223-rbi-final-risk-management-guidelines-agentic-ai/"
+  },
+  {
+   "url": "https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306",
+   "title": "FREE-AI Committee Report: Framework for Responsible and Ethical Enablement of Artificial Intelligence",
+   "publisher": "Reserve Bank of India",
+   "published": "2025-08-13",
+   "type": "primary",
+   "stance": "context",
+   "why": "Survey of 612 supervised entities: 20.8% using or developing AI; among 127 AI users, 18% kept audit logs and 14% monitored performance in real time."
+  },
+  {
+   "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026",
+   "title": "Artificial intelligence in UK financial services - 2026",
+   "publisher": "Bank of England and Financial Conduct Authority",
+   "published": "2026-10-26",
+   "type": "primary",
+   "stance": "challenges",
+   "why": "UK survey (196 firms): 80% have agents in production for decision support but only 2% allow broad autonomy; integration and legacy systems are constraints."
+  },
+  {
+   "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai",
+   "title": "The state of AI in 2026: On the road to ROI",
+   "publisher": "McKinsey & Company",
+   "published": "2026",
+   "type": "primary",
+   "stance": "context",
+   "why": "40% of respondents at firms over $1bn revenue are scaling agents, up from 27% (search extract; page timed out, and the 80% productivity / 37% EBIT figures in the research leads were not re-confirmed)."
+  },
+  {
+   "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-ai-operating-system-a-new-way-for-ceos-to-run-the-enterprise",
+   "title": "The AI operating system: A new way for CEOs to run the enterprise",
+   "publisher": "McKinsey & Company",
+   "published": "2026",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "Defines an AI operating system (enterprise context, cross-function reasoning, guardrails); page timed out, so wording and date rest on the research leads and must be checked."
+  },
+  {
+   "url": "https://www.ey.com/en_dk/insights/financial-services/how-governed-intelligence-can-scale-agentic-banking",
+   "title": "How governed intelligence can scale agentic banking",
+   "publisher": "EY",
+   "published": "2026-09-01",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "Argues isolated use cases rarely change bank economics and that agents need an orchestration layer for handoffs, permissions and approvals (EY's view)."
+  },
+  {
+   "url": "https://www.deloitte.com/uk/en/Industries/financial-services/blogs/ai-architecture-in-banking.html",
+   "title": "AI architecture in banking",
+   "publisher": "Deloitte UK",
+   "published": "2026-08-31",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "Argues agentic AI in banking is an architecture problem needing data lineage, orchestration, human accountability and resilience."
+  },
+  {
+   "url": "https://www.bcg.com/publications/2025/india-insurtech-ai-genai-trends",
+   "title": "India insurtech: AI and GenAI trends",
+   "publisher": "Boston Consulting Group",
+   "published": "2025-10-30",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "Globally, over 90% of insurers have started AI pilots but only about 7% have scaled enterprise-wide (not an India figure)."
+  },
+  {
+   "url": "https://www.dqindia.com/news/86-of-indian-firms-are-scaling-ai-but-only-13-lead-on-maturity-pwc-12939945",
+   "title": "86% of Indian firms are scaling AI but only 13% lead on maturity: PwC",
+   "publisher": "PwC India (reported by Dataquest)",
+   "published": "2026-12-23",
+   "type": "secondary",
+   "stance": "context",
+   "why": "Survey of 230 Indian enterprises: 23% have agents in production; the PwC original blocked reading: https://www.pwc.in/press-releases/2026/86--of-indian-enterprises-surveyed-are-scaling-ai--but-only-13--.html"
+  },
+  {
+   "url": "https://alphastreet.com/india/hdfc-bank-limited-hdfcbank-q4-2026-earnings-call-transcript/",
+   "title": "HDFC Bank Q4 FY2026 earnings call transcript",
+   "publisher": "HDFC Bank (transcript by AlphaStreet)",
+   "published": "2026-04-18",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "CEO states an in-house Agentic Studio and Agentic Mesh, with five use cases in production and 14 in development (self-reported; bank's own PDF blocked reading)."
+  },
+  {
+   "url": "https://www.insurancebusinessmag.com/asia/news/technology/indias-insurance-regulator-steps-in-to-govern-ai-adoption-579846.aspx",
+   "title": "India's insurance regulator steps in to govern AI adoption",
+   "publisher": "Insurance Business",
+   "published": "2026-06-19",
+   "type": "secondary",
+   "stance": "context",
+   "why": "IRDAI (insurance regulator) formed an AI working group covering governance, audit and stress testing; no outcome found yet."
+  },
+  {
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+   "title": "Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027",
+   "publisher": "Gartner",
+   "published": "2025-06-25",
+   "type": "secondary",
+   "stance": "challenges",
+   "why": "Forecast (not a result) of cancellations from cost, unclear value and weak risk controls, plus agent washing; page blocked, spare: https://www.cio.com/article/405106/the-6-most-overhyped-technologies-in-it.html"
+  },
+  {
+   "url": "https://www.itpro.com/business/business-strategy/australias-biggest-bank-cut-staff-for-ai-then-it-backtracked-and-its-one-of-many-scrapping-plans-for-automated-customer-support-teams",
+   "title": "Australia's biggest bank cut staff for AI, then it backtracked",
+   "publisher": "ITPro",
+   "published": "2025-09-12",
+   "type": "secondary",
+   "stance": "challenges",
+   "why": "Named APAC case: Commonwealth Bank reversed 45 job cuts linked to an AI chatbot after a union disputed the claimed fall in call volumes (a chatbot, not an agentic system)."
+  },
+  {
+   "url": "https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240",
+   "title": "Guidance on Regulatory Principles for Model Risk Management, 2026 (DoR.ORG.REC.271/26-01-001/2026-27)",
+   "publisher": "Reserve Bank of India",
+   "published": "2026-12-03",
+   "type": "primary",
+   "stance": "supports",
+   "why": "Final text: para 54(ii) requires defined scope, action limits, least privilege, traceability and access reviews for models that invoke tools or systems (Id=5089 is the June draft; do not cite it)."
+  },
+  {
+   "url": "https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026",
+   "title": "We're on the road to ROI - McKinsey's verdict on AI in 2026",
+   "publisher": "diginomica",
+   "published": "2026-11-04",
+   "type": "secondary",
+   "stance": "context",
+   "why": "Readable spare quoting McKinsey State of AI 2026: large firms scaling agents 40% (from 27%), smaller flat at 22%, 80% productivity gains, 37% any EBIT impact, about 6% high performers."
+  },
+  {
+   "url": "https://www.cio.com/article/405106/the-6-most-overhyped-technologies-in-it.html",
+   "title": "The most overhyped technologies in IT",
+   "publisher": "CIO.com",
+   "published": "2025-07-14",
+   "type": "secondary",
+   "stance": "challenges",
+   "why": "Readable spare quoting Gartner's June 2025 forecast that over 40% of agentic AI projects will be scrapped by end-2027, and its agent-washing warning."
+  },
+  {
+   "url": "https://www.uber.com/blog/designing-mcp-gateway/",
+   "title": "Designing MCP Gateway",
+   "publisher": "Uber",
+   "published": "2026-10-01",
+   "type": "primary",
+   "stance": "supports",
+   "why": "Named first-party case: separately built agent integrations fragmented tooling and duplicated infrastructure, so Uber built a shared gateway (800+ MCP servers, 5,000+ tools); no before-and-after outcome metrics."
+  },
+  {
+   "url": "https://www.theasianbanker.com/updates-and-articles/how-is-dbs-redesigning-banking-operations-around-ai",
+   "title": "How is DBS redesigning banking operations around AI?",
+   "publisher": "The Asian Banker",
+   "published": "2026-11-30",
+   "type": "secondary",
+   "stance": "supports",
+   "why": "Named APAC bank gives staff AI access through one common platform with tiered agent controls; SGD 1 billion 2025 value covers all AI and analytics, not the platform alone, and no comparison with separate tools."
+  }
+ ]
+}

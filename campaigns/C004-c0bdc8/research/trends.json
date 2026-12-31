@@ -1,0 +1,75 @@
+{
+  "insights": [
+    {
+      "insight": "The freshest India hook is RBI's voluntary AI guidance of 10 December 2026. Commentary keeps returning to agent limits, approvals, and the ability to override or suspend an agent independently of the agent itself, often shortened to 'kill switch'.",
+      "use": "Open on a CIO's question: if your agents sit in separate tools, where do you stop them from? Call the guidance voluntary, do not imply it requires a platform, and verify against RBI's own text. The company's December governance series already ran, so use this as a doorway to architecture rather than another governance explainer.",
+      "signal": "repetition across sites (news, vendor blogs, DEV posts); no reaction counts seen",
+      "urls": [
+        "https://www.aninews.in/news/business/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking20261229130640/",
+        "https://www.aivar.tech/blog-posts/what-rbis-two-december-documents-ask-of-an-ai-agent",
+        "https://dev.to/shamuddin/rbi-ai-guidelines-banks-need-agent-kill-switches-j9l"
+      ]
+    },
+    {
+      "insight": "Year-end talk has shifted from what agents can do to whether anyone can see, stop and identify them. Gartner's 2027 trends, vendor predictions and 30 December reporting all lean on control and traceability.",
+      "use": "Turn it into a three-question test a reader can run on their own estate: what did the agent do, can you stop it mid-task, and which agent was it? Then argue that answering across separate tools is the real reason to want a shared layer. Most of the statistics in circulation come from security vendors, so treat them as hooks to check, not facts.",
+      "signal": "repetition across sites",
+      "urls": [
+        "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/",
+        "https://www.cdotrends.com/story/5195/gartners-2027-tech-trends-turn-governing-ai-agents",
+        "https://www.securityweek.com/2027-prediction-the-agentic-ai-pendulum-swings-back-toward-human-control/"
+      ]
+    },
+    {
+      "insight": "'Agentic operating system' is already a crowded vendor label (finance teams, banking, telecom, desktop), and buyers are being warned about agent washing. Some forum readers also doubt that anything 'agentic OS' is reliable yet.",
+      "use": "Do not lead with the label or call the shift settled. Define it by observable things (shared business rules, approvals, a record of every action) and invite the reader to test any claimant, including us, against them.",
+      "signal": "repetition across sites; the forum doubts are a few older comments",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/nilus-launches-agentic-operating-system-140000813.html",
+        "https://investors.fiserv.com/news-releases/news-release-details/fiserv-launches-agentos-operating-system-agentic-ai-banking",
+        "https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-warns-of-agent-washing-risks-in-supply-chain-planning-technology-market",
+        "https://news.ycombinator.com/item?id=47459915"
+      ]
+    },
+    {
+      "insight": "The live disagreement is platform versus point tools. The dissent says a standalone tool is cheaper and simpler unless work crosses systems, acts on them and needs one approval trail, and that a platform can trade sprawl for lock-in.",
+      "use": "Concede it openly: some jobs should stay point tools. A claims or renewals journey that crosses systems is the case where they should not. Answer the CIO's two doubts, lock-in and one more platform to maintain, in the body.",
+      "signal": "repetition across vendor and newsletter pages; no reaction counts seen",
+      "urls": [
+        "https://nagent.ai/resources/blog/ai-agent-platform-or-point-ai-tools-how-to-decide",
+        "https://www.adai.news/p/ai-agent-sprawl-consolidation-2026",
+        "https://beehivestrategy.com/blog/articles/enterprise-ai-vendor-landscape-q4-2026"
+      ]
+    },
+    {
+      "insight": "'Redesign the workflow, not just add agents' is a recurring essay line, including the point that speeding up one step does not fix the handoff to the next. Several of these essays predate the 90-day window.",
+      "use": "Skip the general sermon and show one handoff instead, such as a claim moving from intake to document check to approval, and where it stalls between tools. This suits Substack and the carousel.",
+      "signal": "repetition across sites; recency only partly confirmed",
+      "urls": [
+        "https://subhankardeyve.substack.com/p/your-ai-workflow-needs-a-blueprint",
+        "https://tonymoroney.substack.com/p/stop-deploying-agents-start-redesigning",
+        "https://craftingaiproducts.substack.com/p/ai-transformation-is-not-a-backlog"
+      ]
+    },
+    {
+      "insight": "Overused angles and phrases: pilot purgatory, 'from pilot to production' with a scary percentage, agent sprawl with a Gartner agent-count forecast, 'from chatbots to autonomous operations', 'the orchestration layer is the new battleground', and 'the operating system for X'.",
+      "use": "Avoid these as headlines and first lines. Start from a concrete moment in a BFSI process or a question a named role would ask, such as 'The pilot worked, so why is it stuck?', used once and in the reader's words.",
+      "signal": "repetition across sites",
+      "urls": [
+        "https://www.unblu.com/en/blog/ai-agents-for-banking-are-stuck-in-pilot-purgatory",
+        "https://www.lyzr.ai/blog/ai-agents-in-banking-2026-from-chatbot-theater-to-autonomous-operations-lyzr-ai/",
+        "https://theaiinsider.tech/2026/12/28/ais-next-chapter-industry-leaders-share-their-predictions-for-2027/",
+        "https://www.itpro.com/technology/artificial-intelligence/half-of-agentic-ai-projects-are-still-stuck-at-the-pilot-stage-but-thats-not-stopping-enterprises-from-ramping-up-investment"
+      ]
+    },
+    {
+      "insight": "Format: no public engagement counts turned up, so nothing here is proven to draw responses. A plain buyer's test or side-by-side ('separate tool vs shared layer') is likely to invite more replies than another prediction list, which late December is full of.",
+      "use": "Build the carousel as a side-by-side of one journey or a short self-check, and end with a specific question such as 'Which of these can you not answer today?'",
+      "signal": "judgement",
+      "urls": [
+        "https://theaiinsider.tech/2026/12/28/ais-next-chapter-industry-leaders-share-their-predictions-for-2027/",
+        "https://aimagazine.com/ai-strategy/articles/predictions-2027-securing-the-age-of-ai-agents"
+      ]
+    }
+  ]
+}

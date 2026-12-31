@@ -1,0 +1,31 @@
+{
+  "verdict": "pass",
+  "summary": "All five round 1 issues are fixed: RBI is credited for the inventory, the loan comparison is now fair, the insurer limit is stated early, and the ending is new. The remaining points are small and none misleads the reader.",
+  "scores": {"claim_support": 4, "usefulness": 5, "originality": 4, "voice": 4, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "Deloitte reports that companies succeeding with agentic AI are [starting with lower-risk use cases, building governance capabilities and scaling deliberately](F12).",
+      "problem": "With its caveat cut, this sentence sits directly under our three-part rule and could be read as support for it. The harm is small because the rule is introduced as 'a judgement, not a finding', and the Deloitte claim itself is accurate. It also ends the section without saying why it is there.",
+      "fix": "Add one short sentence after it, for example 'That supports a measured start; it does not test our rule.' Alternatively, move the Deloitte sentence above 'Our rule of thumb'."
+    },
+    {
+      "severity": "optional",
+      "quote": "**The action record.** One history per case, showing which agent did what, using which information, and who approved it.",
+      "problem": "The passage of RBI's model risk guidance cited for access limits goes on to say that end-to-end traceability and periodic access review should be established. That is direct support for this control, but F28 stops before it, so the draft could not use it.",
+      "fix": "If the fact bank is reopened, add this from S02 paragraph 54 and credit it here in a clause. The article is accurate without it."
+    },
+    {
+      "severity": "optional",
+      "quote": "An unlisted agent cannot be reviewed or stopped",
+      "problem": "This is too absolute. Someone who happens to know about an unlisted agent can still stop it.",
+      "fix": "Write 'An unlisted agent is easily missed in a review or a stop'."
+    },
+    {
+      "severity": "optional",
+      "quote": "## A checklist for your next design meeting",
+      "problem": "There is no blank line between the Deloitte paragraph and this heading, which some Markdown converters need.",
+      "fix": "Insert a blank line before the heading."
+    }
+  ]
+}

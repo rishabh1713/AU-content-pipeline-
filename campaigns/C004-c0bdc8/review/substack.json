@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "summary": "The unsupported statement about Deloitte's India figures is gone, the objection now has its own voice through the finance head, and the Bajaj Finance wording stays close to the source. This is a clear, honest essay with a real position and no unsupported claims.",
+  "scores": {"claim_support": 5, "usefulness": 4, "originality": 4, "voice": 5, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "If separate, well-run tools proved just as easy to stop and to explain when several of them act on the same customer, our argument for sharing controls would weaken, and the sceptics would deserve to win outright. We haven't seen either kind of evidence.",
+      "problem": "C003's essay gave nearly the same test in its own 'What would change our mind' section: separate tools explaining a disputed case as well as a shared layer, followed by 'We haven't seen that evidence. We haven't seen the reverse either'. Holding the same position is fair, but regular subscribers may notice the repeat. The strategy asked for this test.",
+      "fix": "Acknowledge it in a clause, for example 'As we have said before', or shorten it to one sentence so the new platform-first test carries the section."
+    }
+  ]
+}

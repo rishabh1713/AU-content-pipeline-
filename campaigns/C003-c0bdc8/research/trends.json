@@ -1,0 +1,80 @@
+{
+  "insights": [
+    {
+      "insight": "The 'agentic operating system' label is crowded and loosely defined: vendors apply it to finance, lending, telecom and banking products as well as desktop-style tools. Overused: defining the term, drawing a layered architecture diagram, or announcing that 'the agentic OS era is here'.",
+      "use": "Do not open with a definition. Open with a test the reader can apply to anything sold under the label: can it finish one regulated task end to end, stop for sign-off, and show the record afterwards?",
+      "signal": "Repetition across vendor blogs, a December 2026 launch release and buyer guides; no reaction counts seen.",
+      "urls": [
+        "https://finance.yahoo.com/technology/ai/articles/nilus-launches-agentic-operating-system-140000813.html",
+        "https://pancake.ai/blog/what-is-agentic-operating-system",
+        "https://www.lyzr.ai/blog/best-agentic-os-platforms/"
+      ]
+    },
+    {
+      "insight": "The freshest conversation for Indian BFSI is about authority and accountability: once AI moves from advising to acting, who answers when an agent gets it wrong, and can the customer limit or revoke what it may do? An RBI Deputy Governor's speech (published 7 December) and the RBI trend report coverage (30 December) both raise it.",
+      "use": "Strongest hook: 'Advice is not the same as authority.' (a commentator's phrasing, not RBI's; do not attribute it to the regulator). Frame the OS as the place where an agent's permissions, sign-offs and record live. Check all regulatory detail against RBI sources in research.",
+      "signal": "Repetition across a news site, an independent blog and a newsletter in December 2026.",
+      "urls": [
+        "https://www.nationpress.com/national/rbi-banks-cant-outsource-ai-accountability",
+        "https://theoutpost.ai/news-story/india-s-central-bank-asks-who-is-to-blame-when-a-bank-s-ai-agent-goes-wrong-38690/",
+        "https://blog.rudrakasturi.com/rbi-agentic-ai-banking-supervision-customer-permissions-december-2026/"
+      ]
+    },
+    {
+      "insight": "RBI's December guidance on model risk and responsible AI has already produced a wave of explainers. A newsletter comment pushed it further: accountability needs evidence after launch, such as one inspectable record of agent actions, sampled reviews and tracked vendor changes.",
+      "use": "Skip the 'what the RBI said' summary, and avoid repeating the company's December three-part governance series. Ask an operational question instead: on a normal working day, could you reconstruct what one agent did on one case?",
+      "signal": "Repetition of coverage across sites; one substantive reader comment on the newsletter, whose unlabelled engagement numbers are small.",
+      "urls": [
+        "https://aisafetyindia.substack.com/p/ai-safety-india-newsletter-issue-2026-12-06",
+        "https://www.business-standard.com/opinion/editorial/rbi-s-ai-guidance-puts-banks-oversight-and-customer-protection-in-focus-126121401420_1.html"
+      ]
+    },
+    {
+      "insight": "A live disagreement: one camp says agents need one governed orchestration layer; another says narrow agents make point solutions viable again; a third calls platform-versus-point-solution the wrong question for AI buying. Most 'platform wins' posts come from platform vendors.",
+      "use": "Take a position that concedes something: agents can stay narrow, but approvals, business rules and the action record should be shared. That is more credible than 'point solutions are dead'.",
+      "signal": "Repetition across vendor posts and essays; no reaction counts seen; some pieces are undated and may be older than 90 days.",
+      "urls": [
+        "https://zaruko.com/insights/ai-agents-point-solutions",
+        "https://sfailabs.com/guides/why-most-platforms-vs-point-solutions-arguments-miss-the-ai-inflection",
+        "https://www.padiso.ai/blog/agent-orchestration-vs-point-solutions-platform-approach"
+      ]
+    },
+    {
+      "insight": "The CIO's counter-question to any 'OS' is lock-in: the layer that holds permissions, workflow logic and logs can be harder to leave than the model underneath it, so model portability does not mean platform portability.",
+      "use": "Answer the 'another platform to maintain?' doubt head on. Offer exit questions: who owns the rules, can the logs be exported, can models be swapped, what breaks if the layer is removed?",
+      "signal": "Repetition across vendor and trade writing; undated or possibly older than 90 days, so treat recency as judgement.",
+      "urls": [
+        "https://www.softwareseni.com/how-to-avoid-enterprise-ai-agent-platform-lock-in-with-multi-model-portability/",
+        "https://www.softwareseni.com/the-enterprise-agent-platform-war-what-it-is-why-it-matters-and-how-to-navigate-it/"
+      ]
+    },
+    {
+      "insight": "Tired phrases and stock openers: 'from pilot to production' (session titles and blog headlines), 'agent washing', 'agentic' applied to anything, and the recycled Gartner figures about cancelled projects and how few vendors are real.",
+      "use": "Avoid these as hooks. Replace 'pilot to production' with the business leader's own words, 'The pilot worked, so why is it stuck?', and name the specific step where it stalls: an exception, an approval or a system hand-off. The company line 'not just the conversation' also resembles common 'acts, not answers' copy, so show it with a case.",
+      "signal": "Repetition across many sites.",
+      "urls": [
+        "https://et-edge.com/conferences/bfsi-leadership/",
+        "https://emergentwire.com/analysis/why-agentic-ai-became-overused-term/",
+        "https://www.appstudio.ca/blog/agentwashing-enterprise-ai-agents/"
+      ]
+    },
+    {
+      "insight": "A format that visibly drew argument: a plain claim that activity is not outcome ('AI coding agents generate more code, but not more software'). Commenters debated review bottlenecks, weak AI-written tests and where the real constraint sits. It is about software development, not BFSI.",
+      "use": "Borrow the shape for operations, for example 'more AI tools, but not more closed cases', and support it only with facts from the fact bank. Present it as a question if no evidence supports the claim.",
+      "signal": "Visible reactions: Hacker News thread showing 365 points and 314 comments.",
+      "urls": [
+        "https://news.ycombinator.com/item?id=50059523"
+      ]
+    },
+    {
+      "insight": "'Context layer' and 'the missing layer' essays are multiplying, arguing over whether the new layer is a system of record, an abstraction over existing systems, or a record of decisions. The open question is whether it captures why a decision was made, not only the outcome.",
+      "use": "Angle for practitioners: a claim or KYC case file records the result, but the rule applied, the exception and the approver are what an operating layer should keep. Avoid presenting 'the missing layer' as a new idea.",
+      "signal": "Repetition across several Substack essays of mixed age (some older than 90 days); engagement not visible.",
+      "urls": [
+        "https://rmeerasahib.substack.com/p/agents-are-not-the-bottleneck-enterprise",
+        "https://airealizednow.substack.com/p/context-graphs-the-missing-layer",
+        "https://venkatapeetla.substack.com/p/the-enterprise-context-layer-the"
+      ]
+    }
+  ]
+}

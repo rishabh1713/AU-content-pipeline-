@@ -1,0 +1,19 @@
+{
+  "verdict": "pass",
+  "summary": "Both earlier problems are fixed: the finding now stands on its own and Fortune's caution has its own short line. One clear point, honest limits on every source and a test a business leader can run on a single case.",
+  "scores": {"claim_support": 5, "usefulness": 5, "originality": 4, "voice": 5, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "My guess is that many working pilots get lost between steps.",
+      "problem": "The image is slightly off. A working pilot does not get lost between steps; the time it saves does. This is the line that states the post's argument.",
+      "fix": "Write 'My guess is that the time many working pilots save gets lost between steps.' Keep 'My guess'."
+    },
+    {
+      "severity": "optional",
+      "quote": "complex cases are flagged for an officer, who can accept them, reject them or send them back.",
+      "problem": "The Axis slide says 'Accept, Reject & Re-upload, or Send back to Sales'. That may mean rejecting a document and asking for it again, but a reader could take it as rejecting the loan. The shortening began in F04's claim in the fact bank.",
+      "fix": "Write 'who can accept, reject and re-upload, or send back to sales before the case proceeds', and add the slide's full wording to F04's claim."
+    }
+  ]
+}

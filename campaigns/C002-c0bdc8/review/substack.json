@@ -1,0 +1,13 @@
+{
+  "verdict": "pass",
+  "summary": "The RBI adoption paragraph is now accurate and Tier 1 cannot be misread as the top tier. The essay takes a clear position, gives its opponents real evidence and admits the cost of its own advice; only one optional point remains.",
+  "scores": {"claim_support": 5, "usefulness": 4, "originality": 5, "voice": 5, "channel_fit": 5},
+  "issues": [
+    {
+      "severity": "optional",
+      "quote": "Still, it favours buying software where something suitable exists, and nothing in our advice requires building it in-house.",
+      "problem": "Shortly after the figures, Fortune says that in some cases organisations 'fetishize control' when a vendor would do the job better. The essay's advice is about keeping control, so a reader who follows the link may feel this part of the objection was passed over. F31's scope in the fact bank leaves the remark out.",
+      "fix": "If there is room (the draft is at 1,165 of 1,200 words), add one sentence: 'Fortune also warns that some firms cling to control for its own sake, so we would limit ownership to rules, approvals and records.' Add the remark to F31's scope first."
+    }
+  ]
+}

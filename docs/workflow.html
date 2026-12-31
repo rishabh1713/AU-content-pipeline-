@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content engine: how it works</title>
+<style>
+:root {
+  --paper: #F7F3EA; --sand: #E4DAC8; --ink: #26130B; --muted: #5C5140;
+  --accent: #BDB8D2; --accent-text: #57507F; --card: #FFFDF8; --line: #CDBFA6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 17px/1.55 "Segoe UI", system-ui, -apple-system, Helvetica, Arial, sans-serif; }
+.wrap { max-width: 1320px; margin: 0 auto; padding: 56px 32px 80px; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; letter-spacing: -0.025em; margin: 0 0 18px; max-width: 17ch; text-wrap: balance; }
+h2 { font-size: 1.7rem; line-height: 1.2; letter-spacing: -0.015em; margin: 0 0 18px; }
+p { margin: 0; max-width: 66ch; }
+.lead { font-size: 1.15rem; color: var(--muted); }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 3px solid var(--accent-text); outline-offset: 3px; }
+code { font-family: Consolas, Menlo, monospace; font-size: 0.88em; overflow-wrap: anywhere; }
+
+.replay { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 30px 0 34px; }
+.replay button { background: var(--ink); color: var(--paper); border: 0; border-radius: 999px; padding: 12px 24px; font-weight: 600; }
+.replay output { color: var(--muted); min-height: 1.6em; flex: 1 1 320px; }
+.replay.on { position: sticky; top: 0; z-index: 4; background: var(--paper); padding: 12px 0; margin: 18px 0 22px; }
+.replay b { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+.stage { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 32px; align-items: start; }
+.map { position: relative; display: grid; grid-template-columns: 92px repeat(3, minmax(0, 1fr)); column-gap: 30px; row-gap: 40px; }
+.map svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.lane { font-weight: 600; padding-bottom: 12px; border-bottom: 3px solid var(--line); }
+.lane span { display: block; font-weight: 400; font-size: 0.88rem; color: var(--muted); }
+.lane.you { border-color: var(--ink); } .lane.claude { border-color: var(--accent-text); }
+.phase { font-weight: 600; font-size: 1.05rem; padding-top: 13px; }
+.node { position: relative; z-index: 1; text-align: left; border-radius: 16px; padding: 13px 16px 14px; border: 2px solid transparent; width: 100%; line-height: 1.4; }
+.node strong { display: block; font-size: 1.02rem; }
+.node small { display: block; font-size: 0.88rem; }
+.node .reads { color: var(--accent-text); font-weight: 600; margin-top: 3px; }
+.node .who, .node .back { display: none; }
+.node.you { background: var(--ink); color: var(--paper); }
+.node.claude { background: #DCD9E8; }
+.node.python { background: var(--card); border-color: var(--line); }
+.node[aria-pressed="true"] { box-shadow: 0 0 0 4px var(--paper), 0 0 0 7px var(--accent-text); }
+.loop { position: absolute; z-index: 1; font-size: 0.82rem; line-height: 1.3; color: var(--accent-text); background: var(--paper); padding: 2px 6px; }
+
+.brain { grid-column: 2 / -1; position: relative; z-index: 1; background: var(--accent); border-radius: 16px; padding: 18px 22px; display: grid; grid-template-columns: auto 1fr; gap: 4px 22px; align-items: baseline; }
+.brain strong { font-size: 1.1rem; }
+
+.detail { position: sticky; top: 24px; background: var(--card); border: 2px solid var(--line); border-radius: 20px; padding: 24px; }
+.detail h3 { margin: 2px 0 12px; font-size: 1.3rem; line-height: 1.25; }
+.detail .kind { color: var(--accent-text); font-weight: 600; font-size: 0.92rem; }
+.detail dl { margin: 16px 0 0; } .detail dt { font-weight: 600; font-size: 0.9rem; margin-top: 13px; }
+.detail dd { margin: 2px 0 0; color: var(--muted); font-size: 0.95rem; overflow-wrap: anywhere; }
+.detail .close { display: none; }
+
+section { margin-top: 76px; scroll-margin-top: 24px; }
+nav { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: 24px; }
+.key { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 20px 0 16px; padding: 0; list-style: none; }
+.key i { display: inline-block; width: 18px; height: 18px; border-radius: 5px; vertical-align: -3px; margin-right: 8px; border: 2px solid transparent; }
+.arch { margin: 0 -14px 18px; } .arch svg { display: block; width: 100%; min-width: 980px; height: auto; }
+.note { color: var(--muted); }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; min-width: 560px; }
+th, td { text-align: left; vertical-align: top; padding: 13px 24px 13px 0; border-bottom: 1px solid var(--line); }
+th { font-size: 0.92rem; color: var(--muted); font-weight: 600; } td:first-child { font-weight: 600; width: 34%; }
+.gate { background: var(--ink); color: var(--paper); border-radius: 24px; padding: 36px; }
+.gate ol { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+.gate li { border-top: 3px solid var(--accent); padding-top: 13px; }
+.gate li b { display: block; }
+.gate li span { font-size: 0.94rem; color: var(--sand); }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+footer { margin-top: 64px; color: var(--muted); font-size: 0.95rem; }
+a { color: var(--accent-text); }
+
+@media (max-width: 1080px) {
+  .stage { grid-template-columns: minmax(0, 1fr); }
+  .detail { position: fixed; z-index: 5; inset: auto 12px 12px; top: auto; max-height: 48vh; overflow: auto; box-shadow: 0 8px 40px #26130b40; }
+  .detail:not(.open) { display: none; }
+  .detail .close { display: block; float: right; background: none; border: 0; text-decoration: underline; padding: 4px; }
+  .two { grid-template-columns: minmax(0, 1fr); }
+  .gate ol { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .wrap { padding: 36px 18px 60px; }
+  .map { grid-template-columns: minmax(0, 1fr); row-gap: 30px; }
+  .lane, .loop { display: none; }
+  .phase, .node, .brain { grid-column: 1 !important; grid-row: auto !important; }
+  .phase { font-size: 1.35rem; padding: 14px 0 0; margin-bottom: -16px; }
+  .node .who { display: block; font-size: 0.84rem; opacity: 0.8; } .node .back { display: block; font-size: 0.88rem; font-style: italic; }
+  .brain { grid-template-columns: 1fr; }
+  .gate { padding: 26px 22px; } .gate ol { grid-template-columns: 1fr; }
+}
+/* Inside the dashboard, which shows the architecture itself */
+.embed :is(h1, .lead, nav, #architecture, footer) { display: none; } .embed .wrap { padding-top: 20px; } .embed #steps { margin-top: 0; }
+@media print { .replay, .detail { display: none; } .stage { display: block; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>From one topic to four approved posts</h1>
+  <p class="lead">Claude does the thinking, Python does anything that must be exact, and nothing goes out until you approve it.</p>
+  <nav><a href="#architecture">The architecture</a><a href="#steps">Every step in order</a><a href="#approval">The approval rule</a><a href="#problems">When something goes wrong</a></nav>
+
+  <section id="architecture">
+    <h2>The architecture</h2>
+    <p>Research and brand memory meet in one shared brain. An orchestrator then runs the agents that write and review.</p>
+    <ul class="key"><li><i style="background:var(--ink)"></i>You</li><li><i style="background:#DCD9E8"></i>Claude agent</li><li><i style="background:var(--card);border-color:var(--line)"></i>Input, or a Python script</li><li>Dashed line: work or lessons going back</li></ul>
+    <div class="scroll arch">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1620 1300" role="img" aria-label="Architecture: your input goes to four research agents. Checked facts and brand memory form the shared brain. The orchestrator runs a strategist, four writers, automatic checks, a reviewer and a designer. You approve, posts are scheduled and posted, the tracker records them, and approved lessons return to the shared brain." font-family="'Segoe UI',system-ui,Helvetica,Arial,sans-serif"><rect width="1620" height="1300" fill="#F7F3EA"/>
+<rect x="40" y="30" width="1520" height="74" rx="18" fill="#26130B"/>
+<text x="64" y="75" font-size="22" font-weight="600" fill="#F7F3EA" text-anchor="start">You</text>
+<text x="122" y="75" font-size="18.5" font-weight="400" fill="#E4DAC8" text-anchor="start">Use the chat with Claude or the dashboard to add a topic, read drafts, approve them and follow every post.</text>
+<path d="M145 108L145 162" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M139 153L145 162L151 153" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="168" width="210" height="270" rx="18" fill="#FFFDF8" stroke="#CDBFA6" stroke-width="2"/>
+<text x="60" y="204" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Input</text>
+<text x="60" y="232" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Topic</text>
+<text x="60" y="257" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Link</text>
+<text x="60" y="282" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">PDF, Word or</text>
+<text x="60" y="307" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">text file</text>
+<path d="M254 303L296 303" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M287 297L296 303L287 309" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="302" y="168" width="560" height="270" rx="18" fill="#F7F3EA" stroke="#57507F" stroke-width="2"/>
+<text x="324" y="204" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Research agents</text>
+<text x="840" y="204" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="end">Sonnet</text>
+<rect x="324.0" y="222" width="252.0" height="44" rx="12" fill="#DCD9E8"/>
+<text x="450.0" y="250.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Evidence</text>
+<rect x="588.0" y="222" width="252.0" height="44" rx="12" fill="#DCD9E8"/>
+<text x="714.0" y="250.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Trends</text>
+<rect x="324.0" y="278" width="252.0" height="44" rx="12" fill="#DCD9E8"/>
+<text x="450.0" y="306.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Competitors</text>
+<rect x="588.0" y="278" width="252.0" height="44" rx="12" fill="#DCD9E8"/>
+<text x="714.0" y="306.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Audience</text>
+<rect x="324" y="340" width="516" height="78" rx="12" fill="#FFFDF8" stroke="#CDBFA6" stroke-width="2"/>
+<text x="342" y="372" font-size="18" font-weight="600" fill="#26130B" text-anchor="start">Fact builder, then a Python quote check</text>
+<text x="342" y="398" font-size="16.5" font-weight="400" fill="#5C5140" text-anchor="start">Keeps only claims whose exact words are in the source</text>
+<path d="M866 303L910 303" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M901 297L910 303L901 309" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="916" y="168" width="644" height="270" rx="18" fill="#BDB8D2"/>
+<text x="940" y="206" font-size="24" font-weight="600" fill="#26130B" text-anchor="start">Shared brain</text>
+<rect x="940" y="226" width="290" height="190" rx="14" fill="#F7F3EA"/>
+<text x="958" y="258" font-size="19" font-weight="600" fill="#26130B" text-anchor="start">Brand memory</text>
+<text x="958" y="288" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Company and beliefs</text>
+<text x="958" y="314" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Voice and banned phrases</text>
+<text x="958" y="340" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Audience, channel rules</text>
+<text x="958" y="366" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Lessons you approved</text>
+<rect x="1246" y="226" width="290" height="190" rx="14" fill="#F7F3EA"/>
+<text x="1264" y="258" font-size="19" font-weight="600" fill="#26130B" text-anchor="start">Research for this topic</text>
+<text x="1264" y="288" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Checked facts</text>
+<text x="1264" y="314" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Exact quotes and links</text>
+<text x="1264" y="340" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">What others are saying</text>
+<text x="1264" y="366" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">What readers ask</text>
+<rect x="40" y="500" width="1520" height="330" rx="18" fill="#E4DAC8"/>
+<text x="126" y="540" font-size="24" font-weight="600" fill="#26130B" text-anchor="start">Orchestrator: the main Claude session</text>
+<text x="1536" y="540" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="end">Starts every agent, passes the work on and sends weak work back</text>
+<path d="M1238 442L1238 470L96 470L96 588" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M90 579L96 588L102 579" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="64" y="594" width="208" height="156" rx="18" fill="#DCD9E8"/>
+<text x="84" y="630" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Strategist</text>
+<text x="84" y="658" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">One argument,</text>
+<text x="84" y="683" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">four angles</text>
+<text x="84" y="734" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Opus</text>
+<path d="M276 672L310 672" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M301 666L310 672L301 678" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="316" y="594" width="452" height="156" rx="18" fill="#F7F3EA" stroke="#57507F" stroke-width="2"/>
+<text x="336" y="626" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Writers</text>
+<text x="748" y="626" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="end">Opus</text>
+<rect x="336.0" y="640" width="201.0" height="42" rx="12" fill="#DCD9E8"/>
+<text x="436.5" y="667.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">LinkedIn</text>
+<rect x="547.0" y="640" width="201.0" height="42" rx="12" fill="#DCD9E8"/>
+<text x="647.5" y="667.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Medium</text>
+<rect x="336.0" y="692" width="201.0" height="42" rx="12" fill="#DCD9E8"/>
+<text x="436.5" y="719.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Substack</text>
+<rect x="547.0" y="692" width="201.0" height="42" rx="12" fill="#DCD9E8"/>
+<text x="647.5" y="719.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Newsletter</text>
+<path d="M772 672L806 672" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M797 666L806 672L797 678" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="812" y="594" width="220" height="156" rx="18" fill="#FFFDF8" stroke="#CDBFA6" stroke-width="2"/>
+<text x="832" y="630" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Automatic checks</text>
+<text x="832" y="658" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Length, sources,</text>
+<text x="832" y="683" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">readability, overlap</text>
+<text x="832" y="734" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Python</text>
+<path d="M1036 672L1070 672" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M1061 666L1070 672L1061 678" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1076" y="594" width="208" height="156" rx="18" fill="#DCD9E8"/>
+<text x="1096" y="630" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Reviewer</text>
+<text x="1096" y="658" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Checks meaning</text>
+<text x="1096" y="683" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">against research</text>
+<text x="1096" y="734" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Opus</text>
+<path d="M1288 672L1322 672" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M1313 666L1322 672L1313 678" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1328" y="594" width="208" height="156" rx="18" fill="#DCD9E8"/>
+<text x="1348" y="630" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Designer</text>
+<text x="1348" y="658" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Plans the LinkedIn</text>
+<text x="1348" y="683" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">carousel</text>
+<text x="1348" y="734" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Opus</text>
+<path d="M1180 754L1180 796L542 796L542 756" fill="none" stroke="#57507F" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 6"/><path d="M548 765L542 756L536 765" fill="none" stroke="#57507F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="748" y="782" width="226" height="28" rx="4" fill="#E4DAC8"/>
+<text x="861" y="802" font-size="16.5" font-weight="400" fill="#57507F" text-anchor="middle">Needs work: up to 2 rewrites</text>
+<path d="M1432 754L1432 862L190 862L190 888" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M184 879L190 888L196 879" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="40" y="894" width="300" height="168" rx="18" fill="#26130B"/>
+<text x="60" y="930" font-size="21" font-weight="600" fill="#F7F3EA" text-anchor="start">You approve</text>
+<text x="60" y="958" font-size="17.5" font-weight="400" fill="#E4DAC8" text-anchor="start">Edit, approve or reject.</text>
+<text x="60" y="983" font-size="17.5" font-weight="400" fill="#E4DAC8" text-anchor="start">Any later edit cancels</text>
+<text x="60" y="1008" font-size="17.5" font-weight="400" fill="#E4DAC8" text-anchor="start">the approval.</text>
+<path d="M344 978L394 978" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M385 972L394 978L385 984" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="400" y="894" width="300" height="168" rx="18" fill="#FFFDF8" stroke="#CDBFA6" stroke-width="2"/>
+<text x="420" y="930" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Ready and scheduled</text>
+<text x="420" y="958" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Finished files and a date.</text>
+<text x="420" y="983" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Approval is checked again</text>
+<text x="420" y="1008" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">on the day.</text>
+<text x="420" y="1046" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Python</text>
+<path d="M704 978L754 978" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M745 972L754 978L745 984" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="760" y="894" width="400" height="168" rx="18" fill="#F7F3EA" stroke="#26130B" stroke-width="2"/>
+<text x="780" y="930" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Posted</text>
+<rect x="780.0" y="946" width="175.0" height="44" rx="12" fill="#E4DAC8"/>
+<text x="867.5" y="974.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">LinkedIn</text>
+<rect x="965.0" y="946" width="175.0" height="44" rx="12" fill="#E4DAC8"/>
+<text x="1052.5" y="974.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Medium</text>
+<rect x="780.0" y="1000" width="175.0" height="44" rx="12" fill="#E4DAC8"/>
+<text x="867.5" y="1028.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Substack</text>
+<rect x="965.0" y="1000" width="175.0" height="44" rx="12" fill="#E4DAC8"/>
+<text x="1052.5" y="1028.0" font-size="17.5" font-weight="600" fill="#26130B" text-anchor="middle">Newsletter</text>
+<path d="M1164 978L1214 978" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M1205 972L1214 978L1205 984" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1220" y="894" width="340" height="168" rx="18" fill="#FFFDF8" stroke="#CDBFA6" stroke-width="2"/>
+<text x="1240" y="930" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Tracker</text>
+<text x="1240" y="958" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Every post, approval, date,</text>
+<text x="1240" y="983" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">link, attempt and error</text>
+<text x="1240" y="1008" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">in one view</text>
+<text x="1240" y="1046" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Python</text>
+<path d="M1390 1066L1390 1096L610 1096L610 1126" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M604 1117L610 1126L616 1117" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="64" y="1166" font-size="24" font-weight="600" fill="#26130B" text-anchor="start">Learning loop</text>
+<text x="64" y="1196" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">Runs every 3 days when</text>
+<text x="64" y="1221" font-size="17.5" font-weight="400" fill="#5C5140" text-anchor="start">there are new results</text>
+<rect x="400" y="1132" width="420" height="132" rx="18" fill="#DCD9E8"/>
+<text x="420" y="1168" font-size="21" font-weight="600" fill="#26130B" text-anchor="start">Performance analyst</text>
+<text x="420" y="1196" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">Studies views, comments and clicks,</text>
+<text x="420" y="1221" font-size="17.5" font-weight="400" fill="#26130B" text-anchor="start">then suggests what to change</text>
+<text x="420" y="1248" font-size="15.5" font-weight="600" fill="#57507F" text-anchor="start">Opus</text>
+<path d="M824 1198L934 1198" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linejoin="round"/><path d="M925 1192L934 1198L925 1204" fill="none" stroke="#26130B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="940" y="1132" width="420" height="132" rx="18" fill="#26130B"/>
+<text x="960" y="1168" font-size="21" font-weight="600" fill="#F7F3EA" text-anchor="start">You approve the lessons</text>
+<text x="960" y="1196" font-size="17.5" font-weight="400" fill="#E4DAC8" text-anchor="start">Nothing enters the brain</text>
+<text x="960" y="1221" font-size="17.5" font-weight="400" fill="#E4DAC8" text-anchor="start">without your yes</text>
+<path d="M1364 1198L1590 1198L1590 303L1566 303" fill="none" stroke="#57507F" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="7 6"/><path d="M1575 309L1566 303L1575 297" fill="none" stroke="#57507F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1392" y="1184" width="150" height="28" rx="4" fill="#F7F3EA"/>
+<text x="1467" y="1204" font-size="16.5" font-weight="400" fill="#57507F" text-anchor="middle">Approved lessons</text>
+</svg>
+    </div>
+    <p class="note">The shared brain is stored in two parts. Brand memory lives in <code>brain/</code> and lasts. Research lives with its topic in <code>campaigns/</code>, so facts from one topic never leak into another.</p>
+  </section>
+
+  <section id="steps">
+  <h2>Every step in order</h2>
+  <p>Select any step to see what it does.</p>
+
+  <div class="replay">
+    <button id="play">Replay the sample run</button>
+    <output id="clock">A real run on the assignment topic: 17 minutes from brief to four reviewed drafts.</output>
+  </div>
+
+  <div class="stage">
+    <div class="map" id="map">
+      <svg aria-hidden="true" id="edges"></svg>
+      <div class="lane you" style="grid-area:1/2">You<span>Start, decide and post</span></div>
+      <div class="lane claude" style="grid-area:1/3">Claude agents<span>Research, write and review</span></div>
+      <div class="lane" style="grid-area:1/4">Python scripts<span>Check, record and enforce</span></div>
+    </div>
+    <aside class="detail" id="detail" aria-live="polite"></aside>
+  </div>
+  </section>
+
+  <section class="gate" id="approval">
+    <h2>Nothing goes out without your approval</h2>
+    <p>The approval belongs to the exact words you read, not to the post in general.</p>
+    <ol>
+      <li><b>You approve a version</b><span>The tracker stores a fingerprint of its title and text, with your name.</span></li>
+      <li><b>Any edit cancels it</b><span>New text gives a new fingerprint, so the post needs your approval again.</span></li>
+      <li><b>It is checked again on the day</b><span>The publisher compares fingerprints before it releases the post.</span></li>
+      <li><b>Every attempt is logged</b><span>The tracker keeps the result, the link and any error.</span></li>
+    </ol>
+  </section>
+
+  <section id="problems">
+    <h2>When something goes wrong</h2>
+    <div class="scroll"><table>
+      <tr><th>Problem</th><th>What the engine does</th></tr>
+      <tr><td>A quote isn't in its source</td><td>The claim is rejected and can't be used in any post.</td></tr>
+      <tr><td>There are too few facts</td><td>It researches once more. If that isn't enough, it stops and says what is missing.</td></tr>
+      <tr><td>A draft still fails after two rewrites</td><td>It reaches you with a warning, so you can decide.</td></tr>
+      <tr><td>The run stops partway</td><td>Finished stages are saved as files, and the next run continues from there.</td></tr>
+      <tr><td>The same topic is entered twice</td><td>It is caught as a duplicate before any work starts.</td></tr>
+      <tr><td>A connection fails while posting</td><td>If nothing was sent, it tries up to three times. If the post might be live, it stops and asks you to look.</td></tr>
+    </table></div>
+  </section>
+
+  <section class="two">
+    <div>
+      <h2>Where each part lives</h2>
+      <div class="scroll"><table style="min-width:0">
+        <tr><td><code>brain/</code></td><td>Company, voice, audience, channel rules and lessons</td></tr>
+        <tr><td><code>.claude/agents/</code></td><td>Instructions for the 13 agents</td></tr>
+        <tr><td><code>.claude/commands/</code></td><td>The order they work in</td></tr>
+        <tr><td><code>scripts/</code></td><td>Checks, tracker, dates and publishing</td></tr>
+        <tr><td><code>campaigns/</code></td><td>One folder per topic, from sources to finished posts</td></tr>
+        <tr><td><code>app/</code></td><td>The dashboard</td></tr>
+      </table></div>
+    </div>
+    <div>
+      <h2>What isn't automatic</h2>
+      <p>You post LinkedIn, Medium and Substack by hand, and send the newsletter from your own email app. The engine prepares the exact files and records the result.</p>
+      <p style="margin-top:14px">Connections to LinkedIn and Brevo are built but optional. They were tested against a stand-in server, never with real accounts. LinkedIn and X are not scraped.</p>
+    </div>
+  </section>
+
+  <footer>To run it, start with the <a href="../README.md">README</a>. The technical notes are in <a href="architecture.md">architecture.md</a>.</footer>
+</div>
+
+<script>
+const LANES = { you: [2, "You"], claude: [3, "Claude agent"], python: [4, "Python script"] };
+// id, lane, title, short line, what happens, writes, sample, uses (optional), back (optional)
+const STEPS = [
+  { phase: "Research", id: "input", lane: "you", t: "Give it a topic", s: "Or a link, PDF, Word or text file",
+    d: "You type it in the chat or in the dashboard. You can also name the audience and add notes.",
+    x: "“Why enterprises are moving from standalone AI tools to agentic operating systems.”" },
+  { id: "intake", lane: "python", t: "Save the brief", s: "Gives it an ID and catches duplicates",
+    d: "The brief gets its own campaign folder and a place in the tracker.", w: "input.json", r: "scripts/intake.py", x: "Campaign C003" },
+  { id: "research", lane: "claude", brain: 1, t: "Research the web", s: "4 agents: evidence, trends, competitors, audience",
+    d: "Four agents search at the same time. Each looks for something different, so popular opinion doesn't get mixed up with evidence.", w: "research/*.json", x: "14 evidence sources found in 3 minutes" },
+  { id: "fetch", lane: "python", t: "Save each source", s: "Keeps the page text to check against",
+    d: "It saves the readable text of every page and PDF. If a site refuses, it leaves that site alone.", w: "sources/", r: "scripts/fetch_sources.py", x: "9 of 14 could be read" },
+  { id: "facts", lane: "claude", t: "Pull out the facts", s: "Each with its exact quote and scope",
+    d: "One agent turns the saved sources into claims. It records the quote, who it covers and when.", w: "research/claims.json" },
+  { id: "verify", lane: "python", t: "Check every quote", s: "Is it word for word in the source?", back: "If not, back to the facts agent",
+    d: "The script looks for each quote and number in the saved source. A claim that isn't there is rejected.", w: "fact_bank.json", r: "scripts/verify_claims.py", x: "36 facts passed, none rejected" },
+  { phase: "Write", id: "strategy", lane: "claude", brain: 1, t: "Choose one argument", s: "And a different angle for each channel",
+    d: "The strategist decides what all four posts argue together, and gives each one its own opening, examples and facts.", w: "strategy.json" },
+  { id: "write", lane: "claude", brain: 1, t: "Write four posts", s: "4 agents: LinkedIn, Medium, Substack, newsletter",
+    d: "Each writer handles one channel and follows its rules. Writers can use only facts from the fact bank.", w: "drafts/*.md", x: "Four drafts in 40 seconds, then rewritten twice" },
+  { id: "check", lane: "python", t: "Run the automatic checks", s: "Length, readability, sources, overlap", back: "Errors go back to the writer",
+    d: "It also catches banned phrases and drafts that repeat each other.", w: "drafts/checks.json", r: "scripts/check_drafts.py", x: "Every first draft had one error to fix" },
+  { id: "review", lane: "claude", brain: 1, t: "Review like an editor", s: "Meaning, evidence, voice", back: "Weak drafts go back to the writers, up to twice",
+    d: "The reviewer compares each claim with its source and judges the voice. If the problem started in the facts or the argument, those are corrected first.", w: "review/*.json", x: "It found a problem in the facts, so all four posts were rewritten" },
+  { id: "design", lane: "claude", brain: 1, t: "Plan the carousel", s: "Slides for the LinkedIn post",
+    d: "The designer turns the post's argument into a few slides, using only checked numbers.", w: "visuals/carousel.json", x: "Seven slides, planned separately after this run" },
+  { id: "dates", lane: "python", t: "Draw it and reserve dates", s: "Files ready to post, one weekly slot each",
+    d: "It draws the slides as a PDF and images, then gives each post its next free slot. A reserved date is not an approval.", w: "ready/ and calendar.ics", r: "scripts/cards.py, scripts/chat.py", x: "LinkedIn Tuesday, Medium Wednesday, newsletter Thursday, Substack Friday" },
+  { phase: "Decide", id: "approve", lane: "you", t: "Approve, edit or reject", s: "In the chat or the dashboard", back: "You can ask for a rewrite",
+    d: "You read each post with its sources and the reviewer's notes. Until you approve it, it can't go anywhere.", x: "All four approved" },
+  { phase: "Post", id: "publish", lane: "python", t: "Check the approval again", s: "On the day, before anything is released",
+    d: "The publisher looks for approved posts that are due. It confirms the text is exactly what you approved, then releases it.", w: "The tracker", r: "scripts/publish.py" },
+  { id: "post", lane: "you", t: "Post it and share the link", s: "LinkedIn, Medium, Substack, newsletter",
+    d: "You use the finished files. The newsletter is sent from your own email app and needs no link. Automatic sending is possible but optional.", x: "First post due 5 January 2027" },
+  { id: "tracker", lane: "python", t: "Record everything", s: "One table for every post and attempt",
+    d: "The tracker shows each post's approval, date, status, link and last error in one view.", w: "data/tracker.db", r: "scripts/tracker.py" },
+  { phase: "Learn", id: "analyse", lane: "claude", brain: 1, t: "Study the results", s: "Every 3 days, if there are new ones",
+    d: "The analyst rates each post and suggests why it did well or badly. It proposes a lesson only from three or more posts.", w: "reviews/", x: "Tried only with made-up results, because nothing has been posted yet" },
+  { id: "lessons", lane: "you", t: "Approve the lessons", s: "Nothing is learned without you",
+    d: "You can reword, approve or reject each suggestion. Approved lessons join the shared brain with your name.", w: "brain/learnings.md" },
+];
+const LOOPS = [["verify", "facts", "Quote not found"], ["check", "write", "Errors to fix"], ["review", "write", "Needs work, up to 2 rounds"], ["approve", "write", "You ask for a rewrite"]];
+// Real times from the run log of campaign C003
+const RUN = [["input", "0:00", "The brief goes in."], ["research", "0:08", "Four researchers start together."], ["fetch", "3:05", "14 sources found. 9 can be read."],
+  ["facts", "3:21", "Facts and quotes are pulled out."], ["verify", "5:08", "Every quote is checked."], ["strategy", "5:14", "One argument, four angles."],
+  ["write", "7:26", "Four writers start together."], ["check", "8:10", "Each draft has one error."], ["write", "8:14", "Each goes back to its writer."],
+  ["check", "9:08", "All four pass."], ["review", "9:10", "The reviewer finds a problem in the facts."], ["facts", "11:14", "The facts are corrected."],
+  ["verify", "12:31", "36 facts pass."], ["strategy", "12:36", "The argument is corrected."], ["write", "14:33", "All four posts are rewritten."],
+  ["check", "15:46", "All four pass again."], ["review", "15:50", "The reviewer passes all four."], ["approve", "17:16", "Four drafts are waiting for approval."]];
+
+const map = document.getElementById("map"), svg = document.getElementById("edges"), panel = document.getElementById("detail");
+const nodes = {}, byId = Object.fromEntries(STEPS.map(s => [s.id, s]));
+STEPS.forEach((step, i) => {
+  const row = i + 2;
+  if (step.phase) map.insertAdjacentHTML("beforeend", `<div class="phase" style="grid-area:${row}/1">${step.phase}</div>`);
+  const b = document.createElement("button");
+  b.className = `node ${step.lane}`; b.style.gridArea = `${row}/${LANES[step.lane][0]}`; b.setAttribute("aria-pressed", "false");
+  b.innerHTML = `<span class="who">${LANES[step.lane][1]}</span><strong>${step.t}</strong><small>${step.s}</small>${step.brain ? `<small class="reads">Reads the shared brain</small>` : ""}${step.back ? `<span class="back">${step.back}</span>` : ""}`;
+  b.onclick = () => { stop(); select(step.id, true); };
+  map.append(nodes[step.id] = b);
+});
+map.insertAdjacentHTML("beforeend", `<div class="brain" id="brain" style="grid-row:${STEPS.length + 2}"><strong>Shared brain</strong><span>Company, voice, audience, channel rules and approved lessons. The agents read it at the start of the next run, so every post sounds like the same brand.</span></div>`);
+nodes.brain = document.getElementById("brain");
+const labels = LOOPS.map(([, , text]) => { const e = document.createElement("div"); e.className = "loop"; e.textContent = text; map.append(e); return e; });
+
+function select(id, open) {
+  for (const key in nodes) if (key !== "brain") nodes[key].setAttribute("aria-pressed", String(key === id));
+  const s = byId[id], line = (name, text) => text ? `<dt>${name}</dt><dd>${text}</dd>` : "";
+  panel.innerHTML = `<button class="close">Close</button><div class="kind">Step ${STEPS.indexOf(s) + 1} of ${STEPS.length}, ${LANES[s.lane][1]}</div><h3>${s.t}</h3><p>${s.d}</p>
+    <dl>${line("If it isn't good enough", s.back)}${line("Uses the shared brain", s.brain && "Yes")}${line("Script", s.r && `<code>${s.r}</code>`)}${line("Saves", s.w)}${line("In the sample run", s.x)}</dl>`;
+  panel.querySelector(".close").onclick = () => panel.classList.remove("open");
+  if (open) panel.classList.add("open");
+}
+
+function draw() {
+  const base = map.getBoundingClientRect(), wide = innerWidth > 760;
+  const box = id => { const r = nodes[id].getBoundingClientRect(); return { l: r.left - base.left, r: r.right - base.left, t: r.top - base.top, b: r.bottom - base.top, x: (r.left + r.right) / 2 - base.left, y: (r.top + r.bottom) / 2 - base.top }; };
+  const head = (x, y, dx, dy) => dy ? `M${x - 5} ${y - 6 * dy}L${x} ${y}L${x + 5} ${y - 6 * dy}` : `M${x - 6 * dx} ${y - 5}L${x} ${y}L${x - 6 * dx} ${y + 5}`;
+  let out = "";
+  const path = (d, arrow, loop) => out += `<path d="${d}" fill="none" stroke="${loop ? "#57507F" : "#26130B"}" stroke-width="2" ${loop ? 'stroke-dasharray="5 5"' : ""} stroke-linejoin="round"/><path d="${arrow}" fill="none" stroke="${loop ? "#57507F" : "#26130B"}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const ids = STEPS.map(s => s.id).concat("brain");
+  ids.slice(1).forEach((id, i) => {
+    const a = box(ids[i]), b = box(id);
+    if (!wide) { if (!byId[id]?.phase) path(`M${a.x} ${a.b + 4}V${b.t - 5}`, head(a.x, b.t - 4, 0, 1)); return; }
+    const x = id === "brain" ? a.x : b.x, mid = b.t - 20;
+    path(`M${a.x} ${a.b + 3}V${mid}H${x}V${b.t - 5}`, head(x, b.t - 4, 0, 1));
+  });
+  if (wide) {
+    const place = (e, x, y) => { e.style.left = `${x}px`; e.style.top = `${y}px`; };
+    [["verify", "facts"], ["check", "write"]].forEach(([from, to], i) => {
+      const a = box(from), b = box(to), x = b.l + 34;
+      path(`M${a.l - 4} ${a.y}H${x}V${b.b + 5}`, head(x, b.b + 4, 0, -1), true);
+      place(labels[i], x + 14, a.y - 12);
+    });
+    const w = box("write"), r = box("review"), p = box("approve");
+    const x1 = p.r - 40, x2 = p.l - 12;
+    path(`M${r.l - 4} ${r.y}H${x1}V${w.y + 10}H${w.l - 5}`, head(w.l - 4, w.y + 10, 1, 0), true);
+    path(`M${p.l - 4} ${p.y}H${x2}V${w.y - 10}H${w.l - 5}`, head(w.l - 4, w.y - 10, 1, 0), true);
+    labels[2].style.maxWidth = labels[3].style.maxWidth = "130px";
+    place(labels[2], x1 - labels[2].offsetWidth / 2, (r.y + w.y) / 2 - 18);
+    place(labels[3], x2 + 10, p.t - 74);
+  }
+  svg.innerHTML = out;
+}
+
+let timer = 0;
+const play = document.getElementById("play"), clock = document.getElementById("clock");
+function stop() { clearTimeout(timer); timer = 0; play.textContent = "Replay the sample run"; play.parentElement.classList.remove("on"); }
+play.onclick = () => {
+  if (timer) return stop();
+  play.textContent = "Stop"; play.parentElement.classList.add("on"); let i = 0;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  (function next() {
+    const [id, at, text] = RUN[i];
+    select(id, false); clock.innerHTML = `<b>${at}</b> ${text}`;
+    const r = nodes[id].getBoundingClientRect();
+    if (r.top < 90 || r.bottom > innerHeight - 90) nodes[id].scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+    timer = setTimeout(++i < RUN.length ? next : stop, 1900);
+  })();
+};
+select("input", false); draw();
+new ResizeObserver(draw).observe(map);
+</script>
+</body>
+</html>

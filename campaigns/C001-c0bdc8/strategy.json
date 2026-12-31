@@ -1,0 +1,201 @@
+{
+  "thesis": "A standalone AI tool can speed up a step, but regulated work is finished only when the rules, approvals and record of actions follow the case across systems. Banks and insurers should build that shared layer one workflow at a time, keep ownership of its rules, and use a simpler tool wherever a simpler tool will do.",
+  "narrative": "AI is helping individuals more visibly than institutions: 80% of respondents to McKinsey's 2026 survey report better personal productivity, while 37% of organisations report any EBIT contribution [F27, F23]. DBS met a version of this gap when AI applied to individual roles and processes gave smaller gains than management expected; it then began redesigning workflows [F18, F28]. We argue that the missing piece is a shared operating layer. Deloitte describes part of it as orchestration that sequences tasks, enforces policy and escalates exceptions [F17]. In India, RBI guidance points to the controls such a layer would hold: defined autonomy, limited permissions, traceability and an independent way to stop an agent [F09, F10, F12]. None of this says every institution needs a large platform. The RBI also asks whether a simpler approach would work [F11], and Gartner expects many agentic projects to be cancelled [F24]. So start with one workflow that crosses systems and needs approval, prove that it finishes the job, and extend the layer only when a second workflow can reuse it.",
+  "unproven": "The fact bank does not show that enterprises are moving from standalone tools to agentic operating systems, or that those who do get better returns. It shows high activity with limited production use (F02, F15), more scaling of agents among respondents at organisations with over $1 billion in revenue but not at smaller ones (F22), and a few institutions describing their own platforms (F07, F19). No source measures 'agentic operating system' adoption. Write 'we argue', 'some large institutions are building' or 'the case for', never 'enterprises are moving', 'the shift is under way' or 'the data shows'. If a title keeps the topic's 'why', make it 'why they should' or 'the case for'. Do not say that missing orchestration causes the EBIT gap: McKinsey's figures cover all AI use, and in both F27 and F23 people are reporting their own view, one about themselves and one about their organisation. Do not credit DBS's SGD 1 billion (F30) to agents or workflow redesign. Do not say RBI requires or recommends an operating system: the December 10 guidance is voluntary, and the December 3 model risk guidance uses 'should' without saying whether it is binding. Lock-in, switching cost and post-launch ownership have no supporting facts, so present them as our judgement.",
+  "counterpoint": {
+    "argument": "Most institutions do not need another platform. Agents may already come inside the systems they pay for, many tasks need only a simple tool or fixed rules, and a large agentic programme could cost more than it returns.",
+    "facts": [
+      "F11",
+      "F24",
+      "F22",
+      "F23",
+      "F28"
+    ],
+    "our_answer": "This is largely right, and it changes our recommendation. Do not start with an enterprise-wide platform. If a job is one step, stays in one system and needs no separate approval, keep the simple tool, the embedded agent or ordinary software. Consider a shared layer only when a case crosses systems, needs a named person's approval and must leave one record. Build for one such workflow, measure completed cases and cost per completed case, and stop if they do not improve. Extend it only when a second workflow can reuse the same rules, approvals and record. The point about embedded agents is a reader objection from research, not a sourced fact."
+  },
+  "definitions": {
+    "standalone AI tool": "An AI product that helps with one task, such as drafting, searching or summarising, and leaves a person to carry the work to the next step.",
+    "AI agent": "Software that uses an AI model to choose and take steps towards a goal, within the permissions it has been given.",
+    "agentic operating system": "Our working term for the shared layer that lets agents, ordinary software and people finish a job across systems. It holds the business rules, permissions, approvals and record of actions. It is a comparison, not an exact computing term, and not a product category we claim is established.",
+    "orchestration": "Deciding what happens next in a job: the order of steps, who or what does each one, and when to pass it to a person.",
+    "workflow": "All the steps that take one piece of work from request to finished outcome, across teams and systems.",
+    "human approval": "A named person's decision, with authority to say no, before a defined action takes effect.",
+    "action record": "A log of what was done, by which agent or person, using what information, under which rule and with whose approval.",
+    "finished job": "The outcome the customer or institution needed has happened and is recorded. A draft, a recommendation or a completed form is not a finished job by itself."
+  },
+  "channels": {
+    "linkedin": {
+      "question": "If AI is saving everyone time, why is it so hard to see in the business results?",
+      "reader": "BFSI business leaders who run lending, claims, renewals or collections and have a pilot that looked good.",
+      "angle": "We measure the step AI made faster and forget to ask whether the customer's job finished any sooner. One sharp point about measurement, with no explanation of architecture.",
+      "opening": "Lead with the McKinsey contrast: 80% of respondents say AI improved their own productivity, but only 37% of organisations report any positive EBIT contribution. Say that this covers all AI, not only agents, and that both are what respondents reported, one about themselves and one about their organisation, and neither explains the other.",
+      "points": [
+        {
+          "point": "Personal time saved and business results are different measures, and the second is far less common in the same survey.",
+          "facts": [
+            "F27",
+            "F23"
+          ]
+        },
+        {
+          "point": "DBS found that generative AI applied to individual roles and processes brought smaller gains than management had expected.",
+          "facts": [
+            "F18"
+          ]
+        },
+        {
+          "point": "A faster step is only a promise until the rest of the process moves. DBS's transformation chief puts the value in how capabilities are embedded and processes re-engineered.",
+          "facts": [
+            "F32"
+          ]
+        },
+        {
+          "point": "DBS has since completed the first year of a programme to redesign workflows.",
+          "facts": [
+            "F28"
+          ]
+        }
+      ],
+      "example": "The DBS credit risk document agent (F29). DBS says gathering the information could take a relationship manager about two weeks and the agent could fill in the fields in minutes. The article does not report whether applications then moved through review and approval sooner. Treat that as the open question every leader should ask, not as a DBS failure.",
+      "ending": "A test for this week: take the best AI pilot and compare the date the customer asked with the date the job was finished, before and after. If only the middle step got faster, ask what the case is waiting for.",
+      "leave_to_others": "Leave the layers and definitions to Medium, rule ownership and vendor exit to Substack, and RBI and India survey figures to the newsletter. Do not use the term 'agentic operating system' more than once, if at all."
+    },
+    "medium": {
+      "question": "What has to sit around an AI agent before it can be trusted to finish a regulated job, and how do you check that it is there?",
+      "reader": "CIOs, CTOs and AI practitioners who are designing, buying or reviewing agent systems.",
+      "angle": "A neutral reference explainer. Define the operating layer by what a buyer can verify, not by the label, and show which steps an agent may finish alone.",
+      "opening": "Lead with the full four-level UK picture from the Bank of England and FCA survey: 80% of respondents had agents for decision support, 46% with constrained execution, 22% with conditional autonomy and 2% with broad autonomy (F20, F33). Pose the design problem: what must be in place for an agent to act within limits or with approval? Do not present the ends of the scale as a gap.",
+      "points": [
+        {
+          "point": "The work around the model matters. UK respondents most often cited integration into business processes and legacy systems as non-regulatory constraints, though only 23% and 22% called them large.",
+          "facts": [
+            "F20",
+            "F21"
+          ]
+        },
+        {
+          "point": "Orchestration is the first part of the layer: sequencing tasks, enforcing policy, managing hand-offs and escalating exceptions, as Deloitte argues. It also argues that architecture matters more than the number of agents.",
+          "facts": [
+            "F16",
+            "F17"
+          ]
+        },
+        {
+          "point": "Permissions, action limits, traceability and an independent stop belong in the system around the agent. RBI's guidance gives a practical list for India; explain RBI once and state the status of each document. Enforcing these outside the prompt is our design judgement.",
+          "facts": [
+            "F09",
+            "F10",
+            "F12"
+          ]
+        },
+        {
+          "point": "Controls cannot be assumed. Among the 127 RBI-supervised entities that reported using AI in 2025, 28% relied on human-in-the-loop mechanisms and 14% had regular audits.",
+          "facts": [
+            "F05"
+          ]
+        },
+        {
+          "point": "Where it fails and when not to use it: unclear authority, approvals that people wave through, missing records, or a job that a simpler AI or non-AI approach could do. Approval by habit, untested stops and partial records have RBI support (F38, F37, F36); unclear authority is our judgement.",
+          "facts": [
+            "F11"
+          ]
+        },
+        {
+          "point": "RBI documents back three of the weak spots: approval by habit, untested stops and partial records.",
+          "facts": [
+            "F38",
+            "F37",
+            "F36"
+          ]
+        }
+      ],
+      "example": "A clearly hypothetical KYC exception at an imaginary bank: a customer's new address does not match the document supplied. Follow the case through a table with the columns step, who acts, limit or rule, and what is recorded. The agent may gather records and request a document; a named person approves the change to the customer's record; a wrong update can be traced and reversed. Explain KYC once. Include no invented figures.",
+      "ending": "A checklist to run on one existing or proposed system: does it finish the job across systems, apply the institution's rules, stop for approval, record each action, and allow someone to halt it independently? Add a first question: would something simpler do?",
+      "leave_to_others": "Leave the productivity and EBIT gap and the DBS story to LinkedIn, the argument over who should own the rules to Substack, and Indian adoption figures and HDFC Bank to the newsletter. Stay neutral and do not predict the market."
+    },
+    "substack": {
+      "question": "If you changed your AI vendor tomorrow, which part of how your institution makes decisions would leave with it?",
+      "reader": "Senior leaders who subscribe for judgement and are being asked to back a larger AI platform.",
+      "angle": "An opinionated essay: rent the models and agents if you like, but own the rules, approval rights and action history. Then admit that many institutions should not build a broad layer yet.",
+      "opening": "A clearly hypothetical scene at an imaginary lender on the last day of a vendor contract. The team can replace the model. Then someone asks for the rules on when a collections agent may offer a borrower more time, who approved the exceptions and why. Nobody is sure what can be exported. Move from the scene to the tension; do not open with a statistic.",
+      "points": [
+        {
+          "point": "Our position: the institution's written authority is the lasting asset, and it should survive a change of model or supplier. This is our judgement, not a finding.",
+          "facts": []
+        },
+        {
+          "point": "Handing over supervision is risky while oversight is immature. DBS's Nimish Panchmatia says monitoring is advancing more slowly than the capabilities it must oversee, and wants people setting the boundaries.",
+          "facts": [
+            "F31"
+          ]
+        },
+        {
+          "point": "Open protocols may help. An RBI committee report says MCP and Agent-to-Agent frameworks can support an interoperable agent ecosystem. In our view, connecting agents does not by itself make rules or approval history portable.",
+          "facts": [
+            "F06"
+          ]
+        },
+        {
+          "point": "The strongest objection: this may be an expensive answer to a problem many do not have. Gartner predicted that more than 40% of agentic AI projects would be cancelled by the end of 2027, and RBI's voluntary guidance asks entities to consider simpler approaches.",
+          "facts": [
+            "F24",
+            "F11"
+          ]
+        },
+        {
+          "point": "Size matters to our advice. Scaling of agents rose among McKinsey respondents at organisations with over $1 billion in revenue and stayed flat at smaller ones. That does not show smaller firms are wrong to wait, so we would have them write the rules down before buying a layer to run them.",
+          "facts": [
+            "F22"
+          ]
+        },
+        {
+          "point": "What would change our mind: evidence that rules, approvals and action history move cleanly between suppliers, or that separate tools finish cross-system work just as reliably and at lower cost. We have not found that evidence in our sources, and we should say so.",
+          "facts": []
+        },
+        {
+          "point": "RBI's voluntary guidance raises data and record portability at exit, though not ownership of rules or approval rights.",
+          "facts": [
+            "F35"
+          ]
+        }
+      ],
+      "example": "The hypothetical lender's collections rule: when an agent may offer a borrower more time, and who can approve an exception. Return to it after the objection to show the smaller recommendation: write and own that one rule first, whatever tool runs it. Mark it as imagined, with no figures or real names.",
+      "ending": "Close on an open question: if your supplier left tomorrow, could you still explain the last exception your AI was allowed to make? Do not turn it into a checklist.",
+      "leave_to_others": "Leave definitions, layers, the KYC example and the checklist to Medium, productivity and the DBS credit agent to LinkedIn, and the RBI news summary, PwC India and HDFC Bank to the newsletter. Do not refer to The Ken's report or any real bank's alleged agent error."
+    },
+    "newsletter": {
+      "question": "What changed for Indian banks and insurers using AI agents, and what should I do about it this week?",
+      "reader": "Existing subscribers, mostly Indian BFSI leaders with under three minutes.",
+      "angle": "A short India briefing: the regulator has described what control over an agent should look like while production use is still limited, so write down one agent's authority now.",
+      "opening": "Lead with RBI's two December 2026 documents. In two sentences: RBI has set out what control over an AI agent should look like, and the useful response is to write down what one agent may do before adding more. Avoid a 'kill switch' subject line.",
+      "points": [
+        {
+          "point": "What happened: in December, RBI's model risk guidance (3 December) called for action limits, least-privilege access and traceability for models that act on their own, and its voluntary AI guidance (10 December) called for defined autonomy and an independent means to stop an agent. What it means: an agent's authority should be written down and checkable. For insurers, which IRDAI regulates, this is a useful reference and not their rulebook.",
+          "facts": [
+            "F12",
+            "F10",
+            "F09"
+          ]
+        },
+        {
+          "point": "What happened: PwC India's survey of 230 enterprises, reported on 23 December, found 99% with some agentic AI activity but 23% with agents in production, and 39% running AI initiatives in silos. What it means: there is still time to agree shared rules before more agents go live. This is our reading; the survey covers enterprises across sectors, not only BFSI, and does not say silos cause the gap.",
+          "facts": [
+            "F02",
+            "F01",
+            "F34"
+          ]
+        },
+        {
+          "point": "What happened: on its April 2026 earnings call, HDFC Bank said it had built an in-house unified AI platform, with five use cases in production and 14 in development. What it means: one large bank describes a common platform with a small number of live uses, which fits starting narrow. These are the bank's own claims; give the April date so it does not read as new.",
+          "facts": [
+            "F07",
+            "F08"
+          ]
+        }
+      ],
+      "example": "HDFC Bank's own description of a shared platform with five use cases in production. Attribute it, do not call it proof of results, and do not mention the disputed media report about agent errors.",
+      "ending": "One action for this week: choose one live or planned agent and write a one-page authority note covering what it may do, what it may access, what needs approval, who approves and who can stop it. The main link is RBI's 10 December guidance.",
+      "leave_to_others": "Leave the global productivity and EBIT figures and DBS to LinkedIn, the UK survey, layer design and KYC example to Medium, and vendor exit and Gartner's forecast to Substack. Do not explain the operating system idea at length."
+    }
+  }
+}

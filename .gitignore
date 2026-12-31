@@ -1,0 +1,26 @@
+.env
+data/*.db
+data/*.db-*
+__pycache__/
+.venv/
+*.log
+subscribers*.csv
+
+# Full third-party text stays local; the index and short excerpts are committed
+campaigns/*/sources/*.txt
+campaigns/*/sources/*.previous
+campaigns/*/sources/supplied/
+data/jobs/
+reviews/
+data/outbox/
+data/publisher.json
+.streamlit/secrets.toml
+campaigns/*/feedback/
+
+# Personal notes and settings
+docs/TODO.md
+.claude/settings.local.json
+
+# Made again whenever a date changes
+data/calendar.ics
+data/local-run.png

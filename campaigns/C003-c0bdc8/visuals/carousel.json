@@ -1,0 +1,12 @@
+{
+  "title": "The work between the tools",
+  "slides": [
+    {"type": "cover", "title": "The work *between* the tools", "subtitle": "Banking AI can give an answer in moments. So why is the case still open?"},
+    {"type": "dots", "title": "Few of the AI systems in 26 Indian banks and NBFCs can *act*", "marked": 4, "marked_label": "can execute a task, with approval or within limits", "rest_label": "only support a decision", "source": "RBI survey, reported by The Policy Edge, 2026. Share of deployed systems."},
+    {"type": "steps", "title": "Imagine a borrower asks to *move a payment date*", "steps": [{"text": "Summarise the call", "by": "tool"}, {"text": "Check the policy", "by": "person"}, {"text": "Get an approval", "by": "person"}, {"text": "Update the loan system", "by": "person"}, {"text": "Send the confirmation", "by": "person"}], "note": "A hypothetical example."},
+    {"type": "bars", "title": "People feel faster. Fewer organisations see it in *earnings*", "bars": [{"value": 80, "label": "of respondents say AI improved their own productivity"}, {"value": 37, "label": "of organisations report any positive contribution to EBIT"}], "source": "McKinsey global survey, 2026. Covers all AI use and does not explain the gap."},
+    {"type": "statement", "title": "Advice alone is not a *failure*", "text": "In regulated work, keeping a person in charge is often the right call. RBI's voluntary guidance says entities should consider whether a simpler AI or non-AI approach would do the job.", "source": "RBI guidance on responsible AI adoption, December 2026."},
+    {"type": "list", "title": "A test for *this week*", "items": ["Pick one AI tool your team already uses.", "Count the manual steps between its answer and a closed case.", "Mark the steps that need judgement. The rest only carry information."]},
+    {"type": "close", "title": "Which of your steps need *human judgement?*", "text": "And which only move information from one screen to another?"}
+  ]
+}

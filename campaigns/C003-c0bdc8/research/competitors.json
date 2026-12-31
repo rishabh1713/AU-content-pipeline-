@@ -1,0 +1,70 @@
+{
+  "insights": [
+    {
+      "insight": "Fiserv (global banking technology) pitches agentOS as an operating system for deploying and managing agents in banks, with identity-bound execution, policy enforcement, traceability, kill switches and an agent marketplace. The coverage seen does not discuss how a bank exits or moves its agents and records elsewhere, or anything specific to Indian regulation; this reading rests on search summaries because the investor page refused the fetch.",
+      "use": "Treat 'operating system' as an established vendor frame and do not present the term as new. Open on the question a buyer asks next: what stays yours if you change platform?",
+      "signal": "Same announcement repeated across investor, newswire, partner and trade sites",
+      "urls": ["https://www.fiserv.com/en/lp/agentos-by-fiserv.html", "https://www.globenewswire.com/news-release/2026/05/14/3294727/0/en/Fiserv-Launches-agentOS-The-Operating-System-for-Agentic-AI-in-Banking.html", "https://www.americanbanker.com/news/fiserv-has-co-created-ai-agents-with-six-banks-and-openai"]
+    },
+    {
+      "insight": "Camunda (global process orchestration) argues that AI has stalled at task assistance and that gains come from redesigning whole processes, with ProcessOS deciding and improving how agents and people share the work. The release, for a closed beta, gives no outcome data, error-handling detail or view of how much human review the proposed changes will demand.",
+      "use": "Use the 'assistance versus finished process' contrast as a hook, then go further into what happens to exceptions and who reviews changes to a process.",
+      "signal": "Press release repeated on other news sites",
+      "urls": ["https://camunda.com/press-releases/camunda-announces-processos-an-agentic-operating-system-for-ai-first-enterprise-transformation/", "https://vmblog.com/news/camunda-announces-processos-an-agentic-operating-system-for-ai-first-enterprise-transformation/"]
+    },
+    {
+      "insight": "BCG (consultancy, co-authoring with OpenAI) argues the bottleneck in retail banking is the manual work of reconciling outputs from systems that already work, and recommends a common control layer for permissions, guardrails and decision logs, plus evaluation and human oversight. It says little on rollout cost, build versus buy, or jurisdiction-specific rules.",
+      "use": "The 'people are the integration layer between tools' idea is a strong, plain hook for the standalone-tools problem. Build the angle on one BFSI workflow and on who owns the control layer.",
+      "signal": "judgement",
+      "urls": ["https://www.bcg.com/publications/2026/how-retail-banks-can-put-agentic-ai-to-work"]
+    },
+    {
+      "insight": "Gnani.ai (Indian, BFSI-facing) leads with a sovereign stack: its own Indian-language model plus an agent platform, deployable on private cloud or on premise, with many pre-built workflows. The Inc42 report mentions humans in the loop for regulated uses but not who signs off, what is logged, who is accountable for errors or how performance is independently tested.",
+      "use": "Do not compete on sovereignty or language. Take the operating angle: once data and model are local, who approves an action and what record shows it?",
+      "signal": "Covered by several trade outlets around Global Fintech Fest 2026",
+      "urls": ["https://inc42.com/buzz/gnani-ai-unveils-sovereign-ai-stack-artha-for-enterprises/", "https://analyticsindiamag.com/ai-news/gnani-ai-launches-sovereign-ai-stack-with-30b-parameter-model-and-ai-agents/"]
+    },
+    {
+      "insight": "Kore.ai (global platform) argues pilots stall because identity, permissions, audit and governance are deferred, integrations are brittle and small step errors compound. It does not show a worked before-and-after case or cost the controls and human review it recommends.",
+      "use": "'Pilot worked, production stalled' is already a crowded opening. If used, make it concrete with a step-by-step walk through one workflow and where the handoffs break.",
+      "signal": "The same pilot-to-production argument repeats across vendor, consultancy and analyst-adjacent pieces",
+      "urls": ["https://www.kore.ai/blog/ai-agents-in-2026-from-hype-to-enterprise-reality"]
+    },
+    {
+      "insight": "Data Science Wizards (Indian vendor writing on insurance) argues the problem is the system around the model, and calls for rules that execute, runtime compliance, audit trails and human oversight in place of isolated use cases. It names no working example and gives little on legacy cores, phasing of autonomy or reversing a wrong action.",
+      "use": "'System, not model' is already being said for Indian insurance. Add the missing part: what happens when an agent is wrong partway through a claim or renewal, and how the step is undone or escalated.",
+      "signal": "judgement",
+      "urls": ["https://www.datasciencewizards.ai/news/the-missing-architecture-of-insurance-ai-why-india-must-shift-from-use-cases-to-systems"]
+    },
+    {
+      "insight": "CIO.com contributor content (IASA partnership) argues the contest is over the agentic control plane (what agents know, may do and who answers for them), so enterprises should compose and own it, not buy it whole. It underplays the skills and cost needed to do that and how to enforce action-level permissions across vendors.",
+      "use": "Frame the CIO choice as 'which parts must we own?' (rules, approval limits, action records) and which can be bought. This speaks to the lock-in and 'another platform to maintain' doubts.",
+      "signal": "judgement",
+      "urls": ["https://www.cio.com/article/4185810/who-owns-the-control-plane-google-cloud-next-2026-and-the-real-contest-in-agentic-ai.html"]
+    },
+    {
+      "insight": "Rerun (specialist vendor blog) argues an agentic OS is a set of duties (scheduling, memory, tool access, privilege, logging and interrupts), not a single product, and that whole-OS sellers offer lock-in. It sells one of those layers itself and does not address accountability, BFSI or build-versus-buy economics.",
+      "use": "A sceptical hook works here: ask what an 'operating system' for agents must actually do, then list the duties in BFSI terms. Define the phrase before using it.",
+      "signal": "Lock-in and 'label is marketing' doubts recur in other commentary; no visible reactions on the page",
+      "urls": ["https://rerun.build/blog/agentic-os", "https://futurepicker.com/en/agent-os-next-operating-system-2026/"]
+    },
+    {
+      "insight": "Gap: the pieces reviewed describe layers and features, but none follows one Indian BFSI case (claim, KYC exception, collections contact) across several tools to show where context, approval and evidence are lost.",
+      "use": "Tell one illustrative workflow, clearly labelled as illustrative, comparing separate tools with a shared layer for rules, approvals and records. End on completed work as the measure. Avoid motor renewals, which were covered in December.",
+      "signal": "judgement",
+      "urls": ["https://www.bcg.com/publications/2026/how-retail-banks-can-put-agentic-ai-to-work", "https://www.datasciencewizards.ai/news/the-missing-architecture-of-insurance-ai-why-india-must-shift-from-use-cases-to-systems"]
+    },
+    {
+      "insight": "Gap: the pieces reviewed rarely say when a standalone tool is still the right choice or what a move to a shared agent layer costs in integration, human review and ownership.",
+      "use": "Offer a short decision test: how many systems the work touches, whether it takes an action, whether it needs sign-off, who owns it after launch. Being candid that not every use case needs a platform builds trust with CIOs and transformation leads.",
+      "signal": "judgement",
+      "urls": ["https://www.kore.ai/blog/ai-agents-in-2026-from-hype-to-enterprise-reality", "https://rerun.build/blog/agentic-os"]
+    },
+    {
+      "insight": "Gap: RBI's December 2026 model risk guidance, as summarised by secondary sources, raises limits on agent actions, prior authorisation, traceability and override, yet the operating-system pieces reviewed do not turn these into design questions for an agent layer.",
+      "use": "Give readers a checklist an architecture team can apply to any platform. Verify each obligation and date against the RBI text first, and note that the December governance series has already covered complaints, lines of responsibility and vendor evidence.",
+      "signal": "judgement",
+      "urls": ["https://www.legal500.com/intelligence/india/technology/rbis-final-model-risk-management-guidance-lenders-own-the-risk-of-every-model-including-ai-bought-from-vendors", "https://www.aivar.tech/blog-posts/what-rbis-two-december-documents-ask-of-an-ai-agent"]
+    }
+  ]
+}

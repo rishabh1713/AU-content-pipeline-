@@ -1,0 +1,1120 @@
+{
+ "campaigns": [
+  {
+   "id": "C001-c0bdc8",
+   "topic": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_type": "topic",
+   "input_ref": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_hash": "c0bdc86999484bf77a4de5570779ec25bab1e7b5d1f0d0e80e3c868fbcd3cfbb",
+   "thesis": "A standalone AI tool can speed up a step, but regulated work is finished only when the rules, approvals and record of actions follow the case across systems. Banks and insurers should build that shared layer one workflow at a time, keep ownership of its rules, and use a simpler tool wherever a simpler tool will do.",
+   "status": "In review",
+   "owner": "Content owner",
+   "created_at": "2026-12-30T22:44:42+00:00"
+  },
+  {
+   "id": "C002-c0bdc8",
+   "topic": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_type": "topic",
+   "input_ref": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_hash": "c0bdc86999484bf77a4de5570779ec25bab1e7b5d1f0d0e80e3c868fbcd3cfbb",
+   "thesis": "Once AI starts acting across a process, its business rules, approvals and records should be shared across tools instead of rebuilt inside each one; that is the useful meaning of an 'agentic operating system'. The evidence does not show enterprises have made this move, so we argue for building that layer around one journey first and buying a wider platform only when a second journey needs it.",
+   "status": "In review",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T08:10:05+00:00"
+  },
+  {
+   "id": "C003-c0bdc8",
+   "topic": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_type": "topic",
+   "input_ref": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_hash": "c0bdc86999484bf77a4de5570779ec25bab1e7b5d1f0d0e80e3c868fbcd3cfbb",
+   "thesis": "When AI starts taking actions across several systems, a bank or insurer needs one shared set of permissions, approvals and action records; we argue that separate tools each keeping their own is not enough. Most deployed AI in the available Indian survey, which covers banks and NBFCs but not insurers, still only supports decisions, so the sensible move is to build those shared controls around one workflow first and keep standalone tools where they are enough.",
+   "status": "In review",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T09:13:46+00:00"
+  },
+  {
+   "id": "C004-c0bdc8",
+   "topic": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_type": "topic",
+   "input_ref": "Why enterprises are moving from standalone AI tools to agentic operating systems.",
+   "input_hash": "c0bdc86999484bf77a4de5570779ec25bab1e7b5d1f0d0e80e3c868fbcd3cfbb",
+   "thesis": "The evidence shows large organisations scaling AI agents while many lack mature or central controls; it does not show them moving to agentic operating systems. We argue that a bank or insurer should share the controls, not centralise the building, and should add that shared layer only when more than one agent acts on the same work.",
+   "status": "In review",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T10:10:08+00:00"
+  }
+ ],
+ "assets": [
+  {
+   "content_id": "C001-c0bdc8-linkedin",
+   "campaign_id": "C001-c0bdc8",
+   "channel": "linkedin",
+   "draft_link": "campaigns/C001-c0bdc8/final/linkedin.md",
+   "source_links": "[\"https://www.theasianbanker.com/updates-and-articles/how-is-dbs-redesigning-banking-operations-around-ai\", \"https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-30T23:23:49+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C001-c0bdc8-medium",
+   "campaign_id": "C001-c0bdc8",
+   "channel": "medium",
+   "draft_link": "campaigns/C001-c0bdc8/final/medium.md",
+   "source_links": "[\"https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\", \"https://www.deloitte.com/uk/en/Industries/financial-services/blogs/ai-architecture-in-banking.html\", \"https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-30T23:23:49+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C001-c0bdc8-substack",
+   "campaign_id": "C001-c0bdc8",
+   "channel": "substack",
+   "draft_link": "campaigns/C001-c0bdc8/final/substack.md",
+   "source_links": "[\"https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026\", \"https://www.cio.com/article/405106/the-6-most-overhyped-technologies-in-it.html\", \"https://www.theasianbanker.com/updates-and-articles/how-is-dbs-redesigning-banking-operations-around-ai\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-30T23:23:49+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C001-c0bdc8-newsletter",
+   "campaign_id": "C001-c0bdc8",
+   "channel": "newsletter",
+   "draft_link": "campaigns/C001-c0bdc8/final/newsletter.md",
+   "source_links": "[\"https://www.dqindia.com/news/86-of-indian-firms-are-scaling-ai-but-only-13-lead-on-maturity-pwc-12939945\", \"https://alphastreet.com/india/hdfc-bank-limited-hdfcbank-q4-2026-earnings-call-transcript/\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-30T23:23:49+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C002-c0bdc8-linkedin",
+   "campaign_id": "C002-c0bdc8",
+   "channel": "linkedin",
+   "draft_link": "campaigns/C002-c0bdc8/final/linkedin.md",
+   "source_links": "[\"https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3\", \"https://www.ey.com/en_in/insights/ai/agentic-ai-india\", \"https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T08:33:38+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C002-c0bdc8-medium",
+   "campaign_id": "C002-c0bdc8",
+   "channel": "medium",
+   "draft_link": "campaigns/C002-c0bdc8/final/medium.md",
+   "source_links": "[\"https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3\", \"https://www.ey.com/en_in/insights/ai/agentic-ai-india\", \"https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/\", \"https://arxiv.org/abs/2512.08296\", \"https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/\", \"https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T08:33:38+00:00",
+   "current_version": 2,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C002-c0bdc8-substack",
+   "campaign_id": "C002-c0bdc8",
+   "channel": "substack",
+   "draft_link": "campaigns/C002-c0bdc8/final/substack.md",
+   "source_links": "[\"https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/\", \"https://arxiv.org/abs/2512.08296\", \"https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T08:33:38+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C002-c0bdc8-newsletter",
+   "campaign_id": "C002-c0bdc8",
+   "channel": "newsletter",
+   "draft_link": "campaigns/C002-c0bdc8/final/newsletter.md",
+   "source_links": "[\"https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3\", \"https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\", \"https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T08:33:38+00:00",
+   "current_version": 2,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": null,
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C003-c0bdc8-linkedin",
+   "campaign_id": "C003-c0bdc8",
+   "channel": "linkedin",
+   "draft_link": "campaigns/C003-c0bdc8/final/linkedin.md",
+   "source_links": "[\"https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T09:31:03+00:00",
+   "current_version": 2,
+   "approval_status": "Approved",
+   "approved_hash": "4089368cfece8c1c387f318bcc8d6090fd750c66eed249ef74bf8aba130d4301",
+   "approved_by": "Content owner",
+   "approved_at": "2026-12-31T10:00:28+00:00",
+   "review_note": null,
+   "scheduled_at": "2027-01-05T03:30:00+00:00",
+   "next_attempt_at": "2027-01-05T03:30:00+00:00",
+   "publish_status": "Scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C003-c0bdc8-medium",
+   "campaign_id": "C003-c0bdc8",
+   "channel": "medium",
+   "draft_link": "campaigns/C003-c0bdc8/final/medium.md",
+   "source_links": "[\"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/\", \"https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html\", \"https://arxiv.org/abs/2503.13657\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T09:31:03+00:00",
+   "current_version": 2,
+   "approval_status": "Approved",
+   "approved_hash": "d82716e58258f9f02973a854d2cd38e128de2d090b420ff39286bec6066eed65",
+   "approved_by": "Content owner",
+   "approved_at": "2026-12-31T10:00:28+00:00",
+   "review_note": null,
+   "scheduled_at": "2027-01-06T04:30:00+00:00",
+   "next_attempt_at": "2027-01-06T04:30:00+00:00",
+   "publish_status": "Scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C003-c0bdc8-substack",
+   "campaign_id": "C003-c0bdc8",
+   "channel": "substack",
+   "draft_link": "campaigns/C003-c0bdc8/final/substack.md",
+   "source_links": "[\"https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf\", \"https://arxiv.org/abs/2503.13657\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T09:31:03+00:00",
+   "current_version": 2,
+   "approval_status": "Approved",
+   "approved_hash": "fe40872f9d099d3cae175b63fd8deb19a0ac3b073963efab6e131ad1ef04a16a",
+   "approved_by": "Content owner",
+   "approved_at": "2026-12-31T10:00:28+00:00",
+   "review_note": null,
+   "scheduled_at": "2027-01-08T04:30:00+00:00",
+   "next_attempt_at": "2027-01-08T04:30:00+00:00",
+   "publish_status": "Scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C003-c0bdc8-newsletter",
+   "campaign_id": "C003-c0bdc8",
+   "channel": "newsletter",
+   "draft_link": "campaigns/C003-c0bdc8/final/newsletter.md",
+   "source_links": "[\"https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts\", \"https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking\", \"https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/\", \"https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T09:31:03+00:00",
+   "current_version": 2,
+   "approval_status": "Approved",
+   "approved_hash": "f512acf8f346b13aabe4d61075989b57aa2cd92b3d8135e498beb9cd7914904b",
+   "approved_by": "Content owner",
+   "approved_at": "2026-12-31T10:00:28+00:00",
+   "review_note": null,
+   "scheduled_at": "2027-01-07T03:00:00+00:00",
+   "next_attempt_at": "2027-01-07T03:00:00+00:00",
+   "publish_status": "Scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C004-c0bdc8-linkedin",
+   "campaign_id": "C004-c0bdc8",
+   "channel": "linkedin",
+   "draft_link": "campaigns/C004-c0bdc8/final/linkedin.md",
+   "source_links": "[\"https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T13:37:34+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": "2027-01-12T03:30:00+00:00",
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C004-c0bdc8-medium",
+   "campaign_id": "C004-c0bdc8",
+   "channel": "medium",
+   "draft_link": "campaigns/C004-c0bdc8/final/medium.md",
+   "source_links": "[\"https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf\", \"https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html\", \"https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html\", \"https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T13:37:34+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": "2027-01-13T04:30:00+00:00",
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C004-c0bdc8-substack",
+   "campaign_id": "C004-c0bdc8",
+   "channel": "substack",
+   "draft_link": "campaigns/C004-c0bdc8/final/substack.md",
+   "source_links": "[\"https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html\", \"https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says\", \"https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html\", \"https://www.businesstoday.in/markets/stocks/story/bajaj-finance-eyes-rs-16-lakh-crore-aum-by-fy31-what-else-leading-nbfc-said-on-investor-day-571758-2026-12-08\", \"https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T13:37:34+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": "2027-01-01T04:30:00+00:00",
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  },
+  {
+   "content_id": "C004-c0bdc8-newsletter",
+   "campaign_id": "C004-c0bdc8",
+   "channel": "newsletter",
+   "draft_link": "campaigns/C004-c0bdc8/final/newsletter.md",
+   "source_links": "[\"https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html\", \"https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240\", \"https://taxguru.in/?p=1052135\"]",
+   "owner": "Content owner",
+   "created_at": "2026-12-31T13:37:34+00:00",
+   "current_version": 1,
+   "approval_status": "Pending review",
+   "approved_hash": null,
+   "approved_by": null,
+   "approved_at": null,
+   "review_note": null,
+   "scheduled_at": "2027-01-14T03:00:00+00:00",
+   "next_attempt_at": null,
+   "publish_status": "Not scheduled",
+   "published_url": null,
+   "last_error": null
+  }
+ ],
+ "versions": [
+  {
+   "content_id": "C001-c0bdc8-linkedin",
+   "version": 1,
+   "title": "The step got faster. Did the job finish sooner?",
+   "body": "80% of respondents to McKinsey's 2026 global survey say AI has improved their own productivity. Only 37% of organisations in the same survey report any positive EBIT contribution from it.\n\nThose figures, reported by diginomica, cover all AI, not only agents. Both are what respondents reported, one about themselves and one about their organisation, and neither explains the other.\n\nMy view is that we time the step AI made faster and forget to ask whether the customer's job finished any sooner.\n\nDBS is a useful case. The Asian Banker reports that by late 2024, applying generative AI to individual roles and processes had brought the bank smaller gains than management expected. It says DBS has since completed the first year of a programme to redesign workflows.\n\nSeparately, the same November 2026 article describes an agent one team built for credit risk documents. DBS says gathering the information could take a relationship manager about two weeks, while the agent could fill in the fields in minutes.\n\nThat is a big saving on one step. A borrower, though, is waiting for a decision, and the article doesn't say whether applications then moved through review and approval any sooner.\n\nI don't read that as a failure by DBS. It is the question to ask of any AI pilot in lending, claims, renewals or collections.\n\nNimish Panchmatia, the bank's chief data and transformation officer, puts the value in how you embed the capabilities and re-engineer your processes.\n\nA fair objection is that time saved is worth having even if the file still sits in a queue. I agree, provided someone can say where the freed hours went.\n\nSo here is a test for this week. Take your best AI pilot and pull similar cases from before and after launch. For each, note when the customer asked, how long the AI-assisted step took, and when the job was finished.\n\nIf only that step got faster, what is the case still waiting for?\n\n#Banking #Insurance #BFSI #AIinBanking\n\n## First comment\nSources:\n- [diginomica: We're on the road to ROI - McKinsey's verdict on AI in 2026](https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026)\n- [The Asian Banker: How is DBS redesigning banking operations around AI?](https://www.theasianbanker.com/updates-and-articles/how-is-dbs-redesigning-banking-operations-around-ai)",
+   "content_hash": "4334a507de852a1fcc85ccbb69243c408127d65609b479356db627e02d0cb677",
+   "author": "agent",
+   "created_at": "2026-12-30T23:23:49+00:00"
+  },
+  {
+   "content_id": "C001-c0bdc8-medium",
+   "version": 1,
+   "title": "What an AI Agent Needs Around It Before It Can Finish a Regulated Job",
+   "body": "*A buyer's guide to the \"agentic operating system\", tested on one KYC exception*\n\nSome AI agents in UK financial services already do more than advise. In a 2026 survey by the Bank of England and the Financial Conduct Authority, [80% of respondents had agents in production for decision support](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026), where the agent recommends and a human decides and acts. But [46% had agents executing actions within predefined limits, and 22% had agents acting independently with human approval for certain actions](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026). Only [2% had deployed agents with broad autonomy](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026). The levels overlap, so a firm can appear in more than one.\n\nThe two middle levels pose a design problem: what must be in place for an agent to act within limits, or with approval?\n\nWe argue that the answer is a shared operating layer, built for one workflow at a time.\n\n## Six terms to agree on before the vendor meeting\n\n- **Standalone AI tool:** a product that helps with one task, such as drafting or summarising, and leaves a person to carry the work to the next step.\n- **AI agent:** software that uses an AI model to choose and take steps towards a goal, within the permissions it has been given.\n- **Workflow:** all the steps that take a piece of work from request to finished outcome, across teams and systems.\n- **Orchestration:** deciding what happens next in a job, who or what does it, and when to pass it to a person.\n- **Finished job:** the outcome the customer or institution needed has happened and is recorded. A draft does not count by itself.\n- **Agentic operating system:** our working term for the shared layer that lets agents, ordinary software and people finish a job across systems. It holds the business rules, permissions, approvals and record of actions.\n\nThe last term is a loose comparison with a computer's operating system. We do not claim it is an established product category. If a supplier uses the label, ask which of the parts below it can show you working.\n\n## The model is only one part of the work\n\nIn the same UK survey, the most cited non-regulatory constraints were [integrating AI into business processes and decisions, and legacy systems or infrastructure](https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026). Only 23% and 22% of respondents called these large, so they are not a universal barrier.\n\nDeloitte argues that success in banking depends [less on the number of agents than on whether the architecture supports autonomy that is traceable, governable and resilient](https://www.deloitte.com/uk/en/Industries/financial-services/blogs/ai-architecture-in-banking.html). For a buyer, that means examining access, records and escalation before comparing how many agents a product includes.\n\n## The five parts of the layer, and how to check each one\n\n**Orchestration moves the case.** Deloitte argues that agentic systems need a layer that can [sequence tasks, enforce policy, manage hand-offs and escalate exceptions](https://www.deloitte.com/uk/en/Industries/financial-services/blogs/ai-architecture-in-banking.html). Ask the supplier to show a case that goes wrong halfway. See where it waits, who is told, and whether anyone must re-enter the details.\n\n**Rules and permissions set the boundary.** The Reserve Bank of India (RBI), which regulates the country's banks, published voluntary AI guidance on 10 December 2026. It says an agent's [scope of autonomy should be clearly defined, including the actions, systems, data and tools it can reach](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), with permissions limited to what the authorised purpose needs.\n\nIn our judgement, those limits should be enforced outside the prompt. An instruction not to edit a customer record can be misread. An account with no right to edit the record cannot do it. Ask to see the access settings as well as the prompt.\n\n**Human approval controls the actions that matter.** A named person, with authority to say no, decides before a defined action takes effect. Check what the approver sees on screen, and what happens to the case if they decline.\n\n**The action record explains what happened.** It logs what was done, by which agent or person, using what information, under which rule and with whose approval. RBI's separate model risk guidance, dated 3 December 2026, says models that act on their own should have [limits on their actions, least-privilege access, end-to-end traceability and periodic access review](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240). Least privilege means giving only the access a task requires. The document does not state whether it is binding, so ask your compliance team how to treat it.\n\n**The independent stop works when the agent does not.** RBI's voluntary guidance says there should be effective means to [intervene, override, suspend or terminate the system independently of the agent](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). In our reading, a stop button that depends on the agent obeying it would not qualify. Ask who can use the control, then watch them test it.\n\n## One KYC exception, from mismatch to closed case\n\nImagine a customer of a hypothetical bank who has moved house and asks for a new address on their account. The document they upload shows a different one.\n\nThis is an exception in the bank's Know Your Customer (KYC) process, the checks it uses to confirm who its customers are. A standalone tool could spot the mismatch and draft an email. Someone would still have to send it, watch for the reply and update the record.\n\nHere is how the case might run through a shared layer.\n\n| Step | Who acts | Limit or rule | What is recorded |\n|---|---|---|---|\n| Open the case | Ordinary software | A mismatch always opens a case | Both addresses, rule applied |\n| Gather existing records | Agent | Read-only, this customer only | Records viewed |\n| Request a valid document | Agent | Approved template, registered contact details | Message sent, reply received |\n| Compare the new document | Agent | May recommend, may not decide | Recommendation, evidence used |\n| Approve or decline the change | Named KYC officer | Must view the document first | Decision, reason, officer's name |\n| Update the customer record | Ordinary software | Runs only with a recorded approval | Old and new values, approval reference |\n| Reverse a wrong update | Named KYC officer | Restores the old value, reopens the case | Who reversed it, and why |\n\nOrchestration carries the case from row to row. If the customer never replies, it passes the case to a person after a set waiting period.\n\nThe independent stop has no row because it applies to all of them. If the agent began contacting the wrong customers, an operations manager could suspend its access from outside, and open cases would move to a staff queue with their history intact.\n\nOn its own, the agent only reads, asks and recommends. You can use the same columns for any process you are reviewing: a cell you cannot fill in is your next design question.\n\n## Where this goes wrong\n\nAmong the 127 RBI-supervised entities that were using or developing AI in a 2025 survey, [28% relied on human-in-the-loop mechanisms and 14% had regular audits](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306). Human-in-the-loop means a person takes part in or checks the work. The survey covered AI in general, not only agents.\n\nEven when the parts exist, look for these weaknesses.\n\n- **Unclear authority.** Nobody can name who granted the agent's permissions or who may change them. This one is our own judgement.\n- **Approval by habit.** An officer facing a long queue clicks \"approve\" without opening the document. RBI's 3 December model risk guidance says oversight should consider [over-reliance on model outputs and decision fatigue](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240).\n- **A partial record.** The log omits the information the agent relied on. RBI's voluntary 10 December guidance says monitoring should allow material actions to be [identified and, where necessary, reconstructed](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0).\n- **An untested stop.** No one has tried the control with cases in progress. The 3 December guidance says testing should cover [whether override, suspension or deactivation mechanisms work](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240).\n\nA more basic objection is that many jobs need none of this. RBI's voluntary guidance asks entities to consider [whether a simpler AI or non-AI approach could achieve the objective](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). If a job is one step, stays in one system and needs no separate approval, use a simple tool or ordinary software.\n\nConsider a shared layer when a case crosses systems, needs a named person's approval and must leave one record. Build it for one workflow, and extend it only when a second can reuse the same rules, approvals and record.\n\n## A checklist for one system\n\nChoose one system you already run or are being asked to buy, and ask for a demonstration where you can.\n\n1. Would something simpler do the job?\n2. Does it finish the job across every system involved, or stop at a draft?\n3. Are our rules enforced through system access as well as instructions?\n4. Which actions wait for approval, and who is the named approver?\n5. Can we pull up a past case and see each action, the information used and the rule applied?\n6. Can a wrong action be traced and reversed?\n7. Who can halt the agent without its cooperation, and when was that last tested?\n\nIf the first answer is yes, use the simpler option. Otherwise, if any later answer is unclear, let the agent recommend and have a person carry out the action.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "311c76f6179f541ea0ca1ecdf1d8980465fcd42d01a3fe0bd57c79546469333f",
+   "author": "agent",
+   "created_at": "2026-12-30T23:23:49+00:00"
+  },
+  {
+   "content_id": "C001-c0bdc8-substack",
+   "version": 1,
+   "title": "Rent the Agent, Own the Rules",
+   "body": "*The case for keeping your institution's authority somewhere your AI supplier cannot take it*\n\nImagine a mid-sized lender on a Friday, the last day of a vendor contract. The lender is invented, and so is everything that happens to it here, but the afternoon may feel familiar.\n\nThe mood in the room is calm. A new model has been tested. The collections agent, which messages borrowers who have fallen behind and can offer some of them more time, will run on a different supplier's system from Monday. Someone has ordered samosas.\n\nThen the head of collections asks for the rules. She means the working ones: when the agent may offer a borrower extra time, when it must stop and ask, and who has been saying yes to the cases that fell outside the limits. She has the policy document. She also knows that the policy was adjusted many times after launch, in a settings screen, in a prompt, in a call with the vendor's support team.\n\nNobody is sure what can be exported. The approvals are in there somewhere, though the reasons may not be. One person remembers why a certain group of borrowers was treated more gently after a flood. He is on leave.\n\nThe lender can replace its model by Monday. It cannot say with confidence how it has been making decisions.\n\n## What actually left the building\n\nWe find this scene more worrying than an outage, because an outage announces itself. Here the software works, the migration is on schedule, and the thing that went missing was never listed as an asset.\n\nLending institutions run on delegated authority. A junior officer can waive a small fee; a longer extension needs a manager. When an agent starts making offers to borrowers, some of that authority has to be translated into something software can follow. Whoever holds the translation holds a piece of the institution.\n\nThe pressure on senior leaders at the moment is to back something bigger: a shared platform on which many agents work across many systems, sometimes described as an agentic operating system. We are broadly sympathetic. A case that passes through several systems and needs a person's consent along the way does need something to hold it together. But the bigger the platform, the more of the institution's judgement can end up living inside it.\n\nSo here is our position. Rent the models. Rent the agents too, if the terms are good. Own the rules they follow, the list of who may approve what, and the history of what was done and why. Keep those in a form your own people can read, change and carry to another supplier. This is a judgement, and we have no study that proves it. We hold it because models will be replaced, and a borrower's complaint about last year's decision will still need an answer from you.\n\nIn India, the regulator has raised part of this. The Reserve Bank of India's voluntary AI guidance, issued this December, says institutions should, where appropriate, [have exit arrangements that address data and record portability](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). It does not mention who owns the rules or approval rights. That further step is ours.\n\nThere is a second reason, which is that supervision itself is unsettled. Nimish Panchmatia, the chief data and transformation officer at DBS, [argues that AI will have to govern AI](https://www.theasianbanker.com/updates-and-articles/how-is-dbs-redesigning-banking-operations-around-ai), with people setting the boundaries and supervising. He also says the ability to monitor these systems is advancing more slowly than the capabilities it has to oversee. If he is right, this is a poor time to let the boundaries drift into a supplier's settings screen.\n\nSome readers will answer that open standards will take care of this. They may help. An RBI committee report says that protocols such as Model Context Protocol and Agent-to-Agent, shared ways for agents to connect to tools and to each other, [can support an interoperable agent ecosystem](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306). Still, a common language for agents does not, in our view, carry across the reason a manager approved an exception in March. Somebody has to have written that down, in a place the institution controls.\n\n## The case against us\n\nThe strongest objection goes further than vendor choice. It says we are solving a problem most institutions do not have.\n\nIts supporters would put it like this. Most of the work people want help with is small. It sits in one system, takes one step, and can be done by an ordinary tool or a few fixed rules. Agents may well arrive inside software the institution already pays for. To build a separate layer of rules and approvals around all that is to spend heavily on independence from suppliers you may never leave, while the borrower waits for a reply.\n\nThey have evidence to point to. In June 2025 Gartner [predicted that more than 40% of agentic AI projects would be cancelled](https://www.cio.com/article/405106/the-6-most-overhyped-technologies-in-it.html) by the end of 2027, citing rising costs, unclear value and weak risk controls. That is a forecast, not a count, but the reasons are easy to believe. The same RBI guidance also wants institutions to ask [if something plainer, perhaps with no AI in it, could do the job](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0).\n\nSize complicates things further. In McKinsey's 2026 global survey, 40% of respondents at organisations with more than $1 billion in revenue said they were scaling agents, up from 27% a year earlier, while the share at smaller organisations [stayed flat at 22%](https://diginomica.com/were-road-roi-mckinseys-verdict-ai-2026). One could read that as smaller firms falling behind. It could equally be good sense, and the survey does not settle which.\n\nWe think the objection is largely right, and it has changed what we would recommend. Many institutions should not build a broad layer yet, and some may never need one.\n\nGo back to the lender. What it lacked that Friday was one rule, written down and kept up to date: when the agent may offer more time, who can approve an exception, and where the reason is recorded. That needs an owner and some patience. It does not need a platform. The same page would serve a clerk with a spreadsheet, a simple tool, or an agent from whichever supplier wins next year. If a second piece of work later turns out to need the same approvals and the same record, the argument for shared machinery becomes much stronger.\n\n## Where we could be wrong\n\nTwo things would change our mind.\n\nThe first is evidence that rules, approvals and action history already move cleanly between suppliers, reasons included. If a lender could switch on a Friday and explain an old exception on the Monday, our worry about ownership would shrink to a contract clause. The second is evidence that separate tools, loosely connected, finish work across several systems just as reliably and for less money. Then the shared layer would be an indulgence.\n\nWe did not find either in the sources we used for this essay. If you have seen a clean handover from the inside, we would like to hear how it went.\n\nUntil then, we keep returning to the head of collections and her reasonable question. If your supplier left tomorrow, could you still explain the last exception your AI was allowed to make?\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "47fa49b9aee60b855bcdbd496895df28186ced503c6566936c1df51c88041c78",
+   "author": "agent",
+   "created_at": "2026-12-30T23:23:49+00:00"
+  },
+  {
+   "content_id": "C001-c0bdc8-newsletter",
+   "version": 1,
+   "title": "RBI on AI agents: one page to write this week",
+   "body": "<!-- preview: What December's guidance covers, plus new PwC India figures and HDFC Bank's own account. -->\n\nIn December, [RBI set out what control over an AI agent should look like](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0): a defined scope, limited permissions and a way to stop it. Before you add another agent, write down what one of them is allowed to do.\n\n## RBI describes an agent's limits\n\n**What happened:** RBI published two documents. Its [model risk guidance of 3 December](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) says that when a model can act by itself, the institution should cap what it does, keep its access to a minimum and be able to retrace each step. The text doesn't say whether it is binding. Its voluntary AI guidance of 10 December adds that people should be able to [suspend or terminate an agent independently of the agent itself](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0).\n\n**What it means:** In our view, someone outside the project team should be able to look up what an agent may do and check that it stayed within those limits. If you run an insurer, IRDAI is your regulator, so treat this as a useful reference and not your rulebook.\n\n## Plenty of activity, fewer agents at work\n\n**What happened:** PwC India surveyed 230 enterprises across sectors in May and June. [Dataquest reports](https://www.dqindia.com/news/86-of-indian-firms-are-scaling-ai-but-only-13-lead-on-maturity-pwc-12939945) that 99% had some agentic AI activity, but only 23% had agents in production. For domestic enterprises the figure was [16%, against about 39% for Global Capability Centres](https://www.dqindia.com/news/86-of-indian-firms-are-scaling-ai-but-only-13-lead-on-maturity-pwc-12939945), the units multinationals run in India. In the same survey, [39% were running AI initiatives in silos](https://www.dqindia.com/news/86-of-indian-firms-are-scaling-ai-but-only-13-lead-on-maturity-pwc-12939945).\n\n**What it means:** The survey doesn't say that silos are holding production back, and it isn't specific to banks or insurers. Our reading is that many firms still have time to agree common rules. That is easier before each team has written its own approval process for, say, a claim or a collections call.\n\n## One large bank describes a shared platform\n\n**What happened:** On its April 2026 earnings call, HDFC Bank said it had [built a unified AI platform in-house](https://alphastreet.com/india/hdfc-bank-limited-hdfcbank-q4-2026-earnings-call-transcript/) that lets it deploy agents quickly. It reported [five use cases in production and 14 more in development](https://alphastreet.com/india/hdfc-bank-limited-hdfcbank-q4-2026-earnings-call-transcript/).\n\n**What it means:** These are the bank's own statements, and they don't prove results. The number of live uses is what we would notice: even with a platform meant to span the whole organisation, the bank described only a handful. We would start narrower still, with one workflow that crosses systems and needs approval. If the job is a single step in one system, a simpler tool may be enough.\n\n## Your action for this week\n\nChoose one agent, live or planned, and write a one-page authority note. Ask the business owner, not the vendor, to fill it in:\n\n- What may it do?\n- Which systems and data may it use?\n- Which actions need approval, and from whom?\n- Who can stop it, and how?\n- What is recorded, and where can we look it up?\n\nA blank answer tells you what to settle before the agent does more.\n\n**Read before you write it:** [RBI's 10 December guidance on responsible AI adoption](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0)\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "8d5b4dff07d403605294a06513a32c825836320e503b59188ab544544e90876a",
+   "author": "agent",
+   "created_at": "2026-12-30T23:23:49+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-linkedin",
+   "version": 1,
+   "title": "Count the handoffs, not the AI tools",
+   "body": "Axis Bank wants to cut the handoffs in one customer journey from 8-10 to 1-2 human touches. That is a target in its September 2026 AI presentation, not a result.\n\nThe starting number interests me more than the goal. How many of us could say what ours is for a claim, a loan or a service request?\n\nMy guess is that many working pilots get lost between steps. A tool speeds up its own step but does nothing for the hours a file spends waiting for the next one.\n\nImagine a health claim. A voice bot logs it, a document reader extracts the bill, and a workflow queue holds the file.\n\nEvery tool has done its job, but the discharge summary is missing and nobody has been told to ask for it.\n\nA better model won't fix that. Fortune's report on MIT NANDA's 2025 research says generative AI pilots failed mainly because organisations didn't know how to use the tools or design workflows around them.\n\nFortune does caution that NANDA builds AI agent protocols, so it may have an incentive here.\n\nJoining the steps up is hard, too. In EY India's November 2025 report, which covers Indian enterprises across industries and isn't BFSI-specific, 78% of respondents said they struggle with system integration.\n\nI wouldn't try to remove every human touch.\n\nIn a separate loan disbursal process, Axis says complex cases are flagged for an officer, who can accept them, reject them or send them back. That handoff earns its place because someone is using judgement.\n\nMy view is that the gaps between tools deserve attention before the next tool does. Someone has to decide which rules, approvals and records travel with the case, whichever system is holding it.\n\nYou can test this on one completed case this week:\n\n-> Count every time it changed hands, including between systems.\n-> Mark each handoff \"judgement\" or \"passing information along\".\n-> Start with the second group, and ask why each one exists.\n\nWhich kind did you find more of?\n\n#BFSI #Insurance #Banking #AgenticAI\n\n## First comment\nSources:\n- [Fortune (on MIT NANDA, The GenAI Divide): An MIT report that 95% of AI pilots fail spooked investors](https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/)\n- [EY India: The AIdea of India: Outlook 2026](https://www.ey.com/en_in/insights/ai/agentic-ai-india)\n- [Axis Bank: AXIOM: Our approach to AI](https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3)",
+   "content_hash": "7c4118b9b26727b5495d77260d300390a27c750e1230bc212551c72a0a72c5e8",
+   "author": "agent",
+   "created_at": "2026-12-31T08:33:38+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-medium",
+   "version": 1,
+   "title": "What Should an \"Agentic Operating System\" Actually Do? A Buyer's Test for Banks and Insurers",
+   "body": "*A working definition, one KYC update followed through every layer, and a checklist to run before you buy*\n\nIn [EY India's cross-industry report](https://www.ey.com/en_in/insights/ai/agentic-ai-india), published in November 2025, integrating systems was a reported struggle for 78% of respondents, and 64.5% called data governance and security \"very severe\" challenges. Those figures span industries instead of isolating banking or insurance, yet the problem will be familiar to anyone who has tried to connect an AI tool to a core system. Choosing the model is only one part of the design.\n\n\"Agentic operating system\" is one label for the rest of it. We found no agreed definition in the sources we reviewed, and no evidence comparing results with those of standalone tools. So we offer our working definition, then turn it into things a buyer can check.\n\n## Four terms to settle before the vendor meeting\n\n**Standalone AI tool.** Software that uses AI for one task, such as reading a document, and leaves the rest of the process to people or other systems.\n\n**AI agent.** AI that can use tools or take steps towards a goal.\n\n**Journey.** One piece of work from the customer's request to its completion. An address update under Know Your Customer (KYC) checks, which verify who a customer is, is one journey.\n\n**Agentic operating system.** Our working definition is a shared layer that lets AI agents and people complete a journey under common business rules, approvals, records and stop controls. It is not an operating system in the technical sense. It can be built in stages, and it need not come from one vendor.\n\n## What belongs in each layer\n\n**Models and tools sit at the bottom.** This is where a document is read, a message drafted or a record looked up.\n\n**The shared layer sits in the middle.** It holds the state of the case, the business rules, the approval points, the record of actions and the means to stop them. Axis Bank has published one example: [its architecture slide](https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3) shows a common layer for context, AI governance and trust, covering policies, ownership, traceability and accountability. The slide does not say how much is built, and the bank does not use the term \"agentic operating system\".\n\n**The journey and its human owners sit on top.** Someone must own the outcome, decide the exceptions and have the authority to halt the work.\n\n## What RBI's guidance implies for the design\n\n[Model risk guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) from the Reserve Bank of India (RBI), dated 3 December 2026, says AI that can use tools or execute actions should have a defined scope of use and controls, such as limits on actions (including prior authorisation where needed) and least-privilege access, meaning only the access the task requires. It also says end-to-end traceability and periodic access review should be established. [The same guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) says oversight should include ways to override, suspend or deactivate a model.\n\nThe wording is \"should\", and the guidance does not prescribe a platform. It covers banks, non-banking financial companies and other listed RBI-regulated entities, so insurers should read it here as a design reference.\n\nOur inference is that end-to-end traceability becomes harder when every tool keeps its own record. In [RBI's 2025 survey](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306), 18% of the 127 entities that had deployed or were developing AI maintained audit logs, and 28% relied on human-in-the-loop mechanisms. The survey covered AI generally, not agents specifically.\n\n## Decide how much the agent may do\n\nAutonomy is best decided action by action. Gartner proposes four levels, which are voluntary analyst guidance. The last column is our own illustration, using a KYC address update.\n\n| Gartner level | What the agent may do | What people do | Our KYC illustration |\n|---|---|---|---|\n| [Level 1: observe](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Read defined data sources; show output only to the requesting user | Use the output and do the work | Shows an officer the address on file |\n| [Level 2: advise](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Recommend or draft, with no write access | Review all outputs and act manually | Flags a mismatch and drafts a query to the customer |\n| [Level 3: act with approval](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Write data or send messages after approval of every action | Approve each action explicitly | Updates the address once an officer approves |\n| [Level 4: act within guardrails](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Act independently within defined limits | Review exceptions, logs and aggregated outcomes | Completes matching, low-risk updates and passes on the rest |\n\nA useful meeting question is, \"Which level is each action at, and who agreed to it?\" If the tool never goes beyond the first two levels, the case for a new shared layer is much weaker.\n\n## One KYC update, including the part where it breaks\n\nImagine a hypothetical bank. A customer asks through the app to change their address and uploads a document as proof. The bank has decided that its agent may read and draft freely, but needs approval for every message or system change.\n\n**The case opens.** The shared layer creates one case with one reference. Whether the customer later calls or visits a branch, staff see the same case and status.\n\n**The document does not match.** The document reader, a tool in the bottom layer, extracts an address that differs from the form. The bank's rule, held in the shared layer, says a mismatch cannot be resolved by guesswork. The agent drafts a query, an operations officer approves it, and the message goes out. The record now shows the mismatch, the rule applied, the message and the approver.\n\n**The customer corrects the form.** The agent checks it again and proposes the update. The officer sees the old address, the new one and the evidence together, then approves that specific change. The agent's access lets it amend this field and nothing else.\n\n**The core system times out.** The agent does not know whether the update went through. A careless design tries again and may create a duplicate. A safer one marks the outcome as \"unknown\" and reads the core system to find out:\n\n- If the change is there, the agent records it and closes the case without a second write.\n- If it is not, the agent asks for approval to retry under the original request reference, so a system built to recognise that reference can reject a duplicate.\n- If the answer is unclear, the agent stops and hands the case to a named operations owner.\n\n**A person takes over.** The owner receives the documents, approvals, attempted update and unresolved question. They finish the work or suspend the agent's write access while the fault is investigated. The customer is told the request is still open.\n\n## Where this design can fail\n\n**Errors can travel.** In [laboratory tests by Kim and colleagues](https://arxiv.org/abs/2512.08296), agent architectures without centralised verification tended to propagate errors more than those with centralised coordination. These were benchmark tests rather than enterprise deployments, and they leave open whether any commercial platform performs better. We would therefore ask where one agent's output is checked before another acts on it.\n\n**Approval can become a reflex.** Gartner [warns](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) that approvals can degrade under time pressure or fatigue without strong security testing, clear approval workflows with audit trails, and agent-specific incident response procedures. Our advice: reserve approval for actions that merit it, and show the evidence beside the button.\n\n**A shared layer can spread a bad rule.** This is our own caution: every connected tool may follow the same mistake. Shared rules need an owner, testing and a way back to the previous version.\n\n**It may be more than you need.** Fortune's account of [MIT NANDA's research](https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/) says generative AI pilot failures were attributed mainly to a gap in using tools and designing workflows, not to weak models. Fortune cautions that NANDA builds AI agent protocols and may have an incentive here. We would start with one journey, and extend the layer when a second needs the same controls.\n\n**Lock-in is a control problem too.** RBI guidance says a regulated entity is [accountable for the outcomes of all models it uses](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), including those from third parties. Our recommendation, not an RBI requirement, is a portability test: can you export your rules, approval paths and action records in a form another system could use?\n\n## The checklist to take into the meeting\n\nChoose one real journey and ask the vendor, or your team, to run it with a failure included.\n1. **State:** Does it remember where the case stands when the customer changes channel?\n2. **Rules:** Does it apply your rules, and can you see which version was used?\n3. **Approval:** Does it ask before the actions you specify, with the evidence in view?\n4. **Write-back:** After a timeout, does it check before trying again?\n5. **Exceptions:** Does an unresolved case reach a named person with its history intact?\n6. **Record:** Can someone reconstruct the whole journey from one record?\n7. **Stop:** Can an authorised person halt the agent, and what happens to work in progress?\n8. **Exit:** Can you take the rules and records with you?\n\nIf several answers are no, the label has not been earned, though the product may still be useful for a narrower job. And if the task is contained and the tool cannot act on other systems, a single tool may be enough.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "6d0607048f5f2eaf01df4714c0e29f78215975d11ee2d6cb263f3e81e1496c83",
+   "author": "agent",
+   "created_at": "2026-12-31T08:33:38+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-substack",
+   "version": 1,
+   "title": "The platform can wait",
+   "body": "*A mid-sized lender should own its decision rules before it buys somewhere to run them*\n\nImagine a board meeting at a mid-sized non-banking financial company, or NBFC. The lender is hypothetical, though the agenda item may feel familiar. A paper asks the directors to approve an enterprise platform for AI agents. It is well written, and the vendor's diagram is handsome.\n\nOne director has read it twice. \"Which piece of work,\" she asks, \"will this finish that we can't finish now?\"\n\nThe room goes quiet. The technology head begins to talk about capability, then stops, because that wasn't what she asked.\n\nWe came to this subject believing that AI which merely assists leaves too much undone, and that finishing work takes a platform. Her question is a fair test of that belief, and we don't think it passes intact.\n\n## A long way from the brochure\n\nStart with where such lenders were. In [a Reserve Bank of India (RBI) survey from early 2025](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306), only 27% of 171 NBFCs had deployed or were developing AI. No urban co-operative bank in Tier 1, broadly the smallest category, reported any use, while larger banks were ahead. The figures cover AI of every kind, not agents, and are over a year old. In [a separate RBI survey](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306), most generative AI use cases were still experimental.\n\nSo a smaller lender can be sold the destination before the journey has begun. We looked for evidence that enterprises are measurably moving from standalone tools to what vendors call an agentic operating system, and found none. Nor did we find an agreed meaning for the phrase. We use it for something modest: common rules, approvals, records and stop controls that people and AI agents share as they complete a piece of work.\n\n## What the lender already has\n\nOur imaginary NBFC has one AI tool, which reads income documents attached to loan applications. It also has a credit officer who knows things the policy manual doesn't. She knows which kinds of irregular income deserve a second look and which are simply how a seasonal business gets paid.\n\nWhile the tool only reads documents, her knowledge can stay in her head. That is untidy, but she is still the one deciding. The trouble starts when the software is meant to request a missing document, or move the application forward, without asking her.\n\nThe RBI's FREE-AI Committee, which wrote a framework for responsible AI in finance, describes autonomous agents as [a shift from task automation to decision automation](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306). In our view, once software takes part in a decision, the institution needs its rules in writing, in a form it owns, whichever tool happens to apply them.\n\nFor this lender, the valuable asset is the officer's judgement, written down as far as it can be: the exceptions, the points at which a person must approve, and the record each decision should leave behind. A platform could hold all that. It can't supply it. And if the rules are first written inside one vendor's configuration screens, the lender may find that it has rented its own credit policy.\n\n## The case against us\n\nThe strongest objection isn't about cost. Its supporters might say:\n\n\"You are still treating a management problem as a software problem. Projects stall because nobody redesigned the work, and because people were never shown how to use what they had. A shared layer of rules and approvals is one more thing to build and govern. Fix the process, train the people, use a simple tool. Do that properly and you may never need your platform, or years of dependence on whoever sold it.\"\n\nThey have evidence on their side. MIT NANDA researchers, [as reported by Fortune](https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/), traced generative AI pilot failures mainly to a \"learning gap\" in using the tools and designing workflows, rather than to weak models. They studied pilots, not platforms. In our judgement, a lender that buys a platform before redesigning the work could simply make its confusion more expensive.\n\nThe board paper has support from the same research. [Purchased AI tools succeeded 67% of the time](https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/), while internal builds succeeded only one-third as often as that. This covers AI tools generally, not lenders or agent platforms, and the reported passage doesn't define success. Still, it favours buying software where something suitable exists, and nothing in our advice requires building it in-house. A vendor can supply the tool while the lender owns the rules it applies. Fortune also notes that NANDA builds agent protocols and might have an incentive, though it saw no sign of skewed results.\n\nNor does adding agents reliably help. In [laboratory tests by researchers at Google, MIT and elsewhere](https://arxiv.org/abs/2512.08296), multi-agent systems ranged from 80.8% better than a single agent on financial reasoning that could be split into parts to 70.0% worse on sequential planning. Those were benchmarks, not live loan desks, and lending may resemble both. Its steps often run in sequence, but parts of a credit assessment may look more like the financial reasoning where several agents did best. We would still start with one agent, because it is simpler to supervise, and make a second one justify itself. That is our cautious inference, not the study's finding.\n\n## Where that leaves us\n\nWe concede most of the objection, and it changes our advice. The director should decline the paper as written and ask for a smaller one.\n\nIt should name one journey, such as a loan application from submission to decision, and say how the work will change before saying what will be bought. If a contained tool that can't act on other systems does the job, that may be enough. If the software will act, safeguards come first. The FREE-AI Committee recommends that regulated entities use autonomous AI [only after establishing clear safeguards and accountability frameworks](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306).\n\nWhat we won't concede is the ownership of rules and records. Once AI can act across systems, someone must be able to limit it, stop it and reconstruct what it did. Better process design doesn't remove that need. A second journey that needs the same controls is the moment to share them, and perhaps to buy a platform.\n\nThis path has a price. It is slower. Some work on the first journey may need redoing for the second, and a competitor that bought early and chose well could be ahead. We would accept that risk.\n\n## What would change our mind\n\nWe would want a like-for-like comparison of similar institutions, some starting with a platform and others with a single journey. If the platform group completed more work, with fewer errors and at a lower total cost, we would tell the director to approve the original paper.\n\nWe found no such comparison, so our position remains a judgement. The opposite result would trouble us too: if lenders that stayed with single journeys kept doing better even as they added more of them, we would doubt the platform altogether.\n\nUntil then, we would put a different question on the board's agenda. If your vendor disappeared tomorrow, which of your decision rules would still be written down somewhere you own?\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "22173f4d2e63bef1d08da2552453f4b3f0f714a8c102b5f6a2de84f92e84b467",
+   "author": "agent",
+   "created_at": "2026-12-31T08:33:38+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-newsletter",
+   "version": 1,
+   "title": "Which of your AI tools can act?",
+   "body": "<!-- preview: Three signals to read before the next purchase. -->\n\nThe Reserve Bank of India (RBI) now says AI that can use tools or act on its own [should have controls](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), such as limits on what it may do and which actions need prior authorisation, and that its actions should be traceable. Before you buy more AI, find out which of your current tools can act, and settle what each one is allowed to do.\n\nHere are three recent signals behind that advice. The connection between them is our reading, not a measured market trend.\n\n## RBI sets expectations for AI that acts\n\n**What happened:** RBI's model risk guidance of 3 December 2026 covers banks, non-banking financial companies (NBFCs) and other listed regulated entities. It says AI that can act should have [controls, for example action limits and least-privilege access](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), and that end-to-end traceability should be established. Least privilege means a tool gets only the access its job needs. Oversight should also include [a way to override or deactivate the model](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240).\n\n**What it means:** Ask for these controls across the whole process as well as inside each product. If a Know Your Customer (KYC) update passes through several tools, you should be able to follow it from request to completion. The guidance says \"should\", and the whole-process reading is ours.\n\n## A large bank makes scale the task\n\n**What happened:** In a September 2026 presentation, Axis Bank said it is [pivoting from distributed experimentation to repeatable, enterprise-wide impact](https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3).\n\n**What it means:** This is one bank's statement of strategy. It does not prove results or show that the sector is following. The word \"repeatable\" is still worth borrowing. Ask your team which rules, approvals and records from your last pilot the next one could reuse. If the answer is none, each new tool will need its controls built again.\n\n## Oversight should match the risk\n\n**What happened:** The Financial Stability Board's October 2026 report, which is voluntary, encourages financial institutions to apply [human oversight that reflects each use case's risk and autonomy](https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/). In June, Gartner predicted that by 2027, [40% of enterprises will demote or decommission autonomous AI agents](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) because of governance gaps found only after production incidents. The forecast is not specific to India or to financial services.\n\n**What it means:** Share the controls, but vary how strict they are. Take a hypothetical collections assistant. If it only drafts a reminder for someone to send, light checks may do. If it can agree a new repayment date with a customer, it needs firm limits and a clear point at which a person approves.\n\n## One action for this week\n\nList every AI tool you use that can send, write or change something. Beside each, name the person who can stop it.\n\nHold any new purchase that would add a blank to that list.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "731f5a703d9d8fc28b7c771e0935eddc7c11da28168ac4e5298abf32fc7717ab",
+   "author": "agent",
+   "created_at": "2026-12-31T08:33:38+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-newsletter",
+   "version": 2,
+   "title": "Which of your AI tools can act?",
+   "body": "<!-- preview: Three signals to read before the next purchase. -->\n\nThe Reserve Bank of India (RBI) now says AI that can use tools or act on its own [should have controls](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), such as limits on what it may do and which actions need prior authorisation, and that its actions should be traceable. Before you buy more AI, find out which of your current tools can act, and settle what each one is allowed to do.\n\nHere are three recent signals behind that advice. The connection between them is our reading, not a measured market trend.\n\n## RBI sets expectations for AI that acts\n\n**What happened:** RBI's model risk guidance of 3 December 2026 covers banks, non-banking financial companies (NBFCs) and other RBI-regulated entities it names. It says AI that can act should have [controls, for example action limits and least-privilege access](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), and that end-to-end traceability should be established. Least privilege means a tool gets only the access its job needs. Oversight should also include [a way to override or deactivate the model](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240).\n\n**What it means:** Ask for these controls across the whole process as well as inside each product. If a Know Your Customer (KYC) update passes through several tools, you should be able to follow it from request to completion. The guidance says \"should\", and the whole-process reading is ours. Insurers fall outside this RBI guidance, but can use it as a reference.\n\n## A large bank makes scale the task\n\n**What happened:** In a September 2026 presentation, Axis Bank said it is [pivoting from distributed experimentation to repeatable, enterprise-wide impact](https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3).\n\n**What it means:** This is one bank's statement of strategy. It does not prove results or show that the sector is following. The word \"repeatable\" is still worth borrowing. Ask your team which rules, approvals and records from your last pilot the next one could reuse. If the answer is none, each new tool will need its controls built again.\n\n## Oversight should match the risk\n\n**What happened:** The Financial Stability Board's October 2026 report, which is voluntary, encourages financial institutions to apply [human oversight that reflects each use case's risk and autonomy](https://www.fsb.org/2026/10/sound-practices-for-responsible-adoption-of-artificial-intelligence-ai-final-report/). In June, Gartner predicted that by 2027, [40% of enterprises will demote or decommission autonomous AI agents](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) because of governance gaps found only after production incidents. The forecast is not specific to India or to financial services.\n\n**What it means:** Share the controls, but vary how strict they are. Take a hypothetical collections assistant. If it only drafts a reminder for someone to send, light checks may do. If it can agree a new repayment date with a customer, it needs firm limits and a clear point at which a person approves.\n\n## One action for this week\n\nList every AI tool you use that can send, write or change something. Beside each, name the person who can stop it.\n\nHold any new purchase that would add a blank to that list.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "4b8d65d54bfa381a25b385c100b35aeb3473a2bc26ade136817d64cbbc711e06",
+   "author": "agent",
+   "created_at": "2026-12-31T08:35:44+00:00"
+  },
+  {
+   "content_id": "C002-c0bdc8-medium",
+   "version": 2,
+   "title": "What Should an \"Agentic Operating System\" Actually Do? A Buyer's Test for Banks and Insurers",
+   "body": "*A working definition, one KYC update followed through every layer, and a checklist to run before you buy*\n\nIn [EY India's cross-industry report](https://www.ey.com/en_in/insights/ai/agentic-ai-india), published in November 2025, integrating systems was a reported struggle for 78% of respondents, and 64.5% called data governance and security \"very severe\" challenges. Those figures span industries instead of isolating banking or insurance, yet the problem will be familiar to anyone who has tried to connect an AI tool to a core system. Choosing the model is only one part of the design.\n\n\"Agentic operating system\" is one label for the rest of it. We found no agreed definition in the sources we reviewed, and no evidence comparing results with those of standalone tools. So we offer our working definition, then turn it into things a buyer can check.\n\n## Four terms to settle before the vendor meeting\n\n**Standalone AI tool.** Software that uses AI for one task, such as reading a document, and leaves the rest of the process to people or other systems.\n\n**AI agent.** AI that can use tools or take steps towards a goal.\n\n**Journey.** One piece of work from the customer's request to its completion. An address update under Know Your Customer (KYC) checks, which verify who a customer is, is one journey.\n\n**Agentic operating system.** Our working definition is a shared layer that lets AI agents and people complete a journey under common business rules, approvals, records and stop controls. It is not an operating system in the technical sense. It can be built in stages, and it need not come from one vendor.\n\n## What belongs in each layer\n\n**Models and tools sit at the bottom.** This is where a document is read, a message drafted or a record looked up.\n\n**The shared layer sits in the middle.** It holds the state of the case, the business rules, the approval points, the record of actions and the means to stop them. Axis Bank has published one example: [its architecture slide](https://www.axis.bank.in/docs/default-source/investor-presentations/axiom-our-approach-to-ai.pdf?sfvrsn=846a86e3_3) shows a common layer for context, AI governance and trust, covering policies, ownership, traceability and accountability. The slide does not say how much is built, and the bank does not use the term \"agentic operating system\".\n\n**The journey and its human owners sit on top.** Someone must own the outcome, decide the exceptions and have the authority to halt the work.\n\n## What RBI's guidance implies for the design\n\n[Model risk guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) from the Reserve Bank of India (RBI), dated 3 December 2026, says AI that can use tools or execute actions should have a defined scope of use and controls, such as limits on actions (including prior authorisation where needed) and least-privilege access, meaning only the access the task requires. It also says end-to-end traceability and periodic access review should be established. [The same guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) says oversight should include ways to override, suspend or deactivate a model.\n\nThe wording is \"should\", and the guidance does not prescribe a platform. It covers banks, non-banking financial companies and other RBI-regulated entities it names, so insurers should read it here as a design reference.\n\nOur inference is that end-to-end traceability becomes harder when every tool keeps its own record. In [RBI's 2025 survey](https://rbi.org.in/Scripts/PublicationReportDetails.aspx?ID=1306), 18% of the 127 entities that had deployed or were developing AI maintained audit logs, and 28% relied on human-in-the-loop mechanisms. The survey covered AI generally, not agents specifically.\n\n## Decide how much the agent may do\n\nAutonomy is best decided action by action. Gartner proposes four levels, which are voluntary analyst guidance. The last column is our own illustration, using a KYC address update.\n\n| Gartner level | What the agent may do | What people do | Our KYC illustration |\n|---|---|---|---|\n| [Level 1: observe](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Read defined data sources; show output only to the requesting user | Use the output and do the work | Shows an officer the address on file |\n| [Level 2: advise](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Recommend or draft, with no write access | Review all outputs and act manually | Flags a mismatch and drafts a query to the customer |\n| [Level 3: act with approval](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Write data or send messages after approval of every action | Approve each action explicitly | Updates the address once an officer approves |\n| [Level 4: act within guardrails](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) | Act independently within defined limits | Review exceptions, logs and aggregated outcomes | Completes matching, low-risk updates and passes on the rest |\n\nA useful meeting question is, \"Which level is each action at, and who agreed to it?\" If the tool never goes beyond the first two levels, the case for a new shared layer is much weaker.\n\n## One KYC update, including the part where it breaks\n\nImagine a hypothetical bank. A customer asks through the app to change their address and uploads a document as proof. The bank has decided that its agent may read and draft freely, but needs approval for every message or system change.\n\n**The case opens.** The shared layer creates one case with one reference. Whether the customer later calls or visits a branch, staff see the same case and status.\n\n**The document does not match.** The document reader, a tool in the bottom layer, extracts an address that differs from the form. The bank's rule, held in the shared layer, says a mismatch cannot be resolved by guesswork. The agent drafts a query, an operations officer approves it, and the message goes out. The record now shows the mismatch, the rule applied, the message and the approver.\n\n**The customer corrects the form.** The agent checks it again and proposes the update. The officer sees the old address, the new one and the evidence together, then approves that specific change. The agent's access lets it amend this field and nothing else.\n\n**The core system times out.** The agent does not know whether the update went through. A careless design tries again and may create a duplicate. A safer one marks the outcome as \"unknown\" and reads the core system to find out:\n\n- If the change is there, the agent records it and closes the case without a second write.\n- If it is not, the agent asks for approval to retry under the original request reference, so a system built to recognise that reference can reject a duplicate.\n- If the answer is unclear, the agent stops and hands the case to a named operations owner.\n\n**A person takes over.** The owner receives the documents, approvals, attempted update and unresolved question. They finish the work or suspend the agent's write access while the fault is investigated. The customer is told the request is still open.\n\n## Where this design can fail\n\n**Errors can travel.** In [laboratory tests by Kim and colleagues](https://arxiv.org/abs/2512.08296), agent architectures without centralised verification tended to propagate errors more than those with centralised coordination. These were benchmark tests rather than enterprise deployments, and they leave open whether any commercial platform performs better. We would therefore ask where one agent's output is checked before another acts on it.\n\n**Approval can become a reflex.** Gartner [warns](https://insurance-canada.ca/2026/06/19/gartner-governance-ai-agent-failure/) that approvals can degrade under time pressure or fatigue without strong security testing, clear approval workflows with audit trails, and agent-specific incident response procedures. Our advice: reserve approval for actions that merit it, and show the evidence beside the button.\n\n**A shared layer can spread a bad rule.** This is our own caution: every connected tool may follow the same mistake. Shared rules need an owner, testing and a way back to the previous version.\n\n**It may be more than you need.** Fortune's account of [MIT NANDA's research](https://fortune.com/2025/08/21/an-mit-report-that-95-of-ai-pilots-fail-spooked-investors-but-the-reason-why-those-pilots-failed-is-what-should-make-the-c-suite-anxious/) says generative AI pilot failures were attributed mainly to a gap in using tools and designing workflows, not to weak models. Fortune cautions that NANDA builds AI agent protocols and may have an incentive here. We would start with one journey, and extend the layer when a second needs the same controls.\n\n**Lock-in is a control problem too.** RBI guidance says a regulated entity is [accountable for the outcomes of all models it uses](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240), including those from third parties. Our recommendation, not an RBI requirement, is a portability test: can you export your rules, approval paths and action records in a form another system could use?\n\n## The checklist to take into the meeting\n\nChoose one real journey and ask the vendor, or your team, to run it with a failure included.\n1. **State:** Does it remember where the case stands when the customer changes channel?\n2. **Rules:** Does it apply your rules, and can you see which version was used?\n3. **Approval:** Does it ask before the actions you specify, with the evidence in view?\n4. **Write-back:** After a timeout, does it check before trying again?\n5. **Exceptions:** Does an unresolved case reach a named person with its history intact?\n6. **Record:** Can someone reconstruct the whole journey from one record?\n7. **Stop:** Can an authorised person halt the agent, and what happens to work in progress?\n8. **Exit:** Can you take the rules and records with you?\n\nIf several answers are no, the label has not been earned, though the product may still be useful for a narrower job. And if the task is contained and the tool cannot act on other systems, a single tool may be enough.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "36ef732b96b4ffdd9b416cebceda9d2706dd82c0c6f42a5904b13f62d9ce20aa",
+   "author": "agent",
+   "created_at": "2026-12-31T08:37:28+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-linkedin",
+   "version": 1,
+   "title": "The work between the tools",
+   "body": "Only about 4% of the AI systems deployed at 26 Indian banks and NBFCs (non-bank lenders and finance firms) can execute a task, even with human approval or set limits. The other 96% support decisions, according to a Reserve Bank of India survey reported by The Policy Edge.\n\nIn the same survey, 54% of the institutions say they use agentic AI. That counts institutions, not systems, so both can be true. Three respondents hold nearly 60% of the systems, so a few institutions shape the systems figure.\n\nIf most systems only advise, I think people are still doing the rest of the work.\n\nImagine a collections call where a borrower asks to move a payment date. The AI writes a good summary, and then someone checks the policy, gets an approval, updates the loan system and sends the confirmation.\n\nThe answer took moments, but the case is still open. I would call the staff who copy, check, chase and update between tools the real operating layer today.\n\nThis may be part of a wider puzzle. In McKinsey's 2026 global survey, 80% of respondents say AI improved their own productivity, yet only 37% of organisations report any positive contribution to EBIT.\n\nMcKinsey's figures cover all AI use and don't tell us why. Unfinished work between tools is my own reading.\n\nA low share of systems that can act is not a failure. In regulated work, keeping a person in charge is often the right call, and the RBI's voluntary guidance, written for the financial activities it regulates, says entities should consider whether a simpler AI or non-AI approach would do the job.\n\nSo I would be slow to buy anything labelled an \"agentic operating system\". I think shared permissions, approvals and records earn their cost only when AI starts acting across several systems.\n\nA test for this week: take one AI tool your team uses and count the manual steps between its answer and a closed case.\n\nWhich of those steps need human judgement, and which only carry information from one screen to another?\n\n#AgenticAI #Banking #Insurance #BFSI #Operations\n\n## First comment\nSources:\n- [The Policy Edge: RBI Survey of 26 Banks and NBFCs Finds Widespread AI Use and AI-Enabled Attack Attempts](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts)\n- [McKinsey & Company: The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf)\n- [Reserve Bank of India: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0)",
+   "content_hash": "8698b5757701080d9f8ef8493d7aeec162603e0ed88a01dd22f7ac9bc8bac594",
+   "author": "agent",
+   "created_at": "2026-12-31T09:31:03+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-medium",
+   "version": 1,
+   "title": "What should an agentic operating system actually do?",
+   "body": "*Five duties to check before a bank or insurer builds or buys a shared layer for AI agents*\n\nHalf of the AI agents in large enterprises work in isolated silos, according to [a Salesforce (MuleSoft) survey](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/) of IT leaders in nine countries. India was not one of them, and Salesforce sells integration products, so it has an interest in the finding. Still, when a bank or insurer adds a second agent, then a third and a tenth, what should they all share?\n\nSome vendors now answer with a label, the \"agentic operating system\". We think a list of what such a thing must do is more useful. This article sets out five duties, follows them through one case and ends with a checklist for bought and built systems alike.\n\n## The terms, before the argument\n\n**Agentic AI** means systems that can plan or carry out steps towards a task. Using it does not mean the system acts without a person.\n\nA **standalone AI tool** does one job in one place, such as summarising a call, with its own settings and logs.\n\nA **system of record** is the application whose data the institution treats as final, such as the core banking or policy administration system.\n\n**Agentic operating system** has no agreed definition. We use it to mean a shared layer over existing systems that controls what agents may do, routes approvals and keeps a record of their actions. It does not replace core systems or a computer's operating system. From here on, we call it the shared layer.\n\n## Many companies plan agents, but few report mature governance\n\nIn our view, one team can manage a single agent. Trouble starts when a servicing agent and a collections agent contact the same borrower, each with its own access settings and log. If the borrower disputes the outcome, someone has to piece the story together from separate tools.\n\nIn the same [vendor survey](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/), 86% of IT leaders were concerned that agents would bring more complexity than value without proper integration. Only 54% of organisations had [a centralised governance framework with formal oversight](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/) for their agentic capabilities.\n\nIn Deloitte's global survey, close to three-quarters of companies plan to deploy agentic AI within two years, yet [only 21% of those companies](https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html) report a mature model for governing agents. The figure is not specific to banks or to India.\n\nNone of this proves that a shared layer improves results. Our case is narrower: when AI acts across several systems, separate tools with their own rules and records make the work hard to control or explain afterwards.\n\n## Five duties, and where each one comes from\n\nThe Reserve Bank of India (RBI), the country's central bank and banking regulator, issued guidance on responsible AI adoption in December 2026. It is [voluntary and non-prescriptive](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), and written for entities involved in AI for RBI-regulated financial activities. It does not mention insurers, though we suggest they use it as a reference. Four of our five duties draw on it. Putting all five in one shared layer is our inference, not an RBI recommendation.\n\n**Permissions.** The guidance says an agent's autonomy should be clearly defined, including [the actions, systems, data and tools](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) it can access, and limited to what the authorised purpose needs.\n\n**Approvals.** Entities should also set [clear boundaries](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) between what agents do on their own and what needs human approval, with greater human control where the potential consequences are higher. In practice, we would send each case to a named person with the authority to decide and the evidence they need.\n\n**Action record.** The guidance also says material agent actions should be identifiable and, where necessary, [reconstructable](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). We would keep one record per case, showing what the agent did, on what data, under which rule and with whose approval.\n\n**Stop and override.** The same passage calls for effective means to [override, suspend or terminate the system](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) independently of the agent.\n\n**Business rules.** This duty is our own design judgement. Rules should sit outside any single agent, so that a policy change is made once.\n\n| Duty | What it controls | What to ask for as proof |\n|---|---|---|\n| Permissions | Which systems, data and actions each agent can use | A blocked attempt at something outside the agent's purpose |\n| Business rules | Which policy applies, and in which version | One rule changed centrally, then applied by every agent that uses it |\n| Approvals | Who must decide before an action goes ahead | A case held until the right person approved it |\n| Action record | What can be reconstructed later | One closed case, read from start to finish in a single place |\n| Stop and override | How people halt or reverse the work | A live suspension carried out without the agent's cooperation |\n\nIn a supplier meeting, use the third column: each item is something you can watch happen.\n\n## One KYC exception, followed from start to finish\n\nTake a hypothetical bank running a know-your-customer (KYC) check. A customer's address on one document does not match the address on another.\n\n**The request.** An agent spots the mismatch and prepares a message asking for a current proof of address. *Permissions* let it read this customer's KYC file and send an approved template. They do not let it open the customer's loan account or change any core record. The *action record* opens with the mismatch, the documents compared and the message sent.\n\n**The reply.** The customer uploads a new document. The agent, within its *permissions*, links it to the case and extracts the address. The file is evidence, so any text inside it that reads like an instruction is ignored. The record notes what arrived and what was read from it.\n\n**The rule check.** The agent calls the bank's current address policy, which is held in the shared *business rules*. Suppose the policy accepts this type of document but sends any address change after a mismatch to a person. The record stores the rule and its version.\n\n**The approval.** A KYC officer with authority over the case sees both original documents, the new one, the rule and the proposed change. Under the *approvals* duty, the officer can approve, reject or ask for more, and the decision is recorded against their name.\n\n**The update.** Approval opens a narrow permission to change one field for one customer. The agent submits the change and reports the task as done.\n\nNow suppose it isn't. The core system timed out and the old address is still there. If the workflow trusts the agent's message, the case closes with a wrong record and a clean-looking log. A better design reads the address back from the system of record, finds it unchanged and reopens the case.\n\nIf the same failure appears elsewhere, *stop and override* lets an operations manager suspend the agent's updates at once, while staff finish the open cases by hand.\n\n## Where a shared layer can fail\n\n**More agents can mean more ways to go wrong.** A UC Berkeley-led preprint from 2025 identified [14 failure modes in multi-agent systems](https://arxiv.org/abs/2503.13657), grouped into system design, misalignment between agents and task verification. The authors also say performance gains on popular benchmarks are [often minimal](https://arxiv.org/abs/2503.13657). They studied coding, maths and general tasks using older models, not banking or production systems, so this is only a reason for caution. Use the fewest agents that can do the job, and check the outcome in the system of record.\n\n**Central rules can spread a mistake.** One wrong rule can affect every agent that relies on it, so changes need testing, an owner and a way back.\n\n**Approvals can become a formality.** If officers receive too many cases with too little evidence, they may approve by habit. The log will then show a human decision that nobody really made.\n\n**You may not need the layer at all.** The RBI guidance says entities should consider whether [a simpler approach, with or without AI](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), could meet the objective. Where a tool only advises staff inside one application, its own controls may be enough. The case for sharing them begins when AI acts, the work crosses systems and someone will have to explain it later. Even then, we would start with one workflow.\n\n## A checklist for one agent\n\nChoose one live or proposed agent and ask the team or supplier responsible:\n\n1. Can you list every system, data source and action it can reach, and say why it needs each one?\n2. Where are its business rules held, and who can change them?\n3. Which actions wait for a person, and what does that person see before deciding?\n4. After it reports success, what checks the system of record?\n5. Who can suspend it, and when was that last tested?\n6. Could you export its rules and action records if you changed supplier?\n7. Would a simpler tool do the job?\n\nThen pick a completed case and ask someone outside the team that built the agent to reconstruct what it did, under which rule and with whose approval. If they can't do it without calling the builders, you have found the first thing to fix.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "05986674725c1203308e6183271a931557cb3ddf0343482e1d04c91d5e262bd7",
+   "author": "agent",
+   "created_at": "2026-12-31T09:31:03+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-substack",
+   "version": 1,
+   "title": "If one layer runs your AI agents, who owns the rules?",
+   "body": "*The controls that make agents safe to use could also make a supplier very hard to leave.*\n\nImagine a renewal meeting at a bank. The bank, the people and the conversation are hypothetical, but the contract on the table will feel familiar. A supplier's agent platform has been running for a couple of years, and the commercial terms are nearly settled.\n\nThen the CIO asks for something that isn't on the agenda. She wants every approval rule the bank has set up, and the record of every action its agents have taken, in a form another system could read.\n\nThe room goes quiet. Nobody is hiding anything. The supplier's team can show her the rules on a screen and can export a log. What they can't say is whether either would make sense anywhere else. Over those years, the bank's decisions about who may approve what have become settings in someone else's product.\n\nWe think that silence deserves more attention than the renewal price.\n\n## The layer we want is also the one we should worry about\n\nWe should admit that we are in favour of the thing that causes this problem. When AI agents start acting across several systems, we argue that a bank or insurer needs one shared place that decides what they may do, sends the right decisions to a person and records what happened. Some vendors now sell this as an \"agentic operating system\". We prefer the plainer \"shared layer\".\n\nIf each tool keeps its own permissions and its own history, then explaining a single disputed case means piecing together several partial accounts, and hoping they agree.\n\nBut follow that argument to its end. The better the layer works, the more of the institution's judgement collects inside it: the exceptions it tolerates, the cases it insists a human must see. You wanted fewer blind spots, and you may have bought a single dependency.\n\nIn a Reserve Bank of India (RBI) survey of 26 banks and non-bank lenders, reported by The Policy Edge, three global suppliers account for [nearly two-thirds of reported provider relationships](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts). Those relationships cover AI cloud, model and integration services. The finding says nothing about agent platforms, so the next step is our inference: institutions that already lean on a few suppliers for the foundations should be careful about handing over the rulebook as well.\n\n## Rent the machinery, own the judgement\n\nOur position is this. Rent the models, the tools and the plumbing if that suits you. Own the rules, the approval limits and the action records.\n\nBy \"own\" we mean something quite practical. The rules exist in a form your own people can read and change, outside the supplier's product as well as inside it. The records sit where you can reach them after the contract ends. And someone on your side can explain why a limit is set where it is, without raising a support ticket.\n\nThe reason is accountability. The RBI's voluntary guidance on AI says an institution relying on a third-party system [remains fully accountable to its customers](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) for the outcomes, whatever the contract says. If you must answer for a decision, it seems unwise to keep the explanation in a place you might lose access to.\n\nPart of this is not our idea. The same guidance says that, where appropriate, institutions should have [exit or transition arrangements](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) covering data and record portability, transition assistance, replacement of the AI service and orderly termination. We go further. That passage doesn't name business rules or approval limits, and it doesn't endorse a shared layer; those steps are our judgement. The guidance is also written for RBI-regulated financial activities and doesn't mention insurers, though we'd suggest they borrow the idea.\n\nYou could, of course, build the whole thing yourself. In McKinsey's 2026 global survey, [32% of respondents](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf) said their organisations had decided against buying some software because agentic coding tools could build it in-house. The survey doesn't discuss agent platforms, and it offers no India figure. Our own caution is that building removes the supplier and leaves you the upkeep. A layer that only two engineers understand is a dependency too, just one with a staff pass.\n## The case against us\n\nThe strongest objection is that we are solving a problem most institutions don't have. Its supporters would put it something like this.\n\nYou don't need a control layer for software that gives advice. The RBI's own guidance says institutions should ask if [less complicated AI, or no AI at all,](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) could meet the same objective. A research preprint led by UC Berkeley found that the gains from multi-agent systems on popular benchmarks are [often minimal](https://arxiv.org/abs/2503.13657). So a shared layer adds cost and complexity ahead of any work that needs it, and then you propose a second project to protect the institution from the first. The cheapest way to avoid being locked into a platform is not to have one.\n\nWe find most of that persuasive. The paper tested benchmarks and older models rather than live banking work, so we read it as a reason for caution and not as a verdict. But the broader point stands, and it defeats the platform-first programme, the kind that begins with an enterprise licence and then goes looking for uses. A tool that drafts meeting notes for someone to correct can stay on its own.\n\nWhat survives is a narrower case. Once AI takes an action, the work crosses systems and someone may have to explain it later, we would share the controls. Start with one workflow like that. It is also the cheapest moment to settle ownership, because there are few rules to move and little history to lose.\n\nThat is what our hypothetical CIO could have done before she signed. She could have asked for an export of the rules and records from one real workflow, and had her own team try to read it without the supplier in the room. She could have written the right to repeat that exercise into the contract. It is the same question she asked at renewal, put while she could still walk away.\n\n## What would change our mind\n\nTwo things would.\n\nThe first is published results from a regulated institution showing that separate tools, each with its own controls, can explain a disputed case as well as a shared layer can. We haven't seen that evidence. We haven't seen the reverse either, which is why we call this an argument and not a finding.\n\nThe second is cost. If running a shared layer, and keeping its rules portable, costs more than the trouble it prevents, we would be wrong in practice even if the principle held. [About 20% of respondents](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf) to McKinsey's global survey say operating costs have already constrained their use of AI. That figure covers AI tools of every kind, not shared layers in particular.\n\nUntil then, we would judge a platform less by what it can do on the day you sign than by what you would still hold on the day you leave.\n\nSo, a question to take into your next platform discussion: if your agent platform were switched off next quarter, which of your own decisions could you no longer explain?\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "6808999c12fa9e23e0f67a6065efcfa766d98bfa714b486cc96708efaf57dd33",
+   "author": "agent",
+   "created_at": "2026-12-31T09:31:03+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-newsletter",
+   "version": 1,
+   "title": "Which of your AI systems can act?",
+   "body": "<!-- preview: A question to settle before your next agent platform pitch. -->\n\nWho is responsible when an AI agent acts incorrectly? The Reserve Bank of India (RBI) raises that question in a report [covered by ANI on 29 December](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking), and before you choose any agent platform, we think you should know which of your systems can act.\n\n## RBI asks who answers for an agent\n\n**What happened:** RBI's 2025-26 banking trend report, [as reported by ANI](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking), flags open questions about responsibility for wrong actions, manipulation of agents, supervision at machine speed and telling customers whether they face a human or a machine. ANI adds that RBI's AI guidance [calls for banks](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking) to assess whether a task suits autonomous operation and to set clear limits on an agent's independence.\n\n**What it means:** The guidance is voluntary, but it gives banks steps to take now. They are hard to take for AI you have not listed. In a separate RBI survey of 26 Indian banks and non-banking lenders, [reported by The Policy Edge](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts), roughly 75% had a board-approved AI policy, but inventories did not fully capture AI embedded in vendors' products.\n\n## Large organisations are scaling agents\n\n**What happened:** In [McKinsey's 2026 global survey](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf), the share of respondents scaling agents in at least one business function rose from 27% to 40% at organisations with $1 billion or more in annual revenue. At smaller ones it stayed at about 22%. We have no India figure.\n\n**What it means:** We would pick the workflow before the platform. Nearly three-quarters of McKinsey's \"AI high performers\" [report fundamentally redesigning workflows](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf), against one-quarter of other respondents. That is an association, not proof of cause.\n\n## An Indian insurer builds on what it has\n\n**What happened:** Salesforce announced in August that IndiaFirst Life [is deploying its AI agents](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/). In underwriting, they will [recommend decisions](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/); customer service is also covered. In claims, they are described only for micro insurance and Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) products, where they will [verify documents, identify missing information and route exceptions for review](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/).\n\n**What it means:** Adopting an agent platform may mean extending one you own. Salesforce says this work [builds on the insurer's existing Salesforce platform](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/). It reports no results, so ask any supplier what changed and how it was measured.\n\n## One action for this week\n\nAsk your technology and risk heads for a one-page list of every AI system that can take an action, such as updating a record or messaging a customer. Include AI inside vendor products, the gap in our first item. For each, note the accountable owner, what it may do, who approves and who can stop it.\n\nRBI's voluntary guidance says entities should [maintain an AI inventory](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) showing, among other things, [purpose, accountable owner, external dependencies and degree of autonomy](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). Our list is a shorter first step, not RBI's format. The guidance does not mention insurers; for them, the list is our suggestion.\n\n**Main read:** [ANI's report on RBI's accountability questions, in The Tribune](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking)\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "5cccc295d9345d4f541f6e532d7a36e9778eddda5b540772b1264a004a01cac9",
+   "author": "agent",
+   "created_at": "2026-12-31T09:31:03+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-linkedin",
+   "version": 2,
+   "title": "The work between the tools",
+   "body": "Only about 4% of the AI systems deployed at 26 Indian banks and NBFCs (non-bank lenders and finance firms) can execute a task, even with human approval or set limits. The other 96% support decisions, according to a Reserve Bank of India survey reported by The Policy Edge.\n\nIn the same survey, 54% of the institutions say they use agentic AI. That counts institutions, not systems, so both can be true. Three respondents hold nearly 60% of the systems, so a few institutions shape the systems figure.\n\nIf most systems only advise, I think people are still doing the rest of the work.\n\nImagine a collections call where a borrower asks to move a payment date. The AI writes a good summary, and then someone checks the policy, gets an approval, updates the loan system and sends the confirmation.\n\nThe answer took moments, but the case is still open. I would call the staff who copy, check, chase and update between tools the real operating layer today.\n\nThis may be part of a wider puzzle. In McKinsey's 2026 global survey, 80% of respondents say AI improved their own productivity, yet only 37% of organisations report any positive contribution to EBIT.\n\nMcKinsey's figures cover all AI use and don't tell us why. Unfinished work between tools is my own reading.\n\nA low share of systems that can act is not a failure. In regulated work, keeping a person in charge is often the right call, and the RBI's voluntary guidance, written for the financial activities it regulates, says entities should consider whether a simpler AI or non-AI approach would do the job.\n\nSo I would be slow to buy anything labelled an \"agentic operating system\". I think shared permissions, approvals and records earn their cost only when AI starts acting across several systems.\n\nA test for this week: take one AI tool your team uses and count the manual steps between its answer and a closed case.\n\nWhich of those steps need human judgement, and which only carry information from one screen to another?\n\n#AgenticAI #Banking #Collections #BFSI #Operations\n\n## First comment\nSources:\n- [The Policy Edge: RBI Survey of 26 Banks and NBFCs Finds Widespread AI Use and AI-Enabled Attack Attempts](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts)\n- [McKinsey & Company: The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf)\n- [Reserve Bank of India: Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0)",
+   "content_hash": "4089368cfece8c1c387f318bcc8d6090fd750c66eed249ef74bf8aba130d4301",
+   "author": "Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:14+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-medium",
+   "version": 2,
+   "title": "What should an agentic operating system actually do?",
+   "body": "*Five duties to check before a bank or insurer builds or buys a shared layer for AI agents*\n\nIn late 2025, half of the AI agents in large enterprises worked in isolated silos, according to [a Salesforce (MuleSoft) survey](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/) of IT leaders in nine countries. India was not one of them, and Salesforce sells integration products, so it has an interest in the finding. Still, when a bank or insurer adds a second agent, then a third and a tenth, what should they all share?\n\nSome vendors now answer with a label, the \"agentic operating system\". We think a list of what such a thing must do is more useful. This article sets out five duties, follows them through one case and ends with a checklist for bought and built systems alike.\n\n## The terms, before the argument\n\n**Agentic AI** means systems that can plan or carry out steps towards a task. Using it does not mean the system acts without a person.\n\nA **standalone AI tool** does one job in one place, such as summarising a call, with its own settings and logs.\n\nA **system of record** is the application whose data the institution treats as final, such as the core banking or policy administration system.\n\n**Agentic operating system** has no agreed definition. We use it to mean a shared layer over existing systems that controls what agents may do, routes approvals and keeps a record of their actions. It does not replace core systems or a computer's operating system. From here on, we call it the shared layer.\n\n## Many companies plan agents, but few report mature governance\n\nIn our view, one team can manage a single agent. Trouble starts when a servicing agent and a collections agent contact the same borrower, each with its own access settings and log. If the borrower disputes the outcome, someone has to piece the story together from separate tools.\n\nIn the same [vendor survey](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/), 86% of IT leaders were concerned that agents would bring more complexity than value without proper integration. Only 54% of organisations had [a centralised governance framework with formal oversight](https://www.salesforce.com/news/stories/connectivity-report-announcement-2026/) for their agentic capabilities.\n\nIn Deloitte's 2025 global survey, close to three-quarters of companies planned to deploy agentic AI within two years, yet [only 21% of those companies](https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html) reported a mature model for governing agents. The figure is not specific to banks or to India.\n\nNone of this proves that a shared layer improves results. Our case is narrower: when AI acts across several systems, separate tools with their own rules and records make the work hard to control or explain afterwards.\n\n## Five duties, and where each one comes from\n\nThe Reserve Bank of India (RBI), the country's central bank and banking regulator, issued guidance on responsible AI adoption in December 2026. It is [voluntary and non-prescriptive](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), and written for entities involved in AI for RBI-regulated financial activities. It does not mention insurers, though we suggest they use it as a reference. Four of our five duties draw on it. Putting all five in one shared layer is our inference, not an RBI recommendation.\n\n**Permissions.** The guidance says an agent's autonomy should be clearly defined, including [the actions, systems, data and tools](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) it can access, and limited to what the authorised purpose needs.\n\n**Approvals.** Entities should also set [clear boundaries](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) between what agents do on their own and what needs human approval, with greater human control where the potential consequences are higher. In practice, we would send each case to a named person with the authority to decide and the evidence they need.\n\n**Action record.** The guidance also says material agent actions should be identifiable and, where necessary, [reconstructable](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). We would keep one record per case, showing what the agent did, on what data, under which rule and with whose approval.\n\n**Stop and override.** The same passage calls for effective means to [override, suspend or terminate the system](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) independently of the agent.\n\n**Business rules.** This duty is our own design judgement. Rules should sit outside any single agent, so that a policy change is made once.\n\n| Duty | What it controls | What to ask for as proof |\n|---|---|---|\n| Permissions | Which systems, data and actions each agent can use | A blocked attempt at something outside the agent's purpose |\n| Business rules | Which policy applies, and in which version | One rule changed centrally, then applied by every agent that uses it |\n| Approvals | Who must decide before an action goes ahead | A case held until the right person approved it |\n| Action record | What can be reconstructed later | One closed case, read from start to finish in a single place |\n| Stop and override | How people halt or reverse the work | A live suspension carried out without the agent's cooperation |\n\nIn a supplier meeting, use the third column: each item is something you can watch happen.\n\n## One KYC exception, followed from start to finish\n\nTake a hypothetical bank running a know-your-customer (KYC) check. A customer's address on one document does not match the address on another.\n\n**The request.** An agent spots the mismatch and prepares a message asking for a current proof of address. *Permissions* let it read this customer's KYC file and send an approved template. They do not let it open the customer's loan account or change any core record. The *action record* opens with the mismatch, the documents compared and the message sent.\n\n**The reply.** The customer uploads a new document. The agent, within its *permissions*, links it to the case and extracts the address. The file is evidence, so any text inside it that reads like an instruction is ignored. The record notes what arrived and what was read from it.\n\n**The rule check.** The agent calls the bank's current address policy, which is held in the shared *business rules*. Suppose the policy accepts this type of document but sends any address change after a mismatch to a person. The record stores the rule and its version.\n\n**The approval.** A KYC officer with authority over the case sees both original documents, the new one, the rule and the proposed change. Under the *approvals* duty, the officer can approve, reject or ask for more, and the decision is recorded against their name.\n\n**The update.** Approval opens a narrow permission to change one field for one customer. The agent submits the change and reports the task as done.\n\nNow suppose it isn't. The core system timed out and the old address is still there. If the workflow trusts the agent's message, the case closes with a wrong record and a clean-looking log. A better design reads the address back from the system of record, finds it unchanged and reopens the case.\n\nIf the same failure appears elsewhere, *stop and override* lets an operations manager suspend the agent's updates at once, while staff finish the open cases by hand.\n\n## Where a shared layer can fail\n\n**More agents can mean more ways to go wrong.** A UC Berkeley-led preprint from 2025 identified [14 failure modes in multi-agent systems](https://arxiv.org/abs/2503.13657), grouped into system design, misalignment between agents and task verification. The authors also say performance gains on popular benchmarks are [often minimal](https://arxiv.org/abs/2503.13657). They studied coding, maths and general tasks using older models, not banking or production systems, so this is only a reason for caution. Use the fewest agents that can do the job, and check the outcome in the system of record.\n\n**Central rules can spread a mistake.** One wrong rule can affect every agent that relies on it, so changes need testing, an owner and a way back.\n\n**Approvals can become a formality.** If officers receive too many cases with too little evidence, they may approve by habit. The log will then show a human decision that nobody really made.\n\n**You may not need the layer at all.** The RBI guidance says entities should consider whether [a simpler approach, with or without AI](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), could meet the objective. Where a tool only advises staff inside one application, its own controls may be enough. The case for sharing them begins when AI acts, the work crosses systems and someone will have to explain it later. Even then, we would start with one workflow.\n\n## A checklist for one agent\n\nChoose one live or proposed agent and ask the team or supplier responsible:\n\n1. Can you list every system, data source and action it can reach, and say why it needs each one?\n2. Where are its business rules held, and who can change them?\n3. Which actions wait for a person, and what does that person see before deciding?\n4. After it reports success, what checks the system of record?\n5. Who can suspend it, and when was that last tested?\n6. Could you export its rules and action records if you changed supplier?\n7. Would a simpler tool do the job?\n\nThen pick a completed case and ask someone outside the team that built the agent to reconstruct what it did, under which rule and with whose approval. If they can't do it without calling the builders, you have found the first thing to fix.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "d82716e58258f9f02973a854d2cd38e128de2d090b420ff39286bec6066eed65",
+   "author": "Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:15+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-newsletter",
+   "version": 2,
+   "title": "Which of your AI systems can act?",
+   "body": "<!-- preview: A question to settle before your next agent platform pitch. -->\n\nWho is responsible when an AI agent acts incorrectly? The Reserve Bank of India (RBI) raises that question in a report [covered by ANI on 29 December](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking), and before you choose any agent platform, we think you should know which of your systems can act.\n\n## RBI asks who answers for an agent\n\n**What happened:** RBI's 2025-26 banking trend report, [as reported by ANI](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking), flags open questions about responsibility for wrong actions, manipulation of agents, supervision at machine speed and telling customers whether they face a human or a machine. ANI adds that RBI's AI guidance [calls for banks](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking) to assess whether a task suits autonomous operation and to set clear limits on an agent's independence.\n\n**What it means:** The guidance is voluntary, but it gives banks steps to take now. They are hard to take for AI you have not listed. In a separate RBI survey of 26 Indian banks and non-banking lenders, [reported by The Policy Edge](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts), roughly 75% had a board-approved AI policy, but inventories did not fully capture AI embedded in vendors' products.\n\n## More large organisations are scaling agents\n\n**What happened:** In [McKinsey's 2026 global survey](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf), the share of respondents scaling agents in at least one business function rose from 27% to 40% at organisations with $1 billion or more in annual revenue. At smaller ones it stayed at about 22%. We have no India figure.\n\n**What it means:** We would pick the workflow before the platform. Nearly three-quarters of McKinsey's \"AI high performers\" [report fundamentally redesigning workflows](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf), against one-quarter of other respondents. That is an association, not proof of cause.\n\n## An Indian insurer builds on what it has\n\n**What happened:** Salesforce announced in August that IndiaFirst Life [is deploying its AI agents](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/). In underwriting, they will [recommend decisions](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/); customer service is also covered. In claims, they are described only for micro insurance and Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) products, where they will [verify documents, identify missing information and route exceptions for review](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/).\n\n**What it means:** Adopting an agent platform may mean extending one you already use. Salesforce says this work [builds on the insurer's existing Salesforce platform](https://www.salesforce.com/in/news/press-releases/2026/08/27/indiafirst-lifes-ai-driven-transformation-with-salesforce-agentforce/). It reports no results, so ask any supplier what changed and how it was measured.\n\n## One action for this week\n\nAsk your technology and risk heads for a one-page list of every AI system that can take an action, such as updating a record or messaging a customer. Include AI inside vendor products, the gap in our first item. For each, note the accountable owner, what it may do, who approves and who can stop it.\n\nRBI's voluntary guidance says entities should [maintain an AI inventory](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) showing, among other things, [purpose, accountable owner, external dependencies and degree of autonomy](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). Our list is a shorter first step, not RBI's format. The guidance does not mention insurers; for them, the list is our suggestion.\n\n**Main read:** [ANI's report on RBI's accountability questions, in The Tribune](https://www.tribuneindia.com/news/ai-accountability-banking/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking)\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "f512acf8f346b13aabe4d61075989b57aa2cd92b3d8135e498beb9cd7914904b",
+   "author": "Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:15+00:00"
+  },
+  {
+   "content_id": "C003-c0bdc8-substack",
+   "version": 2,
+   "title": "If one layer runs your AI agents, who owns the rules?",
+   "body": "*The controls that make agents safe to use could also make a supplier very hard to leave.*\n\nImagine a renewal meeting at a bank. The bank, the people and the conversation are hypothetical, but the contract on the table will feel familiar. A supplier's agent platform has been running for a couple of years, and the commercial terms are nearly settled.\n\nThen the CIO asks for something that isn't on the agenda. She wants every approval rule the bank has set up, and the record of every action its agents have taken, in a form another system could read.\n\nThe room goes quiet. Nobody is hiding anything. The supplier's team can show her the rules on a screen and can export a log. What they can't say is whether either would make sense anywhere else. Over those years, the bank's decisions about who may approve what have become settings in someone else's product.\n\nWe think that silence deserves more attention than the renewal price.\n\n## The layer we want is also the one we should worry about\n\nWe should admit that we are in favour of the thing that causes this problem. When AI agents start acting across several systems, we argue that a bank or insurer needs one shared place that decides what they may do, sends the right decisions to a person and records what happened. Some vendors now sell this as an \"agentic operating system\". We prefer the plainer \"shared layer\".\n\nIf each tool keeps its own permissions and its own history, then explaining a single disputed case means piecing together several partial accounts, and hoping they agree.\n\nBut follow that argument to its end. The better the layer works, the more of the institution's judgement collects inside it: the exceptions it tolerates, the cases it insists a human must see. You wanted fewer blind spots, and you may have bought a single dependency.\n\nIn a Reserve Bank of India (RBI) survey of 26 banks and non-bank lenders, reported by The Policy Edge, three global suppliers account for [nearly two-thirds of reported provider relationships](https://www.policyedge.in/p/rbi-survey-of-26-banks-and-nbfcs-finds-widespread-ai-use-and-ai-enabled-attack-attempts). Those relationships cover AI cloud, model and integration services. The finding says nothing about agent platforms, so the next step is our inference: institutions that already lean on a few suppliers for the foundations should be careful about handing over the rulebook as well.\n\n## Rent the machinery, own the judgement\n\nOur position is this. Rent the models, the tools and the plumbing if that suits you. Own the rules, the approval limits and the action records.\n\nBy \"own\" we mean something quite practical. The rules exist in a form your own people can read and change, outside the supplier's product as well as inside it. The records sit where you can reach them after the contract ends. And someone on your side can explain why a limit is set where it is, without raising a support ticket.\n\nThe reason is accountability. The RBI's voluntary guidance on AI says an institution relying on a third-party system [remains fully accountable to its customers](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) for the outcomes, whatever the contract says. If you must answer for a decision, it seems unwise to keep the explanation in a place you might lose access to.\n\nPart of this is not our idea. The same guidance says that, where appropriate, institutions should have [exit or transition arrangements](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) covering data and record portability, transition assistance, replacement of the AI service and orderly termination. We go further. That passage doesn't name business rules or approval limits, and it doesn't endorse a shared layer; those steps are our judgement. The guidance is also written for RBI-regulated financial activities and doesn't mention insurers, though we'd suggest they borrow the idea.\n\nYou could, of course, build the whole thing yourself. In McKinsey's 2026 global survey, [32% of respondents](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf) said their organisations had decided against buying some software because agentic coding tools could build it in-house. The survey doesn't discuss agent platforms, and it offers no India figure. Our own caution is that building removes the supplier and leaves you the upkeep. A layer that only two engineers understand is a dependency too, just one with a staff pass.\n\n## The case against us\n\nThe strongest objection is that we are solving a problem most institutions don't have. Its supporters would put it something like this.\n\nYou don't need a control layer for software that gives advice. The RBI's own guidance says institutions should ask if [less complicated AI, or no AI at all,](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0) could meet the same objective. A research preprint led by UC Berkeley found that the gains from multi-agent systems on popular benchmarks are [often minimal](https://arxiv.org/abs/2503.13657). So a shared layer adds cost and complexity ahead of any work that needs it, and then you propose a second project to protect the institution from the first. The cheapest way to avoid being locked into a platform is not to have one.\n\nWe find most of that persuasive. The paper tested benchmarks and older models rather than live banking work, so we read it as a reason for caution and not as a verdict. But the broader point stands, and it defeats the platform-first programme, the kind that begins with an enterprise licence and then goes looking for uses. A tool that drafts meeting notes for someone to correct can stay on its own.\n\nWhat survives is a narrower case. Once an agent acts across several systems in a case that a customer might dispute, we would share the controls. Start with one workflow like that. It is also the cheapest moment to settle ownership, because there are few rules to move and little history to lose.\n\nThat is what our hypothetical CIO could have done before she signed. She could have asked for an export of the rules and records from one real workflow, and had her own team try to read it without the supplier in the room. She could have written the right to repeat that exercise into the contract. It is the same question she asked at renewal, put while she could still walk away.\n\n## What would change our mind\n\nTwo things would.\n\nThe first is published results from a regulated institution showing that separate tools, each with its own controls, can explain a disputed case as well as a shared layer can. We haven't seen that evidence. We haven't seen the reverse either, which is why we call this an argument and not a finding.\n\nThe second is cost. If running a shared layer, and keeping its rules portable, costs more than the trouble it prevents, we would be wrong in practice even if the principle held. [About 20% of respondents](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf) to McKinsey's global survey say operating costs have already constrained their use of AI. That figure covers AI tools of every kind, not shared layers in particular.\n\nUntil then, we would judge a platform less by what it can do on the day you sign than by what you would still hold on the day you leave.\n\nSo, a question to take into your next platform discussion: if your agent platform were switched off next quarter, which of your own decisions could you no longer explain?\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "fe40872f9d099d3cae175b63fd8deb19a0ac3b073963efab6e131ad1ef04a16a",
+   "author": "Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:16+00:00"
+  },
+  {
+   "content_id": "C004-c0bdc8-linkedin",
+   "version": 1,
+   "title": "Faster summary, same wait for the customer",
+   "body": "Take a hypothetical shop-fire claim: AI has summarised the surveyor's report in moments. The shop owner is still waiting to be paid.\n\nThe claim now sits:\n\n-> until someone raises a coverage question\n-> until the answer comes back\n-> until the payment is approved\n\nThe summary was faster, but the shop owner's wait may be no shorter. A tool speeds up a step, while a customer waits for the whole case.\n\nI think that kind of waiting is easy to miss when we judge AI by how quickly each task gets done.\n\nThe wider picture is mixed. In McKinsey's 2026 global survey, the share of respondents saying AI has contributed to their organisation's EBIT, or operating profit, is essentially unchanged from a year ago, at 37%.\n\nThat doesn't mean AI has achieved nothing. McKinsey says respondents without that enterprise-level impact still report financial gains in specific functions. Across the survey, service operations is among the functions where cost reductions are reported most often.\n\nThese figures cover all kinds of AI use, and they don't test my point about waiting.\n\nOne finding does suggest where to look. Nearly three-quarters of McKinsey's \"AI high performers\" say they have fundamentally redesigned workflows because of AI, against one-quarter of other respondents. That is an association, not proof that redesign caused the results.\n\nMcKinsey's Tara Balakrishnan argues against simply accumulating tools or pilots, and says business leaders need to reimagine workflows from end to end.\n\nMy view is that the waiting between steps is the first place to look. If nobody owns the coverage question today, an \"agentic operating system\" laid over that handoff will inherit the gap.\n\nA tool that does one step well can stay. Before approving the next one, though, I would draw a closed case as a timeline and mark where it sat waiting.\n\nThen I would ask the sponsor to name the wait their tool or platform will shorten, and who owns that wait today. If they can't, settle that before you buy.\n\n#Insurance #Banking #AIAgents #Operations\n\n## First comment\nSources:\n- [McKinsey & Company: The state of AI in 2026: On the road to ROI](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf)",
+   "content_hash": "5191639f7b1f89c8b64d3100f256a37a4c648f11d5cdf360883d514730021f2f",
+   "author": "agent",
+   "created_at": "2026-12-31T13:37:34+00:00"
+  },
+  {
+   "content_id": "C004-c0bdc8-medium",
+   "version": 1,
+   "title": "Where Is the Off Switch When Three AI Agents Work on One Loan?",
+   "body": "*A practical way to decide which AI controls a bank or insurer should share, and which decisions should stay with its teams*\n\nIn December 2026, the Reserve Bank of India (RBI), the country's central bank and banking regulator, published [voluntary guidance on responsible AI](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). It says there should be effective means to [override, suspend or terminate a system independently of the AI agent](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0).\n\nThat is manageable with one agent. Now suppose three agents from three suppliers work on the same loan, each with its own settings, logs and perhaps its own pause button. Someone in operations needs all three to stop. Where is the switch?\n\nOur argument is that a bank or insurer should share the controls without centralising the building, and only once more than one agent acts on the same work.\n\nThis article also draws on RBI's [model risk guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240). Both documents are written for RBI-regulated activities and entities, not for insurers; that insurers can use them as a reference is our suggestion.\n\n## Four terms to settle first\n\n**AI agent.** AI that can take steps towards a task, such as updating a record or sending a request, as well as answering questions.\n\n**Standalone AI tool.** A product that does one job in one place, with its own settings and logs.\n\n**Agentic operating system.** A label several vendors use, with no agreed definition in the sources we reviewed. Here it means software that sits across existing systems and gives people one place to set limits on agents, see their past actions and halt them. The core banking or policy system stays where it is. We will call it the **shared layer**.\n\n**Outcome check.** Confirming that work was completed correctly in the system of record, the one the institution treats as the truth, without relying on the agent's own report.\n\n## Separate tools can leave nobody holding the whole case\n\nRBI's voluntary AI guidance also says material agent actions should be [identifiable and, where necessary, reconstructable](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). Neither RBI document asks for a shared layer. Our inference is that both this and the independent stop become harder when a case passes through several tools.\n\nIn a Harris Poll of CIOs commissioned by Dataiku, which sells AI governance software, [60% said they lack a central AI governance layer](https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html) across their apps, tools and IT environments. The poll covered eight countries, not including India.\n\nA separate Deloitte survey of leaders involved in AI programmes in 24 countries found that [only 21% report a mature governance model for agentic AI](https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html). Neither survey shows that a shared layer fixes the problem.\n\n## Five controls are worth sharing\n\nHolding these five in one place is our design judgement.\n\n1. **The agent list.** RBI's voluntary AI guidance says an entity should maintain [an inventory of its AI systems and material AI-enabled use cases](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0), including [purpose and scope, accountable owner, risk or materiality classification and underlying model or technology](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). RBI's model risk guidance adds that no model should be used or deployed [unless it is part of the inventory](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240). Several agents can run on one model, so we would give each agent its own entry.\n2. **Access limits.** For AI that can invoke tools or execute actions, the model risk guidance says the scope of use should be defined and controls applied, such as [limits on actions and least-privilege access](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240). Least privilege means an agent gets only the access its task needs.\n3. **The action record.** One history per case, showing which agent did what, using which information, and who approved it.\n4. **The stop.** A way to pause one agent, or every agent on a case, that works even if the agent does not cooperate.\n5. **The outcome check.** The agent's report, compared with the system of record.\n\n## Most design decisions should stay with the teams\n\nWe would resist a central team that approves every prompt. In the same Dataiku-commissioned poll, [91% of CIOs agreed](https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html) that the most effective strategy is to let business teams build within a governed environment, and not to centralise every application and agent.\n\nThe dividing line in this table is our own design.\n\n| Control or decision | Shared or local | Why | Evidence to ask for |\n|---|---|---|---|\n| Agent list | Shared | An unlisted agent cannot be reviewed or stopped | A live list with owner, purpose and model |\n| Access limits | Shared rules, local input | Teams know the task; the institution carries the risk | The current limits and who approved them |\n| Action record | Shared | A case crosses tools, so its history must too | The history an approver sees before deciding |\n| Stop | Shared | The person who spots a problem may not own the tool | A timed drill across every agent |\n| Outcome check | Shared method, local definition of \"done\" | An agent should not mark its own work | A match against the system of record |\n| Model and prompts | Local | Teams see quality problems first | Test results on their own cases |\n| Workflow steps and user screens | Local | Process knowledge sits with the business | A named process owner |\n\n## One loan, followed through every control\n\nTake a hypothetical small-business loan. One agent collects documents, a second prepares the credit summary and a third prepares the payout. After the summary is finished, the borrower asks to change the payout account.\n\nIn both versions below, the payout agent may prepare a payment but only a person can approve it, and completion is confirmed in the loan system.\n\n### With separate tools\n\nThe document agent files the new account details. The payout agent collected its data earlier and still holds the old account. The approver sees only the old account and may approve it in good faith. The loan system would then confirm a payment to the approved account, which is out of date.\n\nSuppose an operations officer spots the change and worries, because a late account change can be a warning sign of fraud. She can pause her own team's tool, but must ask two other teams to pause theirs. Well-connected separate tools could narrow this gap.\n\n### With a shared layer\n\nThe access limits, human approval and final check are the same. Sharing adds two things:\n\n- **One pause.** The shared agent list shows the three agents on this loan, and the officer can stop them all herself.\n- **One history.** Before deciding, the approver sees both accounts, when the change arrived and which agent holds which version. The new account can then be verified with the borrower, and the loan system checked against the account that was approved.\n\nThis is the design's intention, not a proven result. An approver who ignores the history could still let the error through.\n\nAn insurer could run the same exercise on a claim where the payee changes late.\n\n## Where a shared layer can fail\n\n**It can become a single point of failure.** Its outage could stop every agent. Keep a manual fallback that staff have practised.\n\n**It can tie you to one supplier.** Ask for rules and records to be exportable, and test an export before signing.\n\n**It can record a false \"done\".** An agent may report success when the core system has not changed, so the outcome check must read that system directly.\n\n**It can control access and miss spending.** In McKinsey's 2026 global survey, [about 20% of respondents](https://www.mckinsey.com/~/media/mckinsey/business%20functions/quantumblack/our%20insights/the%20state%20of%20ai/the-state-of-ai-in-2026-on-the-road-to-roi.pdf) said AI operating costs constrained their use. We would give each agent a spending limit too.\n\nWe found no source proving that a shared layer improves financial results, and a business case should say so.\n\n## When one tool is enough\n\nRBI's guidance says entities should consider whether an objective can be met through [a simpler AI or non-AI approach](https://rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0). We would apply that to the layer too. Our rule of thumb is a judgement, not a finding:\n\n- **A tool that only advises** can stay standalone.\n- **One agent that acts** needs limits, a record, a stop and an outcome check. These can sit inside or beside that one tool.\n- **A second agent acting on the same case, customer or system** is the point at which sharing those controls becomes worth its cost.\n\nDeloitte reports that companies succeeding with agentic AI are [starting with lower-risk use cases, building governance capabilities and scaling deliberately](https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html).\n## A checklist for your next design meeting\n\nChoose one real case touched by two or more agents, and ask:\n\n- [ ] Can we name every agent on it, its owner and the model it runs on?\n- [ ] Can we show what each agent is not allowed to do, and a time that limit held?\n- [ ] Does one record show every action and approval, in order?\n- [ ] Do we confirm completion in the system of record?\n- [ ] Does each agent have a spending limit?\n- [ ] Could staff finish the case by hand if the layer were down?\n- [ ] Could we take our rules and records to another supplier?\n\nThen, in a live test, ask someone outside the build team to pause every agent on that case and show what each had already done. Write down which agents could not be paused, who had to be contacted and which actions could not be explained. Those notes become the specification for what to share.\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "ecea58d9b64c927dd786fe2597d74000c7b4e65c99c0c446c54393c952bc68b3",
+   "author": "agent",
+   "created_at": "2026-12-31T13:37:34+00:00"
+  },
+  {
+   "content_id": "C004-c0bdc8-substack",
+   "version": 1,
+   "title": "Should you commit to an agentic operating system before the first job is finished?",
+   "body": "*The case for refusing the big platform cheque, and for getting on with the work anyway.*\n\nIn its December 2026 Investor Day presentation, Bajaj Finance compares its AI work to a house. [\"The house now has lights,\"](https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf) it says, and the company has started to see results. Then it adds that it believes the house will be ready by FY29, the financial year that closes a little over two years from now.\n\nBajaj Finance is a large Indian NBFC, a lender without a full banking licence. By [its own count](https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf), it has 65 agentic AI applications live, and 130 agents live across 79 use cases. You might expect a company with those figures to announce that the building is done. It says the lights are on.\n\nWe keep returning to that image because many leaders in banking and insurance will soon be asked to approve something that sounds much more complete. The proposal will probably be called an agentic operating system: one common set of controls, sitting on top of the systems you already have, that limits each agent's permissions, keeps a history of its actions and gives someone the means to halt it. The request will be to commit now, across the institution, before the agents multiply.\n\nWe think you should refuse that commitment. We also think you should start building this quarter, and the rest of this essay is about why those two positions belong together.\n\n## Lights are not a house\n\nBajaj Finance reports [130 live agents](https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf) and still [puts readiness at FY29](https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf), by when it also plans to have moved to [an AI-native operating model](https://www.businesstoday.in/markets/stocks/story/bajaj-finance-eyes-rs-16-lakh-crore-aum-by-fy31-what-else-leading-nbfc-said-on-investor-day-571758-2026-12-08). We read that as a sign that the number of agents and the readiness of the institution are different things. This is our interpretation. The company doesn't say it, and it doesn't describe its plan as an agentic operating system. Nor does its example prove our approach, since these are self-reported figures and a stated plan.\n\nStill, the distinction is useful when a proposal lands on your desk. An agent can be live while the people around it are still working out who handles its exceptions, or how anyone would know that the job was completed. Buying a platform doesn't answer those questions. In our judgement, they get answered when a team takes one piece of work all the way to the end and has to deal with whatever goes wrong.\n\nSo our position is that a shared layer is something an institution grows into. You finish one workflow, prove the result in the system where the work is recorded, and then look at what the next agent needs. If it will act on the same case, customer or system as the first, some controls should become common to both. If it won't, they can stay apart a while longer. That trigger is our judgement. We have found no study that tests it.\n\nThe name on the proposal shouldn't hurry you either. Gartner, as reported by Reuters in June 2025, said many vendors were rebranding assistants and chatbots as agentic, and [estimated that only a small fraction](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) of the thousands of vendors selling under that label were real. It is only an estimate, but a good reason to ask what a product does before asking how soon it can be installed.\n\nNone of this means building everything yourself. MIT NANDA's 2025 research on generative AI, reported by Fortune, found that buying from specialised vendors and working through partnerships [succeeded about 67% of the time](https://finance.yahoo.com/news/mit-report-95-generative-ai-105412686.html), while internal builds succeeded only one-third as often. The study doesn't cover agent platforms, so we wouldn't stretch it far. We take a modest lesson from it: buy the parts where a specialist is better than you, and make each purchase small enough that the next one remains a decision.\n\n## The case against us, from both sides\n\nImagine the finance head who has to sign for all this. She is our invention, but her objection is the strongest one we know, and she would begin with a forecast. Gartner said in 2025 that [more than 40% of agentic AI projects](https://www.thestar.com.my/tech/tech-news/2025/06/25/over-40-of-agentic-ai-projects-will-be-scrapped-by-2027-gartner-says) will be cancelled by the end of 2027, because of escalating costs and unclear business value. Why, she asks, should ours be among the survivors?\n\nThen she turns to our gentler version. A layer sold to her as thin will soon have a team, a budget and a roadmap, and she has been shown no result to set against them. If one agent does its job, she would rather pay for that and stop.\n\nOn present evidence, she is right not to sign for a platform. Gartner's figure is a forecast and doesn't count failures, but no source we found independently shows that agentic platforms improve financial results. Some institutions should stop at one well-run agent and feel no embarrassment about it. What we would ask her to fund is smaller: one workflow, taken to the end, with a result she can check.\n\nThe second objection comes from the opposite direction, and we find it harder to dismiss. If every team waits for its own proof, the institution may end up with many agents, each with its own settings and records, and controls that must be rebuilt later at a worse moment. We have no figure for that cost. The reasoning is sound all the same, and the wait may be short: in Deloitte's survey of leaders in 24 countries, [74% expect their companies](https://www.deloitte.com/us/en/insights/topics/emerging-technologies/ai-agents-scaling-faster.html) to be using agents at least moderately by 2027. That is an expectation, but it suggests the second agent may arrive before the first has been properly understood.\n\nThis is why patience, as we mean it, involves work. The first agent that can act should have its limits, its record and its stop written down from the beginning, in a form the second can reuse. That is a small amount of design done early. It asks for a far smaller commitment than a platform, and it leaves you something to extend if the second agent comes.\n\n## What would change our mind\n\nWe would drop this position if independent evidence showed that institutions which put a platform in first finished more work, or had better financial results, than comparable ones that began with a single workflow. A supplier's case study wouldn't be enough. We would want the comparison, including the programmes that were abandoned.\n\nEvidence could also move us the other way. If separate, well-run tools proved just as easy to stop and to explain when several of them act on the same customer, our argument for sharing controls would weaken, and the sceptics would deserve to win outright. We haven't seen either kind of evidence. Until we do, building in order seems to us the choice that is cheapest to reverse.\n\nWhich brings us back to the house. Bajaj Finance says the lights are on and that it [expects the house to be ready by FY29](https://nsearchives.nseindia.com/corporate/BAJFINANCE_07122026121800_Investor_Day_2026_-_Bajaj_Finance_signed_for_upload.pdf). What we would want to know, before anyone added another room to ours, is whether the first one is finished and who has checked.\n\nSo here is the question we would take into the next budget meeting. Which one piece of work would you have to see finished, and proved, before you agreed to pay for the second?\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "f8ee15299b0a5a30b3fdd803996b68ea992671cc1c9723f64f904e428f939abc",
+   "author": "agent",
+   "created_at": "2026-12-31T13:37:34+00:00"
+  },
+  {
+   "content_id": "C004-c0bdc8-newsletter",
+   "version": 1,
+   "title": "What has your AI agent actually finished?",
+   "body": "<!-- preview: Ask for proof from one live agent before you extend it into the new quarter. -->\n\nIn a [Harris Poll of 685 CIOs](https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html) paid for by Dataiku, which sells AI governance software, 72% said they cannot consistently confirm whether all their AI agents deliver the outcomes they were built for. The poll did not include India, but we would put the question to your own agents before anyone asks you to fund a platform for them.\n\nBy agent, we mean AI that takes steps in a task, such as updating a record, as well as answering questions.\n\n## Confident in tracking, less sure of outcomes\n\n**What happened:** In the same Dataiku-commissioned poll, run in eight countries in July 2026, [90% of CIOs](https://finance.yahoo.com/technology/ai/articles/81-global-cios-lost-oversight-130000570.html) said they are confident they have complete tracking of all their AI agents. That is their own confidence, which the poll did not verify, and it sits beside the doubt about outcomes above.\n\n**What it means:** Knowing where an agent is running doesn't tell you whether its work got done. We suggest judging each one on work completed and confirmed in your main system. Take a hypothetical agent that handles nominee changes. \"Requests answered\" is activity. \"Nominee updated in the policy record and confirmed to the customer\" is an outcome.\n\n## RBI says to list the model before using it\n\n**What happened:** India's banking regulator, the Reserve Bank of India (RBI), issued model risk guidance on 3 December 2026 for banks, non-banking financial companies and other listed regulated entities. It says no model should be used, relied upon or deployed [unless it is in the inventory](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240). Where AI can carry out actions, its scope of use should be defined and [controls such as least-privilege access](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240) applied, so it can reach nothing beyond its job.\n\n**What it means:** If an agent runs on a model nobody has listed, sort that out before you give the agent more work.\n\n## Inventories and audits are on IRDAI's list\n\n**What happened:** The Insurance Regulatory and Development Authority of India (IRDAI) set up a [working group on AI](https://taxguru.in/?p=1052135) by an order dated 17 June 2026, TaxGuru reports. Its tasks include assessing the [inventory of AI systems](https://taxguru.in/?p=1052135) that insurers and other regulated entities use, and suggesting an [AI audit framework](https://taxguru.in/?p=1052135) for before and after deployment. Recommendations were due within three months; the report we have does not cover them.\n\n**What it means:** These are tasks for the group, and they place no rule on insurers. Check for its output before you fix a design. In our view, an insurer can start on two things now: listing its agents, and keeping evidence of what each one completed.\n\n## One action for this week\n\nChoose one live agent and ask its owner for three lines:\n\n- The outcome it was built for\n- The evidence that the outcome happened\n- Where the agent and its model are listed\n\nIf any line is blank, fix it before extending the agent. This is our suggested test, not RBI's format.\n\n**If you read one thing:** [RBI's model risk guidance](https://www.rbi.org.in/scripts/bs_viewcontent.aspx?Id=5240)\n\n---\n\n*Sample prepared for a candidate assignment. It does not represent Agentic Universe's published position.*",
+   "content_hash": "51d6a8b8a5a6f29cfee4e55377876924c6ab3a2a31926295308ee9aa5bcddf2f",
+   "author": "agent",
+   "created_at": "2026-12-31T13:37:34+00:00"
+  }
+ ],
+ "attempts": [],
+ "run_logs": [
+  {
+   "id": 1,
+   "campaign_id": "C001-c0bdc8",
+   "step": "intake",
+   "status": "ok",
+   "detail": "topic",
+   "created_at": "2026-12-30T22:44:42+00:00"
+  },
+  {
+   "id": 2,
+   "campaign_id": "C001-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "10 of 14 readable",
+   "created_at": "2026-12-30T22:48:53+00:00"
+  },
+  {
+   "id": 3,
+   "campaign_id": "C001-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "10 of 14 readable",
+   "created_at": "2026-12-30T22:50:30+00:00"
+  },
+  {
+   "id": 4,
+   "campaign_id": "C001-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "14 of 19 readable",
+   "created_at": "2026-12-30T22:51:49+00:00"
+  },
+  {
+   "id": 5,
+   "campaign_id": "C001-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "26 facts from 11 publishers; 0 rejected",
+   "created_at": "2026-12-30T22:53:48+00:00"
+  },
+  {
+   "id": 6,
+   "campaign_id": "C001-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "32 facts from 11 publishers; 0 rejected",
+   "created_at": "2026-12-30T22:55:31+00:00"
+  },
+  {
+   "id": 7,
+   "campaign_id": "C001-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-30T23:18:26+00:00"
+  },
+  {
+   "id": 8,
+   "campaign_id": "C001-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "38 facts from 11 publishers; 0 rejected",
+   "created_at": "2026-12-30T23:21:17+00:00"
+  },
+  {
+   "id": 9,
+   "campaign_id": "C001-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "38 facts from 11 publishers; 0 rejected",
+   "created_at": "2026-12-30T23:21:29+00:00"
+  },
+  {
+   "id": 10,
+   "campaign_id": "C001-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-30T23:22:39+00:00"
+  },
+  {
+   "id": 11,
+   "campaign_id": "C001-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-30T23:23:49+00:00"
+  },
+  {
+   "id": 12,
+   "campaign_id": "C002-c0bdc8",
+   "step": "intake",
+   "status": "ok",
+   "detail": "topic",
+   "created_at": "2026-12-31T08:10:05+00:00"
+  },
+  {
+   "id": 13,
+   "campaign_id": "C002-c0bdc8",
+   "step": "create",
+   "status": "started",
+   "detail": "job 20261231-081005-784864",
+   "created_at": "2026-12-31T08:10:06+00:00"
+  },
+  {
+   "id": 14,
+   "campaign_id": "C002-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "9 of 13 readable",
+   "created_at": "2026-12-31T08:14:21+00:00"
+  },
+  {
+   "id": 15,
+   "campaign_id": "C002-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "30 facts from 8 publishers; 0 rejected",
+   "created_at": "2026-12-31T08:16:19+00:00"
+  },
+  {
+   "id": 16,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "needs revision",
+   "detail": "needs work: medium, substack, newsletter",
+   "created_at": "2026-12-31T08:19:11+00:00"
+  },
+  {
+   "id": 17,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:19:50+00:00"
+  },
+  {
+   "id": 18,
+   "campaign_id": "C002-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "31 facts from 8 publishers; 0 rejected",
+   "created_at": "2026-12-31T08:23:21+00:00"
+  },
+  {
+   "id": 19,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:26:44+00:00"
+  },
+  {
+   "id": 20,
+   "campaign_id": "C002-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "31 facts from 8 publishers; 0 rejected",
+   "created_at": "2026-12-31T08:29:32+00:00"
+  },
+  {
+   "id": 21,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "needs revision",
+   "detail": "needs work: medium",
+   "created_at": "2026-12-31T08:31:26+00:00"
+  },
+  {
+   "id": 22,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:31:51+00:00"
+  },
+  {
+   "id": 23,
+   "campaign_id": "C002-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-31T08:33:38+00:00"
+  },
+  {
+   "id": 24,
+   "campaign_id": "C002-c0bdc8",
+   "step": "create",
+   "status": "ok",
+   "detail": "Campaign C002-c0bdc8 is finished: all four drafts passed review and the automatic checks, and are now **pending review**. Nothing has been approved, scheduled or published.\n\n| Channel | Title | Verdict | Look at before approving |\n|---|---|---|---|\n| LinkedIn | Count the handoffs, not the AI tools | Pass | Optional: \"pilots get lost between steps\" is unclear; \"reject\" could be read as rejecting the loan |\n| Medium | What Should an \"Agentic Operating System\" Actually Do? A Buyer's Test for Banks ",
+   "created_at": "2026-12-31T08:33:46+00:00"
+  },
+  {
+   "id": 25,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:34:10+00:00"
+  },
+  {
+   "id": 26,
+   "campaign_id": "C002-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "31 facts from 8 publishers; 0 rejected",
+   "created_at": "2026-12-31T08:34:11+00:00"
+  },
+  {
+   "id": 27,
+   "campaign_id": "C002-c0bdc8",
+   "step": "revise newsletter",
+   "status": "started",
+   "detail": "job 20261231-083423-231062",
+   "created_at": "2026-12-31T08:34:23+00:00"
+  },
+  {
+   "id": 28,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:34:54+00:00"
+  },
+  {
+   "id": 29,
+   "campaign_id": "C002-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-31T08:35:44+00:00"
+  },
+  {
+   "id": 30,
+   "campaign_id": "C002-c0bdc8",
+   "step": "revise newsletter",
+   "status": "ok",
+   "detail": "The newsletter revision for C002-c0bdc8 is finished, and it's back at \"Pending review\". Nothing was approved, scheduled or published.\n\n**What changed (both in the RBI item)**\n- \"Other listed regulated entities\" now reads \"other RBI-regulated entities it names\".\n- I added: \"Insurers fall outside this RBI guidance, but can use it as a reference.\"\n\nNo other wording changed. The draft passed the automatic checks, and the reviewer found no \"must fix\" issues.\n\n**The insurer sentence has no link:** no ",
+   "created_at": "2026-12-31T08:35:51+00:00"
+  },
+  {
+   "id": 31,
+   "campaign_id": "C002-c0bdc8",
+   "step": "revise medium",
+   "status": "started",
+   "detail": "job 20261231-083553-689928",
+   "created_at": "2026-12-31T08:35:54+00:00"
+  },
+  {
+   "id": 32,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T08:36:25+00:00"
+  },
+  {
+   "id": 33,
+   "campaign_id": "C002-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-31T08:37:28+00:00"
+  },
+  {
+   "id": 34,
+   "campaign_id": "C002-c0bdc8",
+   "step": "revise medium",
+   "status": "ok",
+   "detail": "The Medium article now says \"other RBI-regulated entities it names\", and it's back in \"Pending review\". The phrase appeared once, on line 31, and the writer reported no other changes:\n\n> It covers banks, non-banking financial companies and other RBI-regulated entities it names, so insurers should read it here as a design reference.\n\nThe draft passed the automatic checks, and the reviewer passed it with no \"must fix\" issues.\n\nThe reviewer raised two points outside your feedback, which I left alon",
+   "created_at": "2026-12-31T08:37:34+00:00"
+  },
+  {
+   "id": 35,
+   "campaign_id": "C002-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T09:04:31+00:00"
+  },
+  {
+   "id": 36,
+   "campaign_id": "C003-c0bdc8",
+   "step": "intake",
+   "status": "ok",
+   "detail": "topic",
+   "created_at": "2026-12-31T09:13:46+00:00"
+  },
+  {
+   "id": 37,
+   "campaign_id": "C003-c0bdc8",
+   "step": "create",
+   "status": "started",
+   "detail": "job 20261231-091346-747632",
+   "created_at": "2026-12-31T09:13:46+00:00"
+  },
+  {
+   "id": 38,
+   "campaign_id": "C003-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "9 of 14 readable",
+   "created_at": "2026-12-31T09:17:03+00:00"
+  },
+  {
+   "id": 39,
+   "campaign_id": "C003-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "30 facts from 9 publishers; 0 rejected",
+   "created_at": "2026-12-31T09:18:56+00:00"
+  },
+  {
+   "id": 40,
+   "campaign_id": "C003-c0bdc8",
+   "step": "check drafts",
+   "status": "needs revision",
+   "detail": "needs work: linkedin, medium, substack, newsletter",
+   "created_at": "2026-12-31T09:21:57+00:00"
+  },
+  {
+   "id": 41,
+   "campaign_id": "C003-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T09:22:54+00:00"
+  },
+  {
+   "id": 42,
+   "campaign_id": "C003-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "36 facts from 9 publishers; 0 rejected",
+   "created_at": "2026-12-31T09:26:16+00:00"
+  },
+  {
+   "id": 43,
+   "campaign_id": "C003-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T09:29:32+00:00"
+  },
+  {
+   "id": 44,
+   "campaign_id": "C003-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-31T09:31:03+00:00"
+  },
+  {
+   "id": 45,
+   "campaign_id": "C003-c0bdc8",
+   "step": "create",
+   "status": "ok",
+   "detail": "All four drafts for `C003-c0bdc8` are finished and waiting for your review in the dashboard. Nothing has been approved, scheduled or published.\n\n| Channel | Title | Verdict | Worth fixing before you approve |\n|---|---|---|---|\n| LinkedIn | The work between the tools | Pass | Optional: drop `#Insurance`, because the post only covers banks and NBFCs (non-bank lenders) |\n| Medium | What should an agentic operating system actually do? | Pass | **Recommended:** date the Salesforce and Deloitte survey",
+   "created_at": "2026-12-31T09:31:12+00:00"
+  },
+  {
+   "id": 46,
+   "campaign_id": "C003-c0bdc8",
+   "step": "edit linkedin",
+   "status": "ok",
+   "detail": "version 2 by Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:14+00:00"
+  },
+  {
+   "id": 47,
+   "campaign_id": "C003-c0bdc8",
+   "step": "edit medium",
+   "status": "ok",
+   "detail": "version 2 by Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:15+00:00"
+  },
+  {
+   "id": 48,
+   "campaign_id": "C003-c0bdc8",
+   "step": "edit newsletter",
+   "status": "ok",
+   "detail": "version 2 by Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:15+00:00"
+  },
+  {
+   "id": 49,
+   "campaign_id": "C003-c0bdc8",
+   "step": "edit substack",
+   "status": "ok",
+   "detail": "version 2 by Claude (review fixes)",
+   "created_at": "2026-12-31T09:46:16+00:00"
+  },
+  {
+   "id": 50,
+   "campaign_id": "C003-c0bdc8",
+   "step": "approve linkedin",
+   "status": "ok",
+   "detail": "version 2 by Content owner in chat",
+   "created_at": "2026-12-31T10:00:28+00:00"
+  },
+  {
+   "id": 51,
+   "campaign_id": "C003-c0bdc8",
+   "step": "approve medium",
+   "status": "ok",
+   "detail": "version 2 by Content owner in chat",
+   "created_at": "2026-12-31T10:00:28+00:00"
+  },
+  {
+   "id": 52,
+   "campaign_id": "C003-c0bdc8",
+   "step": "approve substack",
+   "status": "ok",
+   "detail": "version 2 by Content owner in chat",
+   "created_at": "2026-12-31T10:00:28+00:00"
+  },
+  {
+   "id": 53,
+   "campaign_id": "C003-c0bdc8",
+   "step": "approve newsletter",
+   "status": "ok",
+   "detail": "version 2 by Content owner in chat",
+   "created_at": "2026-12-31T10:00:28+00:00"
+  },
+  {
+   "id": 54,
+   "campaign_id": "C004-c0bdc8",
+   "step": "intake",
+   "status": "ok",
+   "detail": "topic",
+   "created_at": "2026-12-31T10:10:08+00:00"
+  },
+  {
+   "id": 55,
+   "campaign_id": "C004-c0bdc8",
+   "step": "create",
+   "status": "started",
+   "detail": "job 20261231-101008-163955",
+   "created_at": "2026-12-31T10:10:08+00:00"
+  },
+  {
+   "id": 56,
+   "campaign_id": "C004-c0bdc8",
+   "step": "fetch sources",
+   "status": "ok",
+   "detail": "10 of 12 readable",
+   "created_at": "2026-12-31T10:15:27+00:00"
+  },
+  {
+   "id": 57,
+   "campaign_id": "C004-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "29 facts from 9 publishers; 1 rejected",
+   "created_at": "2026-12-31T10:17:22+00:00"
+  },
+  {
+   "id": 58,
+   "campaign_id": "C004-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "30 facts from 9 publishers; 0 rejected",
+   "created_at": "2026-12-31T10:18:07+00:00"
+  },
+  {
+   "id": 59,
+   "campaign_id": "C004-c0bdc8",
+   "step": "create",
+   "status": "failed",
+   "detail": "You've hit your 5-hour limit · resets 6:20pm (Asia/Kolkata)",
+   "created_at": "2026-12-31T10:20:51+00:00"
+  },
+  {
+   "id": 60,
+   "campaign_id": "C004-c0bdc8",
+   "step": "create",
+   "status": "started",
+   "detail": "job 20261231-132521-045114",
+   "created_at": "2026-12-31T13:25:21+00:00"
+  },
+  {
+   "id": 61,
+   "campaign_id": "C004-c0bdc8",
+   "step": "check drafts",
+   "status": "needs revision",
+   "detail": "needs work: medium, substack, newsletter",
+   "created_at": "2026-12-31T13:25:56+00:00"
+  },
+  {
+   "id": 62,
+   "campaign_id": "C004-c0bdc8",
+   "step": "check drafts",
+   "status": "needs revision",
+   "detail": "needs work: medium",
+   "created_at": "2026-12-31T13:27:19+00:00"
+  },
+  {
+   "id": 63,
+   "campaign_id": "C004-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T13:28:17+00:00"
+  },
+  {
+   "id": 64,
+   "campaign_id": "C004-c0bdc8",
+   "step": "verify claims",
+   "status": "ok",
+   "detail": "36 facts from 9 publishers; 0 rejected",
+   "created_at": "2026-12-31T13:32:08+00:00"
+  },
+  {
+   "id": 65,
+   "campaign_id": "C004-c0bdc8",
+   "step": "check drafts",
+   "status": "ok",
+   "detail": "4 drafts passed",
+   "created_at": "2026-12-31T13:35:41+00:00"
+  },
+  {
+   "id": 66,
+   "campaign_id": "C004-c0bdc8",
+   "step": "send to review",
+   "status": "ok",
+   "detail": null,
+   "created_at": "2026-12-31T13:37:34+00:00"
+  },
+  {
+   "id": 67,
+   "campaign_id": "C004-c0bdc8",
+   "step": "create",
+   "status": "started",
+   "detail": "job 20261231-133826-494042",
+   "created_at": "2026-12-31T13:38:26+00:00"
+  },
+  {
+   "id": 68,
+   "campaign_id": "C004-c0bdc8",
+   "step": "create",
+   "status": "ok",
+   "detail": "Your four C004 posts are finished and have dates. All four passed review, but nothing goes out until you approve it. **The Substack essay is due first: tomorrow, Friday 1 January at 10:00.**\n\nThis run made the carousel and reserved the dates, as research, writing and review were already done. The fact bank has 36 facts and no rejected claims.\n\n| Post | Title | Date | Verdict |\n|---|---|---|---|\n| Substack | Should you commit to an agentic operating system before the first job is finished? | Fri ",
+   "created_at": "2026-12-31T13:39:45+00:00"
+  }
+ ],
+ "metrics": [],
+ "reviews": [],
+ "lessons": []
+}

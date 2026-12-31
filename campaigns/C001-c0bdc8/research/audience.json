@@ -1,0 +1,78 @@
+{
+  "insights": [
+    {
+      "insight": "CIO / CTO, objection to a larger platform: swapping the model is the easy part; the worry is getting stuck in the layers around it (memory, context, business rules, integrations, evaluations). Open standards such as MCP and A2A may not stop context and policy being trapped in one vendor's control plane.",
+      "use": "Answer 'why would I hand one vendor my whole operating layer?' head on. Offer a portability test: what can the buyer export (rules, approvals, action history, evaluation sets) on the day it leaves?",
+      "signal": "Repetition across sites (trade press, consultancy survey, sponsored vendor pieces); mostly analysts and vendors speaking for buyers. No visible reaction counts.",
+      "urls": [
+        "https://www.techtarget.com/news/AI-vendor-lock-in-moves-beyond-the-model/846367/",
+        "https://www.oliverwyman.com/our-expertise/insights/2026/sep/scaling-agentic-ai-vendor-lock-in-governance.html",
+        "https://www.cio.com/article/4208873/vendor-lock-ins-is-the-blind-spot-most-cios-are-missing-in-the-ai-strategy.html"
+      ]
+    },
+    {
+      "insight": "CIO / CTO and BFSI business leader, objection to a larger platform: agents already arrive inside the core, CRM and fraud systems we pay for, so why add another layer that needs its own expertise to understand and maintain?",
+      "use": "Open with the objection in the reader's voice, then ask who carries a case that crosses those systems, and who holds one record of it. Concede where an embedded agent is enough.",
+      "signal": "Judgement: one article on US banks reports embedded agents and the expertise burden; the 'why another platform' framing is our inference, not a quoted buyer.",
+      "urls": [
+        "https://finxtech.com/despite-the-hype-few-banks-deploy-ai-agents/"
+      ]
+    },
+    {
+      "insight": "CIO / CTO and BFSI business leader, objection to a larger platform: agent programmes run over budget and returns are hard to show. 'Where is the return on all this?' comes before 'which platform?'.",
+      "use": "Frame the hook around cost per completed case in one workflow rather than a platform-wide business case. Do not promise ROI.",
+      "signal": "Repetition across sites: consultancy surveys and trade coverage raise cost and ROI doubts.",
+      "urls": [
+        "https://www.oliverwyman.com/our-expertise/insights/2026/sep/scaling-agentic-ai-vendor-lock-in-governance.html",
+        "https://fintech.garden/news/2026-11-05-most-banks-and-insurers-trapped-at-ai-pilot-stage-as-enterprise-orchestration-pr/",
+        "https://finxtech.com/despite-the-hype-few-banks-deploy-ai-agents/"
+      ]
+    },
+    {
+      "insight": "Digital transformation leader: the pilot works, then stalls because nobody with budget and authority owns it in production.",
+      "use": "Hook on 'Who owns this the Monday after launch?'. Ask for a named business owner per workflow before any tool choice. Keep distinct from the earlier governance series on lines of responsibility.",
+      "signal": "Repetition across sites: Indian and regional surveys and reports mention ownership or accountability; not all are BFSI-specific.",
+      "urls": [
+        "https://www.cioandleader.com/adobe-research-6-7-of-indian-enterprises-have-scaled-ai-59-face-challenges-moving-from-ai-pilots-to-scale/",
+        "https://businessnewsthisweek.com/business/ai-moves-from-pilot-to-production-across-bfsi-but-capturing-pl-value-remains-the-next-frontier-beams-am-report/",
+        "https://www.cioandleader.com/wp-content/uploads/2026/08/CIOL-Annual-Survey2026.pdf"
+      ]
+    },
+    {
+      "insight": "BFSI business leader and CIO: when an agent acts wrongly, who answers for it, when must a person step in, and does the customer know it is a machine? The RBI (India's central bank) is asking the same things.",
+      "use": "Turn the regulator's questions into a reader checklist: how much independence each agent gets, and when a human must step in. The source read describes the guidance as voluntary; verify in a primary RBI document before citing.",
+      "signal": "Repetition across sites: several Indian news and commentary pages carried the RBI concerns around late December 2026.",
+      "urls": [
+        "https://analyticsindiamag.com/ai-news/who-is-responsible-when-ai-agents-go-wrong-rbi-raises-concerns-over-agentic-ai-in-finance",
+        "https://finxtech.com/despite-the-hype-few-banks-deploy-ai-agents/"
+      ]
+    },
+    {
+      "insight": "CIO / CTO: tools and agents multiply faster than anyone can track them. Who owns each agent, what can it touch, who approved it, and can its changes be reconstructed?",
+      "use": "Hook: 'Could you produce, this afternoon, the owner, scope, cost and approver of every agent in production?'. Use it to show the difference between a pile of tools and an operating layer.",
+      "signal": "Repetition across sites: a vendor-sponsored survey and a consultancy survey both report sprawl or weak traceability, mainly outside India.",
+      "urls": [
+        "https://www.oliverwyman.com/our-expertise/insights/2026/sep/scaling-agentic-ai-vendor-lock-in-governance.html",
+        "https://www.outsystems.com/blog/posts/agentic-ai-sprawl-governance"
+      ]
+    },
+    {
+      "insight": "Enterprise AI practitioner: agents fail quietly. They skip steps, claim an action that never happened, or change things after being told only to read, and ordinary error monitoring or checking the final answer misses it.",
+      "use": "Use practitioner language ('what breaks in production?'): evaluate the path, not just the answer; enforce permissions in the system, not in the prompt.",
+      "signal": "Repetition across sites (research, vendor guides, forum comments). The Hacker News thread read was very small (3 points, 3 comments), so anecdotal only.",
+      "urls": [
+        "https://news.ycombinator.com/item?id=48658607",
+        "https://dev.to/shubhampalriwala/how-to-evaluate-an-ai-agent-for-banking-lending-or-insurance-model-risk-fair-lending-17f4",
+        "https://arxiv.org/pdf/2606.16871"
+      ]
+    },
+    {
+      "insight": "Enterprise AI practitioner and CIO: a bank's agentic platform role being hired for in India covers orchestration, observability, evaluation and governance controls, which is work that sits around the model.",
+      "use": "Angle: read the job description as a parts list for an agentic operating system, then ask which parts a standalone tool leaves the bank to build itself.",
+      "signal": "Judgement: based on a search-result summary of one job posting; the full posting was not read.",
+      "urls": [
+        "https://www.dreamworkhq.com/job/0a99b9cf-b2c7-4fa7-b403-a3bc1cd4427c"
+      ]
+    }
+  ]
+}

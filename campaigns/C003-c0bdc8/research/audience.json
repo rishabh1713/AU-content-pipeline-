@@ -1,0 +1,80 @@
+{
+  "insights": [
+    {
+      "insight": "Objection to a bigger platform (CIO / CTO, insurers): if we rebuild processes around one provider, can we ever back out? Insurers also raise the concentration of the market in a few providers and doubt that some vendors' business models will last.",
+      "use": "Open with the CIO's exit question, then set out what a platform should let you take with you: business rules, approval logic, action records and the freedom to change models.",
+      "signal": "Repetition: raised in the Geneva Association insurer survey and in developer forum comments on agent platforms; a vendor-commissioned CIO survey reports widespread regret over past AI vendor or platform choices.",
+      "urls": [
+        "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
+        "https://news.ycombinator.com/item?id=48478071",
+        "https://www.ciodive.com/news/cios-regret-ai-vendor-platform-decisions/812147/"
+      ]
+    },
+    {
+      "insight": "Objection to a bigger platform (CIO / CTO and AI practitioner): \"another place we all have to live.\" Developers complain that each agent platform wants users to move in and log into it, rather than work with the systems they already have.",
+      "use": "Answer 'Is this another platform to maintain?' head-on: an operating layer has to sit over the core, CRM and workflow tools already in place. Say what it replaces and what it leaves alone.",
+      "signal": "Judgement, supported by individual Hacker News comments (scores not visible) and by the doubt listed for CIOs in our audience notes.",
+      "urls": [
+        "https://news.ycombinator.com/item?id=49349060",
+        "https://news.ycombinator.com/item?id=50349938"
+      ]
+    },
+    {
+      "insight": "Objection to a bigger platform (BFSI business leader and CIO): is this really agentic, or a chatbot or scripted workflow with a new label? 'Operating system' is likely to draw the same suspicion as 'agent'.",
+      "use": "Do not lead with the label. Show one job finished end to end, including an exception and a human approval, and offer a test the reader can put to any vendor: handle a case you have not scripted.",
+      "signal": "Repetition across analyst coverage (Gartner's 'agent washing') and practitioner blogs.",
+      "urls": [
+        "https://www.aol.com/over-40-agentic-ai-projects-100510793.html",
+        "https://subagentic.ai/posts/enterprise-ai-agents-spotting-agentwashing-2026/",
+        "https://dev.to/mukundakatta/10-agentic-ai-trends-developers-should-watch-in-2026-3ehf"
+      ]
+    },
+    {
+      "insight": "BFSI business leader (claims, underwriting, servicing): \"The model works, but the workflow doesn't accept its output.\" The pilot stalls where a score or answer has to change a decision in a core system, and where the process and decision rights were never redesigned.",
+      "use": "Hook on the hand-off: the fraud flag that never reaches claims approval. Frame the move from tools to an operating layer as a fix for the gap between an answer and a completed task.",
+      "signal": "Repetition: insurer survey respondents point to workflow redesign and legacy core systems; Indian insurance and BFSI commentary describes the same stall.",
+      "urls": [
+        "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance",
+        "https://www.datasciencewizards.ai/the-missing-architecture-of-insurance-ai-why-india-must-shift-from-use-cases-to-systems",
+        "https://cisoforum.in/from-legacy-cores-to-agentic-ai-whats-really-holding-indian-bfsi-back/"
+      ]
+    },
+    {
+      "insight": "CIO / CTO and risk leader: the question is not how accurate the model is but whether a failure can be reconstructed for the auditor and regulator. When agents from different organisations cooperate, nobody owns the whole decision trail.",
+      "use": "Contrast ten tools with ten partial logs against one record of who did what, on which data, and who approved it. Use a single disputed case as the story.",
+      "signal": "Repetition: an RBI Innovation Hub CTO and a bank risk executive in one article, and insurers in the Geneva survey on lost traceability.",
+      "urls": [
+        "https://www.cio.inc/agentic-ai-lacks-audit-layer-banks-require-a-32695",
+        "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+      ]
+    },
+    {
+      "insight": "Digital transformation leader: who owns the agent after launch? The build team moves on, responsibility is spread across IT, data, risk and business teams, and agents built outside IT are hard even to count.",
+      "use": "Open with 'It gave a wrong answer on Tuesday. Whose phone rings?' and propose a named business owner and technical owner, with a shared inventory and a way to pause any agent.",
+      "signal": "Repetition across several governance blogs and Substacks, and a vendor-commissioned CIO survey on oversight gaps.",
+      "urls": [
+        "https://kevintpayne.substack.com/p/who-owns-the-agent-after-it-goes",
+        "https://www.codelevate.com/blog/ai-agent-monitoring-who-owns-your-agent-after-launch",
+        "https://thenextweb.com/news/cio-ai-agent-oversight-dataiku-survey"
+      ]
+    },
+    {
+      "insight": "Enterprise AI practitioner: what breaks in production is quiet. The agent reports success, the dashboard stays green, and the answer is wrong or nothing was actually done, even after internal evaluations passed.",
+      "use": "Give practitioners a concrete design point: verify the outcome in the system of record instead of trusting the agent's 'done', and check quality on live cases.",
+      "signal": "Repetition across practitioner blogs, DEV Community posts and trade press.",
+      "urls": [
+        "https://venturebeat.com/orchestration/enterprise-ai-is-entering-an-evaluation-gap-agents-are-gaining-autonomy-faster-than-companies-can-verify-them",
+        "https://pub.towardsai.net/silent-ai-agent-failures-are-the-production-risk-no-dashboard-catches-b690d82b00bd",
+        "https://dev.to/ismail_haddou/ai-agents-in-production-why-they-fail-silently-and-how-to-catch-it-4412"
+      ]
+    },
+    {
+      "insight": "BFSI business and operations leader: human sign-off can turn into rubber-stamping of plausible-looking output, and if agents absorb whole workflows, supervisors may lose the hands-on judgement needed to catch mistakes.",
+      "use": "A less-worn angle on human-in-the-loop: ask what the approver actually sees, when a case is escalated, and whether anyone measures if the review works.",
+      "signal": "Judgement: reported by insurers in the Geneva survey; not seen repeated widely elsewhere in this search.",
+      "urls": [
+        "https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance"
+      ]
+    }
+  ]
+}

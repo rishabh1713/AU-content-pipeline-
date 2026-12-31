@@ -1,0 +1,70 @@
+{
+  "linkedin": {
+    "errors": [],
+    "warnings": [],
+    "words": 331,
+    "sentence_length": 12.7,
+    "grade": 7.7,
+    "facts": [
+      "F05",
+      "F07",
+      "F09",
+      "F36"
+    ]
+  },
+  "medium": {
+    "errors": [],
+    "warnings": [],
+    "words": 1473,
+    "sentence_length": 14.1,
+    "grade": 8.0,
+    "facts": [
+      "F08",
+      "F10",
+      "F12",
+      "F18",
+      "F20",
+      "F25",
+      "F26",
+      "F27",
+      "F28",
+      "F29",
+      "F33",
+      "F34"
+    ]
+  },
+  "substack": {
+    "errors": [],
+    "warnings": [],
+    "words": 1194,
+    "sentence_length": 16.8,
+    "grade": 8.1,
+    "facts": [
+      "F11",
+      "F13",
+      "F14",
+      "F17",
+      "F21",
+      "F22",
+      "F24"
+    ]
+  },
+  "newsletter": {
+    "errors": [],
+    "warnings": [
+      "Shares wording with medium: scope of use should be defined and controls"
+    ],
+    "words": 487,
+    "sentence_length": 14.2,
+    "grade": 7.7,
+    "facts": [
+      "F19",
+      "F28",
+      "F29",
+      "F30",
+      "F31",
+      "F32",
+      "F35"
+    ]
+  }
+}

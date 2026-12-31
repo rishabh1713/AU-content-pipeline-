@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" role="img" aria-label="One idea in, four posts out: LinkedIn post and carousel, Medium article, Substack essay and newsletter">
+<rect x="0" y="0" width="1200" height="420" rx="28" fill="#26130B" />
+<text x="64" y="150" font-size="62" font-weight="600" fill="#F7F3EA" font-family="'Segoe UI',Helvetica,Arial,sans-serif">One idea in.</text>
+<text x="64" y="222" font-size="62" fill="#BDB8D2" font-family="Georgia,'Times New Roman',serif" font-style="italic">Four posts out.</text>
+<text x="64" y="286" font-size="25" fill="#E4DAC8" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Researched, fact-checked, designed and scheduled.</text>
+<text x="64" y="320" font-size="25" fill="#E4DAC8" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">You talk to Claude. Nothing goes out until you approve it.</text>
+<rect x="716" y="170" width="150" height="84" rx="18" fill="#E4DAC8" />
+<text x="791" y="221" font-size="22" fill="#26130B" font-weight="600" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Your topic</text>
+<path d="M866 212 C 896 212, 886 80, 920 80" fill="none" stroke="#BDB8D2" stroke-width="3"/>
+<rect x="920" y="44" width="226" height="72" rx="18" fill="#BDB8D2" />
+<text x="942" y="76" font-size="22" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">LinkedIn</text>
+<text x="942" y="100" font-size="17" fill="#26130B" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Post and carousel</text>
+<path d="M866 212 C 896 212, 886 166, 920 166" fill="none" stroke="#BDB8D2" stroke-width="3"/>
+<rect x="920" y="130" width="226" height="72" rx="18" fill="#F7F3EA" />
+<text x="942" y="162" font-size="22" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Medium</text>
+<text x="942" y="186" font-size="17" fill="#5C5140" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Article</text>
+<path d="M866 212 C 896 212, 886 252, 920 252" fill="none" stroke="#BDB8D2" stroke-width="3"/>
+<rect x="920" y="216" width="226" height="72" rx="18" fill="#F7F3EA" />
+<text x="942" y="248" font-size="22" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Substack</text>
+<text x="942" y="272" font-size="17" fill="#5C5140" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Essay</text>
+<path d="M866 212 C 896 212, 886 338, 920 338" fill="none" stroke="#BDB8D2" stroke-width="3"/>
+<rect x="920" y="302" width="226" height="72" rx="18" fill="#F7F3EA" />
+<text x="942" y="334" font-size="22" fill="#26130B" font-weight="600" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Newsletter</text>
+<text x="942" y="358" font-size="17" fill="#5C5140" font-weight="400" text-anchor="start" font-family="'Segoe UI',Helvetica,Arial,sans-serif">Email</text>
+</svg>
